@@ -1,7 +1,0 @@
-hex: Mã định danh ICAO 24-bit duy nhất của tàu bay (ví dụ 888135, 888061).
-flight: Số hiệu chuyến bay / callsign (ví dụ VJC623, PIC6023).
-r: Số đăng bạ (registration) của tàu bay (ví dụ VN-A640, VN-A363).
-t: Loại tàu bay (ví dụ A321).
-lat, lon: Tọa độ vĩ độ, kinh độ hiện tại.
-alt_baro: Độ cao khí áp (tính bằng feet), hoặc "ground" nếu tàu bay đang ở trên mặt đất.
-gs: Tốc độ mặt đất (ground speed, tính bằng hải lý/giờ - knots).

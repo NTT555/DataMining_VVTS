@@ -28,11 +28,16 @@ def main() -> None:
     raw_nodes = {}
     for el in elements:
         if el["type"] == "node" and "lat" in el and "lon" in el:
-            raw_nodes[el["id"]] = {
-                "lat": el["lat"],
-                "lon": el["lon"],
-                "tags": el.get("tags", {}),
-            }
+            nid = el["id"]
+            if nid not in raw_nodes:
+                raw_nodes[nid] = {
+                    "lat": el["lat"],
+                    "lon": el["lon"],
+                    "tags": dict(el.get("tags", {})),
+                }
+            else:
+                # Gộp tags để tránh bị ghi đè mất tag từ phần 'out skel qt;' của Overpass
+                raw_nodes[nid]["tags"].update(el.get("tags", {}))
 
     edges = []
     node_aeroways = defaultdict(set)
