@@ -1,9 +1,7 @@
 name: Collect TSN Aviation Data
 
 on:
-  schedule:
-    # Chạy định kỳ mỗi 5 phút (~288 lần/ngày, nằm gọn trong giới hạn miễn phí 500 req/ngày của adsb.lol)
-    - cron: "*/5 * * * *"
+  # Kích hoạt định kỳ mỗi 5 phút qua cron-job.org (workflow_dispatch) để đều nhịp, tránh trễ hàng đợi GitHub
   workflow_dispatch:
 
 permissions:
