@@ -1,0 +1,128 @@
+========================================================================
+TỪ ĐIỂN DỮ LIỆU ĐANG KHAI THÁC - SÂN BAY TÂN SƠN NHẤT (VVTS / SGN)
+Tổng cộng: 4 nhóm dữ liệu (65 trường thông tin)
+========================================================================
+
+------------------------------------------------------------------------
+1. DỮ LIỆU TÀU BAY ADS-B (data/tsn_all_aircraft_YYYY-MM-DD.csv - 27 trường)
+   *(File data/tsn_ground_aircraft_YYYY-MM-DD.csv dùng chung 27 trường này)*
+------------------------------------------------------------------------
+- recorded_at      : Thời điểm máy tính ghi nhận dữ liệu (YYYY-MM-DD HH:MM:SS).
+- source           : Nguồn API cung cấp bản ghi (adsb.lol).
+- hex              : Mã định danh ICAO 24-bit duy nhất của tàu bay.
+- flight           : Số hiệu chuyến bay / callsign (ví dụ VJC1634, HVN267).
+- r                : Số đăng bạ (số đuôi) của tàu bay (ví dụ VN-A633).
+- t                : Mã loại tàu bay (ví dụ A321, A21N, B788).
+- lat              : Vĩ độ hiện tại của tàu bay (độ).
+- lon              : Kinh độ hiện tại của tàu bay (độ).
+- alt_baro         : Độ cao khí áp (feet), hoặc "ground" nếu ở mặt đất.
+- alt_geom         : Độ cao hình học GPS (feet).
+- dst              : Khoảng cách từ tâm sân bay Tân Sơn Nhất tới tàu bay (hải lý - NM).
+- dir              : Góc phương vị từ tâm sân bay tới tàu bay (0-360 độ).
+- gs               : Tốc độ mặt đất (Ground Speed, knots).
+- ias              : Tốc độ chỉ thị (Indicated Airspeed, knots).
+- tas              : Tốc độ thực so với khối không khí (True Airspeed, knots).
+- track            : Hướng di chuyển thực tế của tàu bay (0-360 độ).
+- mag_heading      : Hướng mũi tàu bay theo từ trường (0-360 độ).
+- true_heading     : Hướng mũi tàu bay theo hướng Bắc thực (0-360 độ).
+- baro_rate        : Tốc độ lên/xuống theo khí áp (feet/phút; âm là đang hạ độ cao).
+- geom_rate        : Tốc độ lên/xuống theo GPS (feet/phút).
+- squawk           : Mã đáp ứng radar 4 chữ số do kiểm soát không lưu cấp.
+- category         : Phân loại kích thước/loại phương tiện ADS-B (ví dụ A3, A5).
+- nav_qnh          : Áp suất QNH cài đặt trên hệ thống bay (hPa).
+- nav_altitude_mcp : Độ cao mục tiêu cài đặt trên bảng điều khiển buồng lái (feet).
+- seen_pos         : Số giây trôi qua kể từ lần cập nhật tọa độ mới nhất.
+- seen             : Số giây trôi qua kể từ lần nhận gói tin gần nhất.
+- rssi             : Cường độ tín hiệu vô tuyến thu được (dBFS).
+
+------------------------------------------------------------------------
+2. DỮ LIỆU THỜI TIẾT QUAN TRẮC METAR (data/tsn_weather_metar.csv - 12 trường)
+------------------------------------------------------------------------
+- recorded_at      : Thời điểm máy tính ghi nhận bản tin (YYYY-MM-DD HH:MM:SS).
+- icaoId           : Mã ICAO của sân bay (VVTS - Tân Sơn Nhất).
+- obsTime          : Thời điểm quan trắc chính thức của bản tin (UTC ISO).
+- temp             : Nhiệt độ không khí (độ C).
+- dewp             : Nhiệt độ điểm sương (độ C).
+- wdir             : Hướng gió thổi (0-360 độ, hoặc VRB nếu gió đổi hướng).
+- wspd             : Tốc độ gió trung bình (knots).
+- wgst             : Tốc độ gió giật (knots, trống nếu không có gió giật).
+- visib            : Tầm nhìn ngang (ví dụ 6+ tương đương > 10 km / 9999).
+- altim            : Áp suất khí quyển QNH tại sân bay (hPa).
+- wxString         : Mã hiện tượng thời tiết xấu (-RA mưa nhẹ, TSRA mưa giông...; trống nếu bình thường).
+- rawOb            : Chuỗi bản tin METAR gốc đầy đủ (chứa cả thông tin mây như FEW013, BKN040).
+
+------------------------------------------------------------------------
+3. DỮ LIỆU DỰ BÁO THỜI TIẾT TAF (data/tsn_weather_taf.csv - 6 trường)
+------------------------------------------------------------------------
+- recorded_at      : Thời điểm máy tính ghi nhận bản tin (YYYY-MM-DD HH:MM:SS).
+- icaoId           : Mã ICAO của sân bay (VVTS).
+- issueTime        : Thời điểm phát hành bản tin dự báo (UTC ISO).
+- validTimeFrom    : Thời điểm bắt đầu hiệu lực dự báo (Unix timestamp).
+- validTimeTo      : Thời điểm kết thúc hiệu lực dự báo (Unix timestamp).
+- rawTAF           : Chuỗi dự báo thời tiết gốc (dự báo gió, tầm nhìn, mưa SHRA, giông TSRA trong 24-30h tới).
+
+------------------------------------------------------------------------
+4. DỮ LIỆU HẠ TẦNG TĨNH & ĐỒ THỊ SÂN BAY OSM
+------------------------------------------------------------------------
+4A. Bảng nút (tsn_graph_nodes.csv - 9 trường, 957 nút):
+- node_id          : ID nút gốc trên OpenStreetMap.
+- lat              : Vĩ độ của nút.
+- lon              : Kinh độ của nút.
+- node_role        : Vai trò nút (parking_position, gate, holding_position,
+                     runway_access_point, junction, taxiway_node, runway_node).
+- aeroway_tag      : Tag aeroway gốc của nút trên OSM (nếu có).
+- ref              : Ký hiệu của nút (ví dụ số Gate 18, bến đỗ 81A).
+- name             : Tên nút trên OSM (nếu có).
+- degree           : Bậc của nút (số đoạn đường nối trực tiếp vào nút).
+- connected_ways   : Danh sách tên đường lăn/đường băng đi qua nút này.
+
+4B. Bảng cạnh (tsn_graph_edges.csv - 11 trường, 928 cạnh):
+- u                : ID nút đầu của đoạn nối.
+- v                : ID nút cuối của đoạn nối.
+- way_id           : ID đoạn đường gốc trên OpenStreetMap.
+- aeroway          : Loại đường (taxiway: đường lăn, taxilane: đường lăn sân đỗ, runway: đường băng).
+- ref              : Ký hiệu đường (07R/25L, 07L/25R, S1, P2...).
+- name             : Tên đường trên OSM (nếu có).
+- length_m         : Chiều dài đoạn nối (mét) theo khoảng cách Haversine.
+- u_lat            : Vĩ độ nút đầu u.
+- u_lon            : Kinh độ nút đầu u.
+- v_lat            : Vĩ độ nút cuối v.
+- v_lon            : Kinh độ nút cuối v.
+
+5. DU LIEU THOI TIET MO RONG VA CANH BAO KHONG PHAN (MOI BO SUNG)
+----------------------------------------------------------------
+5.1. data/tsn_weather_openmeteo_ring.csv (20 cot - Open-Meteo 5 diem)
+- recorded_at          : Thoi diem ghi nhan (YYYY-MM-DD HH:MM:SS).
+- point_id             : Diem quan trac (CENTER_VVTS, NE_25NM, SW_25NM, NW_25NM, SE_25NM).
+- req_lat, req_lon     : Toa do yeu cau.
+- grid_lat, grid_lon   : Toa do luoi thoi tiet thuc te Open-Meteo tra ve.
+- obsTime              : Moc thoi gian ban tin (gio dia phuong Asia/Ho_Chi_Minh).
+- temperature_2m       : Nhiet do o do cao 2m (do C).
+- precipitation, rain  : Tong luong mua & luong mua thuan tuy (mm).
+- cloud_cover          : Ty le may che phu (%).
+- wind_speed_10m       : Toc do gio be mat 10m (km/h).
+- wind_direction_10m   : Huong gio 10m (do).
+- wind_gusts_10m       : Gio giat be mat 10m (km/h).
+- cape, cape_next_1h   : Chi so bat on dinh doi luu CAPE hien tai & +1h (J/kg; cang cao cang de giong).
+- wind_speed_850hPa    : Toc do gio tang 850 hPa (~1.500m, do cao tiep can) (km/h).
+- wind_direction_850hPa: Huong gio tang 850 hPa (do).
+- precip_prob          : Xac suat mua gio hien tai (%).
+- precip_prob_next_1h  : Xac suat mua gio ke tiep +1h (%).
+
+5.2. data/vn_nearby_metar.csv (15 cot - 7 san bay VN)
+- recorded_at, icaoId, reportTime, temp, dewp, wdir, wspd, wgst, visib, altim, wxString, rawOb
+- fltCat               : Phan loai dieu kien bay (VFR, MVFR, IFR, LIFR).
+- has_convective_cloud : Co danh dau may thap tich/giong TCU hoac CB (1/0).
+- clouds_summary       : Tom tat cac lop may va do cao tran may (feet).
+
+5.3. data/vvhm_sigmet.csv (13 cot - SIGMET FIR Ho Chi Minh & lan can)
+- recorded_at, icaoId, firId, firName, seriesId, hazard, qualifier, base, top,
+  validTimeFrom, validTimeTo, coords (JSON da giac vùng nguy hiem), rawSigmet.
+
+6. DU LIEU TINH THAM CHIEU TRONG THU MUC static/
+-----------------------------------------------
+- static/tsn_runways.csv         : Toa do 4 dau nguong va huong that 2 duong bang 07L/25R & 07R/25L.
+- static/tsn_navaids.csv         : 9 dai dan duong (TSN VOR-DME, NDB...) trong ban kinh 60 NM quanh VVTS.
+- static/aircraft_wtc_lookup.csv : Bang tra 2.640 ma tau bay ICAO Doc 8643 (WTC: H/M/L, EngineType, EngineCount).
+- static/tsn_airport_info.json   : Metadata san bay VVTS tu AviationWeather.
+========================================================================

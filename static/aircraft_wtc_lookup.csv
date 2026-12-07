@@ -1,0 +1,2641 @@
+﻿Designator,WTC,EngineType,EngineCount,AircraftDescription,Description,ManufacturerCode,ModelFullName
+A002,L,Piston,1,Gyrocopter,G1P,IRKUT,A-002
+A1,M,Piston,1,LandPlane,L1P,DOUGLAS,AD Skyraider
+A10,M,Jet,2,LandPlane,L2J,FAIRCHILD (1),A-10 Thunderbolt 2
+A109,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,A-109
+A119,L,Turboprop/Turboshaft,1,Helicopter,H1T,AGUSTA,A-119 Koala
+A122,L,Piston,1,LandPlane,L1P,AEROTEC (1),A-122 Uirapuru
+A124,H,Jet,4,LandPlane,L4J,ANTONOV,An-124 Ruslan
+A129,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,A-129 Mangusta
+A139,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AW-139
+A140,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-140
+A148,M,Jet,2,LandPlane,L2J,ANTONOV,An-148
+A149,M,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AW-149
+A158,M,Jet,2,LandPlane,L2J,ANTONOV,An-158
+A16,L,Piston,1,LandPlane,L1P,AVIADESIGN,A-16 Sport Falcon
+A169,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTAWESTLAND,AW-169
+A178,M,Jet,2,LandPlane,L2J,ANTONOV,An-178
+A189,M,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTAWESTLAND,AW-189
+A19,L,Piston,1,LandPlane,L1P,AEROPRACT,A-19
+A19N,M,Jet,2,LandPlane,L2J,AIRBUS,A-319neo
+A20,M,Piston,2,LandPlane,L2P,DOUGLAS,A-20 Havoc
+A205,L,Piston,1,Gyrocopter,G1P,OSKBES-MAI,MAI-205
+A20N,M,Jet,2,LandPlane,L2J,AIRBUS,A-320neo
+A21,L,Piston,1,LandPlane,L1P,AEROPRACT,A-21 Solo
+A210,L,Piston,1,LandPlane,L1P,AQUILA,A-210
+A211,L,Piston,1,LandPlane,L1P,ALFA-M,A-211
+A21N,M,Jet,2,LandPlane,L2J,AIRBUS,A-321neo
+A22,L,Piston,1,LandPlane,L1P,SADLER,A-22 Piranha
+A223,L,Piston,1,LandPlane,L1P,OSKBES-MAI,Kityonok
+A225,H,Jet,6,LandPlane,L6J,ANTONOV,An-225 Mriya
+A23,L,Piston,1,LandPlane,L1P,AEROPRACT,A-23 Dragon
+A25,L,Piston,1,Amphibian,A1P,AEROPRACT,A-25 Breeze
+A251,L,Piston,2,Amphibian,A2P,AVIATIK-ALYANS,Aleks-251
+A27,L,Piston,1,LandPlane,L1P,AEROPRACT,A-27
+A270,L,Turboprop/Turboshaft,1,LandPlane,L1T,AERO (2),Ae-270 Ibis
+A29,L,Piston,1,LandPlane,L1P,AVANTAGE,A-29
+A2RT,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAZAN,Ansat 2RT
+A3,M,Jet,2,LandPlane,L2J,DOUGLAS,A-3 Skywarrior
+A306,H,Jet,2,LandPlane,L2J,AIRBUS,A-300B4-600
+A30B,H,Jet,2,LandPlane,L2J,AIRBUS,A-300B2
+A31,L,Piston,1,LandPlane,L1P,AVANTAGE,A-31 Spectrum
+A310,H,Jet,2,LandPlane,L2J,AIRBUS,A-310
+A318,M,Jet,2,LandPlane,L2J,AIRBUS,Elite
+A319,M,Jet,2,LandPlane,L2J,AIRBUS,VC-1 ACJ
+A320,M,Jet,2,LandPlane,L2J,AIRBUS,A-320 Prestige
+A321,M,Jet,2,LandPlane,L2J,AIRBUS,A-321
+A33,L,Piston,1,LandPlane,L1P,AEROPRACT,A-33
+A332,H,Jet,2,LandPlane,L2J,AIRBUS,A-330-200 Voyager
+A333,H,Jet,2,LandPlane,L2J,AIRBUS,A-330-300
+A339,H,Jet,2,LandPlane,L2J,AIRBUS,A-330-900
+A342,H,Jet,4,LandPlane,L4J,AIRBUS,A-340-200 Prestige
+A343,H,Jet,4,LandPlane,L4J,AIRBUS,A-340-300 Prestige
+A345,H,Jet,4,LandPlane,L4J,AIRBUS,A-340-500 Prestige
+A346,H,Jet,4,LandPlane,L4J,AIRBUS,A-340-600 Prestige
+A35,L,Piston,1,LandPlane,L1P,AVANTAGE,A-35 Scanner
+A359,H,Jet,2,LandPlane,L2J,AIRBUS,A-350-900 XWB
+A35K,H,Jet,2,LandPlane,L2J,AIRBUS,A-350-1000 XWB
+A37,L,Jet,2,LandPlane,L2J,CESSNA,318D Dragonfly
+A388,H,Jet,4,LandPlane,L4J,AIRBUS,A-380-800 Prestige
+A3ST,H,Jet,2,LandPlane,L2J,AIRBUS,A-300ST Beluga
+A4,M,Jet,1,LandPlane,L1J,DOUGLAS,A-4 Skyhawk
+A400,H,Turboprop/Turboshaft,4,LandPlane,L4T,AIRBUS,A-400M Atlas
+A5,L,Piston,1,Amphibian,A1P,ICON,A-5
+A50,H,Jet,4,LandPlane,L4J,BERIEV,A-50
+A500,L,Piston,2,LandPlane,L2P,ADAM (2),A-500
+A504,L,Piston,1,LandPlane,L1P,AVRO,504
+A6,M,Jet,2,LandPlane,L2J,GRUMMAN,A-6 Intruder
+A600,L,Piston,1,Helicopter,H1P,ROTORWAY,A-600 Talon
+A660,L,Turboprop/Turboshaft,1,LandPlane,L1T,AYRES,S-2R-T660 Turbo Thrush
+A7,M,Jet,1,LandPlane,L1J,LTV,A-7 Corsair 2
+A700,L,Jet,2,LandPlane,L2J,ADAM (2),A-700 AdamJet
+A743,M,Jet,2,LandPlane,L2J,ANTONOV,An-74-300
+A748,M,Turboprop/Turboshaft,2,LandPlane,L2T,AIL,748
+A890,L,Piston,1,LandPlane,L1P,AVIATIKA,MAI-890
+A9,L,Piston,1,LandPlane,L1P,AAMSA,A-9 Quail
+A900,L,Piston,1,LandPlane,L1P,AVIATIKA,Acrobat
+A910,L,Piston,1,LandPlane,L1P,AVIATIKA,MAI-910
+AA1,L,Piston,1,LandPlane,L1P,AMERICAN,AA-1 Tr2
+AA37,L,Piston,2,LandPlane,L2P,AEROPRACT,A-37
+AA5,L,Piston,1,LandPlane,L1P,AMERICAN,AA-5 Traveler
+AAT3,L,Piston,1,LandPlane,L1P,AERO (3),AT-3
+AAT4,L,Piston,1,LandPlane,L1P,AERO (3),AT-4
+AB11,L,Piston,1,LandPlane,L1P,AERO BOERO,AB-115
+AB15,L,Piston,1,LandPlane,L1P,AERO BOERO,AB-150
+AB18,L,Piston,1,LandPlane,L1P,AERO BOERO,AB-180
+AB95,L,Piston,1,LandPlane,L1P,AERO BOERO,AB-95
+AC10,L,Piston,1,Gyrocopter,G1P,FD-COMPOSITES,AC-10 Arrow-Copter
+AC11,L,Piston,1,LandPlane,L1P,COMMANDER,Commander 114
+AC31,L,Turboprop/Turboshaft,1,Helicopter,H1T,AVICOPTER,AC-311
+AC33,M,Turboprop/Turboshaft,3,Helicopter,H3T,AVICOPTER,AC-313
+AC4,L,Piston,1,LandPlane,L1P,LIGHT WING,AC-4
+AC50,L,Piston,2,LandPlane,L2P,AERO (1),Commander 500
+AC52,L,Piston,2,LandPlane,L2P,AERO (1),Commander 520
+AC56,L,Piston,2,LandPlane,L2P,AERO (1),Commander 560
+AC5A,L,Piston,1,LandPlane,L1P,NANJING,AC-500 Aircar
+AC5M,L,Piston,1,LandPlane,L1P,AVIASTROITEL,AC-5M
+AC68,L,Piston,2,LandPlane,L2P,AERO (1),Commander 680 Super
+AC6L,L,Piston,2,LandPlane,L2P,AERO COMMANDER,680FL Grand Commander
+AC72,L,Piston,2,LandPlane,L2P,AERO (1),Commander 720 Alti Cruiser
+AC80,L,Turboprop/Turboshaft,2,LandPlane,L2T,AERO COMMANDER,680T Turbo Commander
+AC90,L,Turboprop/Turboshaft,2,LandPlane,L2T,GULFSTREAM AEROSPACE,690 Jetprop Commander 840
+AC95,L,Turboprop/Turboshaft,2,LandPlane,L2T,GULFSTREAM AEROSPACE,695 Jetprop Commander 980
+ACAM,L,Piston,2,LandPlane,L2P,LEZA,Air Cam
+ACAR,L,Piston,1,LandPlane,L1P,AUSTER,Autocar
+ACED,L,Piston,1,LandPlane,L1P,POWELL,Acey Deucy
+ACJR,L,Piston,1,Amphibian,A1P,SPENCER,Air Car Junior
+ACPL,L,Piston,1,LandPlane,L1P,OPTION AIR,Acapella
+ACR2,L,Piston,1,LandPlane,L1P,ACRO SPORT,Acro-Sport 2
+ACRD,L,Piston,2,LandPlane,L2P,AVIA (3),Accord
+ACRO,L,Piston,1,LandPlane,L1P,ACRO SPORT,Acro-Sport 1
+ACSR,L,Piston,1,LandPlane,L1P,VICTA,Aircruiser
+AD20,L,Piston,1,LandPlane,L1P,BEIJING KEYUAN,AD-200
+ADEL,L,Piston,1,Gyrocopter,G1P,USTINOV,Adel
+ADVE,L,Piston,1,LandPlane,L1P,AUSTER,Adventurer
+ADVN,L,Piston,1,Amphibian,A1P,ADVENTURE AIR,Adventurer
+AE45,L,Piston,2,LandPlane,L2P,AERO (2),45
+AEA1,L,Piston,1,LandPlane,L1P,AMERICAN EAGLE,A-1
+AERK,L,Piston,1,LandPlane,L1P,AERONCA,K Scout
+AEST,L,Piston,2,LandPlane,L2P,AEROSTAR (1),600
+AFOX,L,Piston,1,LandPlane,L1P,HALLEY,Apollo Fox
+AG02,L,Piston,1,LandPlane,L1P,GATARD,AG-02 Poussin
+AGSH,L,Piston,1,Amphibian,A1P,AERO GARE,Sea Hawker
+AI10,L,Piston,1,LandPlane,L1P,IKAR,Ai-10 Ikar
+AIGT,L,Piston,1,LandPlane,L1P,AUSTER,Aiglet Trainer
+AIRD,L,Piston,1,LandPlane,L1P,BEAGLE,A-109 Airedale
+AIRL,L,Piston,2,LandPlane,L2P,AERONIX,Airelle
+AJ27,M,Jet,2,LandPlane,L2J,COMAC,Xiangfeng
+AJET,M,Jet,2,LandPlane,L2J,AOI,Alpha Jet
+AK1,L,Piston,1,LandPlane,L1P,AKAFLIEG KARLSRUHE,AK-1
+AKOY,L,Piston,1,Amphibian,A1P,LISA,Akoya
+AKRO,L,Piston,1,LandPlane,L1P,STEPHENS,Akro
+ALBU,L,Piston,1,LandPlane,L1P,AVIATION DEVELOPMENT,Alaskan Bushmaster
+ALC1,L,Piston,1,LandPlane,L1P,ALTAIR COELHO,AC-11
+ALGR,L,Piston,1,LandPlane,L1P,FANTASY AIR,Allegro
+ALH,L,Turboprop/Turboshaft,2,Helicopter,H2T,HINDUSTAN,ALH Dhruv
+ALIG,L,Piston,1,LandPlane,L1P,ARION,Lightning
+ALIZ,M,Turboprop/Turboshaft,1,LandPlane,L1T,BREGUET,1050 Alizé
+ALO2,L,Turboprop/Turboshaft,1,Helicopter,H1T,AEROSPATIALE,Alouette 2
+ALO3,L,Turboprop/Turboshaft,1,Helicopter,H1T,AEROSPATIALE,Alouette 3
+ALPI,L,Piston,1,LandPlane,L1P,AUSTER,Alpine
+ALSL,L,Piston,1,LandPlane,L1P,AIRLONY,Skylane
+ALTO,L,Piston,1,LandPlane,L1P,DIRECT FLY,Alto
+AM3,L,Piston,1,LandPlane,L1P,AERFER-AERMACCHI,AM-3
+AMX,M,Jet,1,LandPlane,L1J,AERITALIA,AMX Ghibli
+AN12,M,Turboprop/Turboshaft,4,LandPlane,L4T,ANTONOV,An-12
+AN2,L,Piston,1,LandPlane,L1P,AICSA,An-2
+AN22,H,Turboprop/Turboshaft,4,LandPlane,L4T,ANTONOV,An-22 Antheus
+AN24,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-24
+AN26,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-26
+AN28,L,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-28
+AN3,L,Turboprop/Turboshaft,1,LandPlane,L1T,ANTONOV,An-3
+AN30,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-30
+AN32,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-32
+AN38,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-38
+AN70,M,Turboprop/Turboshaft,4,LandPlane,L4T,ANTONOV,An-70
+AN72,M,Jet,2,LandPlane,L2J,ANTONOV,An-72
+AN8,M,Turboprop/Turboshaft,2,LandPlane,L2T,ANTONOV,An-8
+ANGL,L,Piston,2,LandPlane,L2P,ANGEL,44 Angel
+ANKA,L,Piston,1,LandPlane,L1P,TAI,Anka
+ANSN,L,Piston,2,LandPlane,L2P,AVRO,652 Anson
+ANST,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAZAN,Ansat
+AP20,L,Piston,1,LandPlane,L1P,AEROPRAKT,A-20
+AP22,L,Piston,1,LandPlane,L1P,AEROPRAKT,A-22
+AP24,L,Piston,1,Amphibian,A1P,AEROPRAKT,A-24 Viking
+AP26,L,Piston,2,LandPlane,L2P,AEROPRAKT,A-26 Twin Vista
+AP28,L,Piston,2,LandPlane,L2P,AEROPRAKT,A-28 Victor
+AP32,L,Piston,1,LandPlane,L1P,AEROPRAKT,A-32 Vixxen
+AP36,L,Piston,2,LandPlane,L2P,AEROPRAKT,A-36 Vulcan
+APM2,L,Piston,1,LandPlane,L1P,ISSOIRE,APM-20 Lionceau
+APM3,L,Piston,1,LandPlane,L1P,ISSOIRE,APM-30 Lion
+APM4,L,Piston,1,LandPlane,L1P,ISSOIRE,APM-40 Simba
+APUP,L,Piston,1,LandPlane,L1P,AEROPUP,Aeropup
+AR11,L,Piston,1,LandPlane,L1P,AERONCA,11 Chief
+AR15,L,Piston,1,LandPlane,L1P,AERONCA,15 Sedan
+AR50,L,Piston,1,LandPlane,L1P,AERONCA,50 Chief
+AR5T,L,Piston,1,LandPlane,L1P,AERONCA,50 Tandem
+AR65,L,Piston,1,LandPlane,L1P,AERONCA,65 Super Chief
+AR6T,L,Piston,1,LandPlane,L1P,AERONCA,60 Tandem
+AR79,L,Piston,1,LandPlane,L1P,ARADO,Ar-79
+ARCE,L,Electric,1,LandPlane,L1E,SCHEMPP-HIRTH,Arcus E
+ARCP,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Arcus T
+ARES,L,Jet,1,LandPlane,L1J,RUTAN,151 Ares
+ARKS,L,Piston,1,LandPlane,L1P,ACEAIR,A-200 Aeriks 200
+ARON,L,Piston,1,LandPlane,L1P,GENERAL AVIA,Airone
+ARV1,L,Piston,1,LandPlane,L1P,ARV,ARV-1 Super 2
+ARVA,L,Turboprop/Turboshaft,2,LandPlane,L2T,IAI,101 Arava
+ARWF,L,Piston,1,LandPlane,L1P,ARROW (1),F Sport
+AS02,L,Piston,1,LandPlane,L1P,FFA,AS-202-15 Bravo
+AS14,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASK-14
+AS16,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASK-16
+AS20,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASW-20TOP
+AS21,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASK-21Mi
+AS22,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASW-22BE
+AS24,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASW-24E
+AS25,L,Piston,1,LandPlane,L1P,BINDER (2),ASH-25EB
+AS26,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASH-26E
+AS28,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASW-28E
+AS29,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASW-27-18E
+AS2T,L,Turboprop/Turboshaft,1,LandPlane,L1T,FFA,AS-202-32TP Turbine Bravo
+AS30,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASH-30Mi
+AS31,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASH-31Mi
+AS32,M,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,AS-332B1 Super Puma
+AS3B,M,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,AS-332L2 Super Puma Mk2
+AS50,L,Turboprop/Turboshaft,1,Helicopter,H1T,AEROSPATIALE,AS-350 AStar
+AS55,L,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,AS-355 Ecureuil 2
+AS65,L,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,AS-365 Dauphin 2
+AS80,L,Piston,1,LandPlane,L1P,STARCK,AS-80 Holiday
+ASO4,L,Piston,1,LandPlane,L1P,ASSO AEREI,Asso 4 Whisky
+ASTO,L,Piston,1,LandPlane,L1P,TECNAM,Astore
+ASTR,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G100
+AT2P,L,Piston,1,LandPlane,L1P,AIR TRACTOR,AT-250
+AT3,M,Jet,2,LandPlane,L2J,AIDC,AT-3 Tzu-Chung
+AT3P,L,Piston,1,LandPlane,L1P,AIR TRACTOR,AT-300
+AT3T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIR TRACTOR,AT-302
+AT43,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-42-300
+AT44,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-42-400
+AT45,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-42-500
+AT46,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-42-600
+AT5P,L,Piston,1,LandPlane,L1P,AIR TRACTOR,AT-501
+AT5T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIR TRACTOR,AT-502
+AT6T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIR TRACTOR,AT-602
+AT72,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-72-201
+AT73,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-72-211
+AT75,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-72-500
+AT76,M,Turboprop/Turboshaft,2,LandPlane,L2T,ATR,ATR-72-600
+AT8T,L/M,Turboprop/Turboshaft,1,LandPlane,L1T,AIR TRACTOR,AT-802
+ATAC,L,Piston,1,LandPlane,L1P,AIRCRAFT TECHNOLOGIES,Acro 1
+ATG1,L,Jet,2,LandPlane,L2J,ATG,ATG-1 Javelin
+ATIS,L,Piston,1,LandPlane,L1P,AIRCRAFT TECHNOLOGIES,Atlantis
+ATL,L,Piston,1,LandPlane,L1P,ROBIN,ATL
+ATLA,M,Turboprop/Turboshaft,2,LandPlane,L2T,BREGUET,1150 Atlantic
+ATP,M,Turboprop/Turboshaft,2,LandPlane,L2T,BRITISH AEROSPACE,ATP
+ATTL,L,Piston,1,LandPlane,L1P,EURONEF,ATTL-1
+AU11,L,Piston,1,LandPlane,L1P,BEAGLE-AUSTER,Auster AOP11
+AUJ2,L,Piston,1,LandPlane,L1P,AUSTER,Arrow
+AUJ4,L,Piston,1,LandPlane,L1P,AUSTER,Archer
+AUS3,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (2),Auster 3
+AUS4,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (2),Auster 4
+AUS5,L,Piston,1,LandPlane,L1P,AUSTER,Auster 5
+AUS6,L,Piston,1,LandPlane,L1P,AUSTER,6A
+AUS7,L,Piston,1,LandPlane,L1P,AUSTER,Auster T7
+AUS9,L,Piston,1,LandPlane,L1P,AUSTER,Auster AOP9
+AV68,L,Piston,1,LandPlane,L1P,ALPLA,AVO-68 Samburo
+AVAM,L,Piston,1,Amphibian,A1P,AVID,Avid Amphibian
+AVID,L,Piston,1,LandPlane,L1P,AIRDALE,Avid Flyer
+AVIN,L,Piston,1,LandPlane,L1P,AVRO,594 Avian
+AVK4,L,Turboprop/Turboshaft,2,LandPlane,L2T,AVTEK,400
+AVLN,L,Turboprop/Turboshaft,1,Amphibian,A1T,AIRMASTER,Avalon 680
+AVTR,L,Piston,1,Amphibian,A1P,AERO ADVENTURE,Aventura 2
+B06,L,Turboprop/Turboshaft,1,Helicopter,H1T,AGUSTA,AB-206 JetRanger
+B06T,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,206LT TwinRanger
+B1,H,Jet,4,LandPlane,L4J,ROCKWELL,B-1 Lancer
+B103,L,Piston,2,Amphibian,A2P,BERIEV,Be-103 Bekas
+B105,L,Turboprop/Turboshaft,2,Helicopter,H2T,BOLKOW,BO-105
+B13,L,Piston,1,LandPlane,L1P,AKAFLIEG BERLIN,B-13
+B14A,L,Piston,1,LandPlane,L1P,BELLANCA,14 Cruisair
+B14B,L,Piston,1,LandPlane,L1P,DOWNER,14 Bellanca 260
+B14C,L,Piston,1,LandPlane,L1P,BELLANCA,14 Bellanca 260A
+B150,L,Turboprop/Turboshaft,1,Helicopter,H1T,WINNER,B-150
+B17,M,Piston,4,LandPlane,L4P,BOEING,B-17 Flying Fortress
+B18T,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,18 (turbine)
+B190,M,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,1900
+B2,H,Jet,4,LandPlane,L4J,NORTHROP,B-2 Spirit
+B209,L,Piston,1,LandPlane,L1P,BOLKOW,BO-209 Monsun
+B212,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AB-212
+B214,M,Turboprop/Turboshaft,1,Helicopter,H1T,BELL,214A Isfahan
+B222,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,222
+B23,M,Piston,2,LandPlane,L2P,DOUGLAS,B-23 Dragon
+B230,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,230
+B24,M,Piston,4,LandPlane,L4P,CONSOLIDATED,B-24 Liberator
+B25,M,Piston,2,LandPlane,L2P,NORTH AMERICAN,B-25 Mitchell
+B26,M,Piston,2,LandPlane,L2P,DOUGLAS,A-26 Invader
+B26M,M,Piston,2,LandPlane,L2P,MARTIN,179 Marauder
+B29,M,Piston,4,LandPlane,L4P,BOEING,B-29 Superfortress
+B305,L,Piston,1,Helicopter,H1P,BRANTLY,305
+B350,L/M,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,300 (B300) Super King Air 350
+B360,L,Piston,1,LandPlane,L1P,YAKOVLEV AIRCRAFT,Bear 360
+B36T,L,Turboprop/Turboshaft,1,LandPlane,L1T,ALLISON,36 Turbine Bonanza
+B37M,M,Jet,2,LandPlane,L2J,BOEING,BBJ (737 MAX 7)
+B38M,M,Jet,2,LandPlane,L2J,BOEING,BBJ (737 MAX 8)
+B39M,M,Jet,2,LandPlane,L2J,BOEING,BBJ (737 MAX 9)
+B407,L,Turboprop/Turboshaft,1,Helicopter,H1T,BELL,407
+B412,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AB-412
+B427,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,427
+B429,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,429 GlobalRanger
+B430,L,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,430
+B461,M,Jet,4,LandPlane,L4J,BRITISH AEROSPACE,BAe-146-100
+B462,M,Jet,4,LandPlane,L4J,BRITISH AEROSPACE,BAe-146-200
+B463,M,Jet,4,LandPlane,L4J,BRITISH AEROSPACE,BAe-146-300
+B47G,L,Piston,1,Helicopter,H1P,AGUSTA,AB-47G
+B47J,L,Piston,1,Helicopter,H1P,AGUSTA,AB-47J
+B47T,L,Turboprop/Turboshaft,1,Helicopter,H1T,SOLOY,Bell 47
+B505,L,Turboprop/Turboshaft,1,Helicopter,H1T,BELL,505 Jet Ranger X
+B52,H,Jet,8,LandPlane,L8J,BOEING,B-52 Stratofortress
+B525,M,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,525 Relentless
+B58T,L,Piston,2,LandPlane,L2P,BEECH,58P Pressurized Baron
+B60,L,Piston,1,LandPlane,L1P,BOISAVIA,B-60 Mercurey
+B609,M,Turboprop/Turboshaft,2,Tilt-wing,T2T,AGUSTAWESTLAND,AW-609
+B60T,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,60 Royal Turbine Duke
+B701,M,Jet,4,LandPlane,L4J,BOEING,707-100
+B703,H,Jet,4,LandPlane,L4J,BOEING,707-300
+B712,M,Jet,2,LandPlane,L2J,BOEING,717-200
+B720,M,Jet,4,LandPlane,L4J,BOEING,720
+B721,M,Jet,3,LandPlane,L3J,BOEING,727-100
+B722,M,Jet,3,LandPlane,L3J,BOEING,727-200
+B732,M,Jet,2,LandPlane,L2J,BOEING,737-200
+B733,M,Jet,2,LandPlane,L2J,BOEING,737-300
+B734,M,Jet,2,LandPlane,L2J,BOEING,737-400
+B735,M,Jet,2,LandPlane,L2J,BOEING,737-500
+B736,M,Jet,2,LandPlane,L2J,BOEING,737-600
+B737,M,Jet,2,LandPlane,L2J,BOEING,737-700
+B738,M,Jet,2,LandPlane,L2J,BOEING,737-800
+B739,M,Jet,2,LandPlane,L2J,BOEING,737-900
+B741,H,Jet,4,LandPlane,L4J,BOEING,747-100
+B742,H,Jet,4,LandPlane,L4J,BOEING,747-200
+B743,H,Jet,4,LandPlane,L4J,BOEING,747-300
+B744,H,Jet,4,LandPlane,L4J,BOEING,"747-400 (international, winglets)"
+B748,H,Jet,4,LandPlane,L4J,BOEING,747-8
+B74D,H,Jet,4,LandPlane,L4J,BOEING,"747-400 (domestic, no winglets)"
+B74R,H,Jet,4,LandPlane,L4J,BOEING,747SR
+B74S,H,Jet,4,LandPlane,L4J,BOEING,747SP
+B752,M,Jet,2,LandPlane,L2J,BOEING,757-200
+B753,M,Jet,2,LandPlane,L2J,BOEING,757-300
+B762,H,Jet,2,LandPlane,L2J,BOEING,767-200
+B763,H,Jet,2,LandPlane,L2J,BOEING,767-300
+B764,H,Jet,2,LandPlane,L2J,BOEING,767-400
+B772,H,Jet,2,LandPlane,L2J,BOEING,777-200
+B773,H,Jet,2,LandPlane,L2J,BOEING,777-300
+B778,H,Jet,2,LandPlane,L2J,BOEING,777-8
+B779,H,Jet,2,LandPlane,L2J,BOEING,777-9
+B77L,H,Jet,2,LandPlane,L2J,BOEING,777-200LR
+B77W,H,Jet,2,LandPlane,L2J,BOEING,777-300ER
+B788,H,Jet,2,LandPlane,L2J,BOEING,787-8 Dreamliner
+B789,H,Jet,2,LandPlane,L2J,BOEING,787-9 Dreamliner
+B78X,H,Jet,2,LandPlane,L2J,BOEING,787-10 Dreamliner
+BA11,M,Jet,2,LandPlane,L2J,BAC,111 One-Eleven
+BABY,L,Piston,1,Helicopter,H1P,CANADIAN HOME ROTORS,Baby Belle
+BAR6,L,Piston,1,LandPlane,L1P,BARR,BarrSix
+BARC,L,Piston,1,LandPlane,L1P,BUETHE,Barracuda
+BASS,L,Piston,2,LandPlane,L2P,BEAGLE,B-206
+BBAT,L,Piston,1,LandPlane,L1P,BRADLEY,Aerobat
+BBIR,L,Piston,1,LandPlane,L1P,HOVEY,Beta Bird
+BCA3,L,Piston,1,LandPlane,L1P,BUHL,CA-3 Sport Airsedan
+BCAT,L,Piston,1,LandPlane,L1P,GRUMMAN,Bearcat
+BCS1,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-500 CSeries CS100
+BCS3,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-500 CSeries CS300
+BD10,L,Jet,1,LandPlane,L1J,BEDE,BD-10
+BD12,L,Piston,1,LandPlane,L1P,BEDE,BD-12
+BD17,L,Piston,1,LandPlane,L1P,BEDE,BD-17 Nuggett
+BD4,L,Piston,1,LandPlane,L1P,BEDE,BD-4
+BD5,L,Piston,1,LandPlane,L1P,ALTURAIR,BD-5B Micro
+BD5J,L,Jet,1,LandPlane,L1J,ALTURAIR,BD-5J Micro
+BD5T,L,Turboprop/Turboshaft,1,LandPlane,L1T,BD-MICRO,BD-5T Micro
+BDOG,L,Piston,1,LandPlane,L1P,BEAGLE,B-125 Bulldog
+BE10,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,100 King Air
+BE12,M,Turboprop/Turboshaft,2,Amphibian,A2T,BERIEV,Be-12 Tchaika
+BE17,L,Piston,1,LandPlane,L1P,BEECH,17 Staggerwing
+BE18,L,Piston,2,LandPlane,L2P,BEECH,18 (piston)
+BE19,L,Piston,1,LandPlane,L1P,BEECH,19 Musketeer Sport
+BE20,L/M,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,200 Super King Air
+BE23,L,Piston,1,LandPlane,L1P,BEECH,23 Musketeer
+BE24,L,Piston,1,LandPlane,L1P,BEECH,24 Musketeer Super
+BE30,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,300 Super King Air
+BE32,M,Turboprop/Turboshaft,2,LandPlane,L2T,BERIEV,Be-30
+BE33,L,Piston,1,LandPlane,L1P,BEECH,33 Bonanza
+BE35,L,Piston,1,LandPlane,L1P,BEECH,35 Bonanza
+BE36,L,Piston,1,LandPlane,L1P,BEECH,A36 Bonanza 36
+BE40,M,Jet,2,LandPlane,L2J,BEECH,400 Beechjet
+BE45,M,Jet,2,LandPlane,L2J,HAWKER BEECHCRAFT,450
+BE50,L,Piston,2,LandPlane,L2P,BEECH,50 Twin Bonanza
+BE55,L,Piston,2,LandPlane,L2P,BEECH,55 Baron
+BE56,L,Piston,2,LandPlane,L2P,BEECH,56 Turbo Baron
+BE58,L,Piston,2,LandPlane,L2P,BEECH,58 Baron
+BE60,L,Piston,2,LandPlane,L2P,BEECH,60 Duke
+BE65,L,Piston,2,LandPlane,L2P,BEECH,65 Queen Air
+BE70,L,Piston,2,LandPlane,L2P,BEECH,70 Queen Air
+BE76,L,Piston,2,LandPlane,L2P,BEECH,76 Duchess
+BE77,L,Piston,1,LandPlane,L1P,BEECH,77 Skipper
+BE80,L,Piston,2,LandPlane,L2P,BEECH,80 Queen Air
+BE88,L,Piston,2,LandPlane,L2P,BEECH,88 Queen Air
+BE95,L,Piston,2,LandPlane,L2P,BEECH,95 Travel Air
+BE99,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,99 Airliner
+BE9L,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,90 (A90) King Air
+BE9T,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,90 (F90) King Air
+BEAR,L,Piston,1,LandPlane,L1P,AVIPRO,Bearhawk
+BELF,M,Turboprop/Turboshaft,4,LandPlane,L4T,SHORT,Belfast
+BER2,M,Jet,2,Amphibian,A2J,BERIEV,Altair
+BER4,M,Jet,2,Amphibian,A2J,BERIEV,A-40 Albatross
+BETA,L,Piston,1,LandPlane,L1P,ROLLASON,Beta
+BEVR,L,Piston,1,LandPlane,L1P,ASAP,Beaver
+BF19,L,Piston,1,LandPlane,L1P,PODESVA,Bf-109G-2
+BFIT,L,Piston,1,LandPlane,L1P,BRISTOL,F-2B Fighter
+BILO,L,Piston,1,LandPlane,L1P,PENA,Bilouis
+BIPL,L,Piston,1,LandPlane,L1P,EAA,Biplane
+BIRD,L,Piston,1,LandPlane,L1P,TAYLOR (3),Bird
+BISC,L,Piston,1,LandPlane,L1P,BILSAM,Sky Cruiser
+BK17,L,Turboprop/Turboshaft,2,Helicopter,H2T,CASA,BK-117
+BKUT,L,Piston,1,LandPlane,L1P,BERKUT,Berkut
+BL11,L,Piston,1,LandPlane,L1P,BLERIOT,11
+BL17,L,Piston,1,LandPlane,L1P,ALEXANDRIA,17 Super Viking
+BL19,L,Piston,1,LandPlane,L1P,AVIABELLANCA,19 Skyrocket
+BL8,L,Piston,1,LandPlane,L1P,AMERICAN CHAMPION,8 Scout
+BLBU,L,Piston,1,LandPlane,L1P,AMEUR,Altania
+BLCF,H,Jet,4,LandPlane,L4J,BOEING,747-400LCF Dreamlifter
+BLEN,L,Piston,2,LandPlane,L2P,BRISTOL,149 Blenheim
+BLKS,L,Piston,1,LandPlane,L1P,AIRCRAFT SPRUCE,Baby Lakes
+BM6,L,Piston,1,LandPlane,L1P,MARANDA,BM-6 Lark
+BMAN,L,Piston,1,LandPlane,L1P,AAK,Bushman
+BN2P,L,Piston,2,LandPlane,L2P,AVIONS FAIREY,BN-2A Defender
+BN2T,L,Turboprop/Turboshaft,2,LandPlane,L2T,BRITTEN-NORMAN,BN-2T Defender 4000
+BOLT,L,Piston,1,LandPlane,L1P,STEEN,Skybolt
+BOOM,L,Piston,2,LandPlane,L2P,RUTAN,202 Boomerang
+BPAT,L,Piston,1,LandPlane,L1P,R & B,Bearhawk Patrol
+BPOD,L,Electric,4,LandPlane,L4E,RUTAN,367 BiPod
+BR14,L,Piston,1,LandPlane,L1P,BREGUET,14 Replica
+BR54,L,Piston,1,Gyrocopter,G1P,BARNETT,BRC-540
+BR60,L,Piston,1,LandPlane,L1P,BRUMBY,Brumby
+BR61,L,Piston,1,LandPlane,L1P,BRUMBY,610 Evolution
+BRAV,L,Piston,1,LandPlane,L1P,TECNAM,Bravo
+BRB2,L,Piston,1,Helicopter,H1P,BRANTLY,B-2
+BREZ,L,Piston,1,LandPlane,L1P,AEROSTYLE,Breezer
+BROU,L,Piston,1,LandPlane,L1P,MAX HOLSTE,Broussard
+BS60,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH-SFERMA,60 Marquis
+BSCA,H,Jet,4,LandPlane,L4J,BOEING,747SCA Shuttle Carrier
+BSTP,M,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,214ST SuperTransport
+BSTR,L,Piston,1,LandPlane,L1P,CUSTOM FLIGHT,Bright Star
+BT36,L,Piston,1,LandPlane,L1P,BEECH,A36TC Bonanza
+BTUB,L,Piston,1,LandPlane,L1P,KIMBREL,Dormoy Bathtub
+BTX1,L,Jet,1,LandPlane,L1J,BOEING,BTX-1
+BU20,L,Piston,3,LandPlane,L3P,AIRCRAFT HYDRO-FORMING,Bushmaster 2000
+BU31,L,Piston,1,LandPlane,L1P,AERO (2),C-104
+BU33,L,Piston,1,LandPlane,L1P,BITZ,Bü-133 Jungmeister
+BU81,L,Piston,1,LandPlane,L1P,BUCKER,Bestmann
+BUC,M,Jet,2,LandPlane,L2J,HAWKER SIDDELEY,Buccaneer
+BUCA,L,Piston,1,Amphibian,A1P,ADVANCED AEROMARINE,Mallard
+BULT,L,Piston,1,LandPlane,L1P,BROKAW,BJ-520 Bullet
+BUSH,L,Piston,1,LandPlane,L1P,RAINBOW SKYREACH,BushCat
+BX2,L,Piston,1,LandPlane,L1P,BRANDLI,BX-2 Cherry
+C02T,L,Turboprop/Turboshaft,2,LandPlane,L2T,AJI,Turbo Star 402
+C04T,L,Turboprop/Turboshaft,2,LandPlane,L2T,CESSNA,404 (turbine)
+C06T,L,Turboprop/Turboshaft,1,LandPlane,L1T,CESSNA,206 (turbine)
+C07T,L,Turboprop/Turboshaft,1,LandPlane,L1T,CESSNA,207 (turbine)
+C08T,L,Turboprop/Turboshaft,C,LandPlane,LCT,SOLOY,208 Dual-Pac Caravan
+C1,M,Jet,2,LandPlane,L2J,KAWASAKI,C-1
+C101,L,Jet,1,LandPlane,L1J,CASA,A-36 Halcón
+C10T,L,Turboprop/Turboshaft,1,LandPlane,L1T,ADVANCED AIRCRAFT,Spirit 750
+C119,M,Piston,2,LandPlane,L2P,FAIRCHILD (1),C-119 Flying Boxcar
+C120,L,Piston,1,LandPlane,L1P,CESSNA,120
+C123,M,Piston,2,LandPlane,L2P,FAIRCHILD (1),C-123 Provider
+C125,M,Piston,3,LandPlane,L3P,NORTHROP,C-125 Raider
+C130,M,Turboprop/Turboshaft,4,LandPlane,L4T,LOCKHEED,AC-130 Spectre
+C133,M,Turboprop/Turboshaft,4,LandPlane,L4T,DOUGLAS,C-133 Cargomaster
+C135,H,Jet,4,LandPlane,L4J,BOEING,NC-135
+C140,L,Piston,1,LandPlane,L1P,CESSNA,140
+C141,H,Jet,4,LandPlane,L4J,LOCKHEED,C-141 Starlifter
+C14T,L,Turboprop/Turboshaft,2,LandPlane,L2T,AJI,Turbo Star 414
+C15,M,Jet,4,LandPlane,L4J,MCDONNELL DOUGLAS,YC-15
+C150,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,150
+C152,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,152
+C160,M,Turboprop/Turboshaft,2,LandPlane,L2T,TRANSALL,C-160
+C162,L,Piston,1,LandPlane,L1P,CESSNA,162 Skycatcher
+C17,H,Jet,4,LandPlane,L4J,BOEING,C-17 Globemaster 3
+C170,L,Piston,1,LandPlane,L1P,CESSNA,170
+C172,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,172
+C175,L,Piston,1,LandPlane,L1P,CESSNA,175
+C177,L,Piston,1,LandPlane,L1P,CESSNA,177
+C180,L,Piston,1,LandPlane,L1P,CESSNA,180
+C182,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,182
+C185,L,Piston,1,LandPlane,L1P,AVIATECH,Super Cyclone
+C188,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,188
+C190,L,Piston,1,LandPlane,L1P,CESSNA,190
+C195,L,Piston,1,LandPlane,L1P,CESSNA,195
+C2,M,Turboprop/Turboshaft,2,LandPlane,L2T,GRUMMAN,C-2 Greyhound
+C205,L,Piston,1,LandPlane,L1P,CESSNA,205
+C206,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,206
+C207,L,Piston,1,LandPlane,L1P,CESSNA,207 Skywagon 207
+C208,L,Turboprop/Turboshaft,1,LandPlane,L1T,CESSNA,208 Caravan 1
+C210,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,210
+C212,M,Turboprop/Turboshaft,2,LandPlane,L2T,AIRBUS,C-212
+C21T,L,Turboprop/Turboshaft,2,LandPlane,L2T,ADVANCED AIRCRAFT,Regent 1500
+C22J,L,Jet,2,LandPlane,L2J,CAPRONI VIZZOLA,C-22J Ventura
+C240,L,Piston,1,LandPlane,L1P,CESSNA,T240 Corvalis TTx
+C25A,L,Jet,2,LandPlane,L2J,CESSNA,525A Citation CJ2
+C25B,L,Jet,2,LandPlane,L2J,CESSNA,525B Citation CJ3
+C25C,M,Jet,2,LandPlane,L2J,CESSNA,525C Citation CJ4
+C25M,L,Jet,2,LandPlane,L2J,CESSNA,525 Citation M2
+C270,L,Piston,1,LandPlane,L1P,CAUDRON,C-270 Luciole
+C27J,M,Turboprop/Turboshaft,2,LandPlane,L2T,ALENIA,C-27J Spartan
+C295,M,Turboprop/Turboshaft,2,LandPlane,L2T,AIRBUS,C-295
+C303,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,T303
+C309,L,Piston,1,LandPlane,L1P,CEA,CEA-309 Mehari
+C30J,M,Turboprop/Turboshaft,4,LandPlane,L4T,LOCKHEED MARTIN,MC-130J Hercules
+C310,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,310
+C320,L,Piston,2,LandPlane,L2P,CESSNA,320 Executive Skyknight
+C335,L,Piston,2,LandPlane,L2P,CESSNA,335
+C336,L,Piston,2,LandPlane,L2P,CESSNA,336 Skymaster
+C337,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,337
+C340,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,340
+C365,L,Turboprop/Turboshaft,1,LandPlane,L1T,EKW,C-3605
+C402,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,402
+C404,L,Piston,2,LandPlane,L2P,CESSNA,404 Titan
+C411,L,Piston,2,LandPlane,L2P,CESSNA,411
+C414,L,Piston,2,LandPlane,L2P,AVIONES COLOMBIA,414
+C42,L,Piston,1,LandPlane,L1P,IKARUS,Bison
+C421,L,Piston,2,LandPlane,L2P,CESSNA,421
+C425,L,Turboprop/Turboshaft,2,LandPlane,L2T,CESSNA,425 Conquest 1
+C441,L,Turboprop/Turboshaft,2,LandPlane,L2T,CESSNA,441 Conquest
+C46,M,Piston,2,LandPlane,L2P,CURTISS,C-46 Commando
+C5,H,Jet,4,LandPlane,L4J,LOCKHEED,C-5A/B Galaxy
+C500,L,Jet,2,LandPlane,L2J,CESSNA,500 Citation
+C501,L,Jet,2,LandPlane,L2J,CESSNA,501 Citation 1SP
+C510,L,Jet,2,LandPlane,L2J,CESSNA,510 Citation Mustang
+C525,L,Jet,2,LandPlane,L2J,CESSNA,525 Citation CJ1
+C526,L,Jet,2,LandPlane,L2J,CESSNA,526 CitationJet
+C550,L,Jet,2,LandPlane,L2J,CESSNA,550 Citation 2
+C551,L,Jet,2,LandPlane,L2J,CESSNA,551 Citation 2SP
+C55B,L,Jet,2,LandPlane,L2J,CESSNA,550B Citation Bravo
+C560,M,Jet,2,LandPlane,L2J,CESSNA,560 Citation 5
+C56X,M,Jet,2,LandPlane,L2J,CESSNA,560XL Citation Excel
+C5M,H,Jet,4,LandPlane,L4J,LOCKHEED,Super Galaxy
+C650,M,Jet,2,LandPlane,L2J,CESSNA,650 Citation 3
+C680,M,Jet,2,LandPlane,L2J,CESSNA,680 Citation Sovereign
+C68A,M,Jet,2,LandPlane,L2J,CESSNA,680A Citation Latitude
+C700,M,Jet,2,LandPlane,L2J,CESSNA,700 Citation Longitude
+C72R,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,172RG
+C750,M,Jet,2,LandPlane,L2J,CESSNA,750 Citation 10
+C77R,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,177RG
+C82,M,Piston,2,LandPlane,L2P,FAIRCHILD (1),C-82 Packet
+C82R,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,R182
+C82S,L,Piston,1,LandPlane,L1P,CESSNA,T182 Turbo Skylane
+C82T,L,Piston,1,LandPlane,L1P,CESSNA,Turbo Skylane RG
+C919,M,Jet,2,LandPlane,L2J,COMAC,C-919
+C97,M,Piston,4,LandPlane,L4P,BOEING,C-97 Stratofreighter
+CA12,L,Turboprop/Turboshaft,1,LandPlane,L1T,COMP AIR,CA-12 Comp Air 12
+CA19,L,Piston,1,LandPlane,L1P,COMMONWEALTH (1),Boomerang
+CA1P,L,Piston,1,LandPlane,L1P,AEROCOMP,CA-10 Comp Air 10
+CA1T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEROCOMP,CA-10T  Comp Air 10T
+CA25,L,Piston,1,LandPlane,L1P,COMMONWEALTH (1),CA-25 Winjeel
+CA3,L,Piston,1,LandPlane,L1P,AEROCOMP,CA-3 Comp Air 3
+CA4,L,Piston,1,LandPlane,L1P,AEROCOMP,CA-4 Comp Air 4
+CA41,L,Piston,1,LandPlane,L1P,CORVUS,CA-41 Racer
+CA6,L,Piston,1,LandPlane,L1P,AEROCOMP,CA-6 Comp Air 6
+CA61,L,Piston,1,LandPlane,L1P,CVJETKOVIC,CA-61 Mini Ace
+CA65,L,Piston,1,LandPlane,L1P,CVJETKOVIC,CA-65 Skyfly
+CA7P,L,Piston,1,LandPlane,L1P,AEROCOMP,CA-7P Comp Air 7P
+CA7T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEROCOMP,CA-7SLX Comp Air 7SLX
+CA8,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEROCOMP,CA-8 Comp Air 8
+CA9,L,Turboprop/Turboshaft,1,LandPlane,L1T,COMP AIR,CA-9 Comp Air 9
+CABI,L,Turboprop/Turboshaft,1,LandPlane,L1T,UNIVERSAL COMPOSITE,Carbon Bird
+CABN,L,Piston,1,LandPlane,L1P,PARAMOUNT ,Cabinaire
+CAD2,L,Piston,1,LandPlane,L1P,CLASS,Bush Caddy R-80
+CAD4,L,Piston,1,LandPlane,L1P,CLASS,Bush Caddy L-160
+CAJ,L,Jet,1,LandPlane,L1J,AEROCOMP,CA-J Comp Air Jet
+CAML,L,Piston,1,LandPlane,L1P,SOPWITH,Camel
+CAMP,L,Piston,1,LandPlane,L1P,GREGA,Aircamper
+CAN4,L,Piston,1,LandPlane,L1P,CAMPANA,AN-4
+CAPL,L,Piston,1,LandPlane,L1P,CAPELLA,Capella
+CAR,L,Piston,1,LandPlane,L1P,AEROCAR,Aerocar
+CARV,M,Piston,4,LandPlane,L4P,AVIATION TRADERS,ATL-98 Carvair
+CASS,L,Piston,1,LandPlane,L1P,CASSUTT,Special
+CAT,M,Piston,2,Amphibian,A2P,BOEING CANADA,Canso
+CAT1,L,Piston,1,LandPlane,L1P,CREATIVE FLIGHT,Aerocat SR
+CAT2,L,Piston,2,LandPlane,L2P,CREATIVE FLIGHT,Aerocat TR
+CAW,L,Piston,1,LandPlane,L1P,CESSNA,AW
+CB1,L,Piston,1,LandPlane,L1P,HATZ,Biplane
+CC19,L,Piston,1,LandPlane,L1P,CUB CRAFTERS,CC-19 XCub
+CD2,L,Turboprop/Turboshaft,2,Amphibian,A2T,CLAUDIUS DORNIER,CD-2 Seastar
+CDC6,L,Piston,1,LandPlane,L1P,CESSNA,DC-6
+CDUS,L,Piston,1,Gyrocopter,G1P,AUTOGYRO,Calidus
+CDW1,L,Piston,1,LandPlane,L1P,CHILTON,DW-1
+CE15,L,Piston,1,SeaPlane,S1P,CHERNOV,Che-15
+CE22,L,Piston,2,Amphibian,A2P,A-41,VNS-41
+CE23,L,Piston,1,Amphibian,A1P,CHERNOV,Che-23
+CE25,L,Piston,2,Amphibian,A2P,CHERNOV,Che-25
+CE27,L,Piston,2,Amphibian,A2P,CHERNOV,Che-27
+CE43,L,Piston,1,LandPlane,L1P,CERVA,CE-43 Guepard
+CEGL,L,Piston,1,LandPlane,L1P,CELAIR,Eagle 300
+CELR,L,Piston,1,LandPlane,L1P,MIRAGE,Celerity
+CENT,L,Piston,1,LandPlane,L1P,FOUND,100 Centennial
+CFRE,L,Piston,1,Amphibian,A1P,COLYAER,Freedom
+CG3,L,Piston,1,LandPlane,L1P,CAUDRON,G-3
+CGAN,L,Piston,1,SeaPlane,S1P,COLYAER,Gannet
+CH1,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIDC,A-CH-1 Chung-Tsing
+CH10,L,Piston,1,LandPlane,L1P,ZENAIR,CH-100 Mono-Z
+CH12,L,Piston,1,Helicopter,H1P,CICARE,CH-12
+CH14,L,Turboprop/Turboshaft,1,Helicopter,H1T,CICARE,CH-14 Aguilucho
+CH15,L,Piston,1,LandPlane,L1P,ZENAIR,Acro-Z
+CH18,L,Piston,1,LandPlane,L1P,ZENAIR,CH-180 Super Acro-Z
+CH20,L,Piston,1,LandPlane,L1P,HEINTZ,CH-200 Zénith
+CH25,L,Piston,1,LandPlane,L1P,ZENAIR,CH-250 Zénith
+CH2T,L,Piston,1,LandPlane,L1P,AMD,Alarus
+CH30,L,Piston,1,LandPlane,L1P,ZENAIR,CH-300 Tri-Z
+CH40,L,Piston,2,LandPlane,L2P,CHAMPION,402 Lancer
+CH50,L,Piston,1,LandPlane,L1P,ZENAIR,CH-50 Mini Zénith
+CH60,L,Piston,1,LandPlane,L1P,AMD,CH-601 Zodiac
+CH62,L,Piston,2,LandPlane,L2P,ZENAIR,CH-620 Gemini
+CH64,L,Piston,1,LandPlane,L1P,ZENAIR,CH-640 Zodiac
+CH65,L,Piston,1,LandPlane,L1P,AMD,Zodiac (CH-650)
+CH7,L,Piston,1,Helicopter,H1P,HELI-SPORT,CH-7 Kompress
+CH70,L,Piston,1,LandPlane,L1P,AEROBRAVO,Bravo
+CH75,L,Piston,1,LandPlane,L1P,AMD,Stol
+CH7A,L,Piston,1,LandPlane,L1P,AERONCA,7AC Champion
+CH7B,L,Piston,1,LandPlane,L1P,AMERICAN CHAMPION,7GCAA Citabria Ultimate Adventure
+CH80,L,Piston,1,LandPlane,L1P,CZAW,CH-801 Stol
+CHAN,L,Piston,1,LandPlane,L1P,CADCOR,Chanute
+CHCS,L,Piston,1,LandPlane,L1P,ALPAERO,Choucas
+CHGO,L,Piston,1,LandPlane,L1P,KOREAN AIR,Chang-Gong 91
+CHIC,L,Piston,1,LandPlane,L1P,PODESVA,Chico
+CHIF,L,Piston,1,Helicopter,H1P,PAWNEE,Chief
+CHIN,L,Piston,1,LandPlane,L1P,ASAP,Chinook
+CHIP,L,Piston,1,LandPlane,L1P,LEGER,Super-Chipmunk
+CHR1,L,Piston,1,LandPlane,L1P,ELMWOOD,CA-05 Christavia Mk1
+CHR4,L,Piston,1,LandPlane,L1P,ELMWOOD,CH-8 Christavia Mk4
+CHSY,L,Piston,1,Gyrocopter,G1P,CHAYAIR,Sycamore
+CICA,L,Piston,2,LandPlane,L2P,HYDROPLANE,Cicada
+CJ1,L,Piston,1,LandPlane,L1P,CORBY,CJ-1 Starlet
+CJ6,L,Piston,1,LandPlane,L1P,HONGDU,BT-6
+CKUO,M,Jet,2,LandPlane,L2J,AIDC,Ching-Kuo
+CL2P,M,Piston,2,Amphibian,A2P,CANADAIR,CL-215
+CL2T,M,Turboprop/Turboshaft,2,Amphibian,A2T,CANADAIR,CL-215T
+CL30,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-100 Challenger 300
+CL35,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-100 Challenger 350
+CL41,L,Jet,1,LandPlane,L1J,CANADAIR,CL-41 Tutor
+CL44,M,Turboprop/Turboshaft,4,LandPlane,L4T,CANADAIR,CL-44 Forty Four
+CL4G,M,Turboprop/Turboshaft,4,LandPlane,L4T,CANADAIR,CL-44-O Guppy
+CL60,M,Jet,2,LandPlane,L2J,BOMBARDIER,CL-600 Challenger 650
+CL8,L,Piston,1,LandPlane,L1P,CARRIOU,CL-8 RSA Club
+CLA,L,Piston,1,LandPlane,L1P,CALLAIR,A-2
+CLB1,L,Piston,1,LandPlane,L1P,AERO COMMANDER,Ag Commander (B-1)
+CLBR,L,Piston,1,LandPlane,L1P,FISHER,Celebrity
+CLD2,L,Piston,1,Gyrocopter,G1P,ROTORTEC,Cloud Dancer 2
+CLDS,L,Piston,1,LandPlane,L1P,REARWIN,8090 Cloudster
+CLON,L,Piston,1,Gyrocopter,G1P,AUTOGYRO,Cavalon
+CMA3,L,Piston,1,LandPlane,L1P,COLYAER,Martin 3
+CMAS,L,Piston,1,LandPlane,L1P,CESSNA,Airmaster
+CMD1,L,Piston,1,Gyrocopter,G1P,AIR COMMAND,Commander 147
+CMDE,L,Piston,1,Gyrocopter,G1P,AIR COMMAND,Commander Elite Side-by-Side
+CMDT,L,Piston,1,Gyrocopter,G1P,AIR COMMAND,Commander  Elite Tandem 
+CN12,L,Piston,1,LandPlane,L1P,CIRCA,Nieuport 12-7/8
+CN35,M,Turboprop/Turboshaft,2,LandPlane,L2T,AIRBUS,CN-235
+CNBR,M,Jet,2,LandPlane,L2J,BAC,Canberra
+CNDR,L,Turboprop/Turboshaft,2,LandPlane,L2T,GENERAL AVIA,Condor
+CNGP,L,Piston,1,LandPlane,L1P,CESSNA,NGP
+CNUK,L,Piston,1,LandPlane,L1P,FLEET,80 Canuck
+CO50,L,Piston,1,LandPlane,L1P,COBALT,Co-50 Valkyrie
+COAR,L,Piston,1,LandPlane,L1P,COBRA,Arrow
+COBR,L,Piston,1,LandPlane,L1P,DEBORDE-ROLLAND,Cobra
+COL3,L,Piston,1,LandPlane,L1P,CESSNA,LC-42 Corvalis
+COL4,L,Piston,1,LandPlane,L1P,CESSNA,LC-41
+COMU,L,Piston,1,Helicopter,H1P,HELICOM,Commuter
+CONI,M,Piston,4,LandPlane,L4P,LOCKHEED,C-121 Constellation
+COOT,L,Piston,1,Amphibian,A1P,AEROCAR,Coot
+CORO,L,Piston,1,LandPlane,L1P,CORVUS,Corone
+CORR,L,Piston,1,LandPlane,L1P,SIVEL,Corriedale
+CORS,M,Piston,1,LandPlane,L1P,CHANCE VOUGHT,AU Corsair
+CORV,L,Piston,2,LandPlane,L2P,WOLFSBERG,Corvus
+COUG,L,Piston,1,LandPlane,L1P,ACRO SPORT,Cougar
+COUR,L,Piston,1,LandPlane,L1P,HELIO,Courier
+COY2,L,Piston,1,LandPlane,L1P,RANS,Coyote 2
+COZY,L,Piston,1,LandPlane,L1P,AEROCAD,AeroCanard
+CP10,L,Piston,1,LandPlane,L1P,AKROTECH EUROPE,CAP-10
+CP13,L,Piston,1,LandPlane,L1P,CAARP,CP-1310 Super Emeraude
+CP20,L,Piston,1,LandPlane,L1P,CAARP,CAP-20
+CP21,L,Piston,1,LandPlane,L1P,MUDRY,CAP-21
+CP22,L,Piston,1,LandPlane,L1P,AKROTECH EUROPE,CAP-222
+CP23,L,Piston,1,LandPlane,L1P,AKROTECH EUROPE,CAP-232
+CP30,L,Piston,1,LandPlane,L1P,BINDER (1),CP-301 Smaragd
+CP32,L,Piston,1,LandPlane,L1P,ERPALS,CP-320 SuperEmeraude
+CP60,L,Piston,1,LandPlane,L1P,PIEL,CP-60 Diamant
+CP65,L,Piston,1,LandPlane,L1P,PORTERFIELD,Collegiate
+CP75,L,Piston,1,LandPlane,L1P,PIEL,Béryl
+CP80,L,Piston,1,LandPlane,L1P,PIEL,CP-80 Zéphir
+CP90,L,Piston,1,LandPlane,L1P,PIEL,CP-90 Pinocchio
+CPNA,L,Piston,1,LandPlane,L1P,PENA,Capena
+CPUP,L,Piston,1,LandPlane,L1P,CULP,Sopwith Pup
+CR10,L,Piston,1,LandPlane,L1P,DYN'AERO,CR-100
+CRA1,L,Piston,1,LandPlane,L1P,CRANFIELD,A-1 Eagle
+CRAC,L,Piston,1,LandPlane,L1P,PLUMB,CJ-3 Cracker Jack
+CRER,L,Piston,1,LandPlane,L1P,RANS,Courier
+CRES,L,Turboprop/Turboshaft,1,LandPlane,L1T,NEW ZEALAND,Cresco
+CRIO,L,Piston,1,Amphibian,A1P,MICROLEVE,Corsario
+CRJ1,M,Jet,2,LandPlane,L2J,CANADAIR,CL-600 Regional Jet CRJ-100
+CRJ2,M,Jet,2,LandPlane,L2J,CANADAIR,Challenger 800
+CRJ7,M,Jet,2,LandPlane,L2J,CANADAIR,Challenger 870
+CRJ9,M,Jet,2,LandPlane,L2J,CANADAIR,Challenger 890
+CRJX,M,Jet,2,LandPlane,L2J,BOMBARDIER,Regional Jet CRJ-1000
+CRUZ,L,Piston,1,LandPlane,L1P,CSA,SportCruiser
+CT4,L,Piston,1,LandPlane,L1P,AESL,Airtrainer
+CTAH,L,Piston,1,LandPlane,L1P,RAINBOW,Cheetah
+CTLN,L,Piston,1,Amphibian,A1P,FLY SYNTHESIS,Catalina
+CUB2,L,Piston,1,LandPlane,L1P,ACES HIGH,Cuby 2
+CUCA,L,Piston,1,LandPlane,L1P,CULVER,Cadet
+CULP,L,Piston,1,LandPlane,L1P,CULP,Special
+CULV,L,Piston,1,LandPlane,L1P,CULVER,V
+CULX,L,Piston,2,LandPlane,L2P,FISHER AERO,Culex
+CVLP,M,Piston,2,LandPlane,L2P,CONVAIR,C-131
+CVLT,M,Turboprop/Turboshaft,2,LandPlane,L2T,CANADAIR,CC-109 Cosmopolitan
+CX5,L,Piston,1,LandPlane,L1P,THATCHER,CX-5
+CYCL,L,Piston,1,LandPlane,L1P,CARLSON,Skycycle
+CYGT,L,Piston,1,LandPlane,L1P,HAWKER,Cygnet
+D1,L,Piston,2,LandPlane,L2P,DERRINGER,New Derringer
+D11,L,Piston,1,LandPlane,L1P,AERO-DIFUSION,Compostela
+D139,L,Piston,1,LandPlane,L1P,DORNA,Blue Bird
+D140,L,Piston,1,LandPlane,L1P,JODEL,Abeille
+D150,L,Piston,1,LandPlane,L1P,JODEL,D-150 Mascaret
+D18,L,Piston,1,LandPlane,L1P,JODEL,D-18
+D201,L,Piston,1,LandPlane,L1P,D'APUZZO,D-201 Sportwing
+D228,L,Turboprop/Turboshaft,2,LandPlane,L2T,DORNIER,228
+D25,L,Piston,1,LandPlane,L1P,NEW STANDARD,D-25
+D250,L,Piston,1,LandPlane,L1P,CENTRE EST,Capitaine
+D253,L,Piston,1,LandPlane,L1P,CENTRE EST,DR-253 Regent
+D28D,L,Piston,2,LandPlane,L2P,DORNIER,Skyservant
+D28T,L,Turboprop/Turboshaft,2,LandPlane,L2T,DORNIER,Turbo Skyservant
+D31,L,Piston,1,LandPlane,L1P,DRUINE,D-31 Turbulent
+D328,M,Turboprop/Turboshaft,2,LandPlane,L2T,DORNIER,C-146
+D39,L,Piston,1,LandPlane,L1P,AKAFLIEG DARMSTADT,D-39
+D4,L,Piston,1,LandPlane,L1P,AUSTER,D-4
+D5,L,Piston,1,LandPlane,L1P,AUSTER,D-5
+D5TU,L,Piston,1,LandPlane,L1P,DRUINE,D-5 Turbi
+D6,L,Piston,1,LandPlane,L1P,AUSTER,D-6
+D6CR,L,Piston,1,LandPlane,L1P,DRUINE,Condor
+D7,L,Piston,1,LandPlane,L1P,FOKKER,D-7 Replica
+D8,L,Piston,1,LandPlane,L1P,FOKKER,D-8 Replica
+DA2,L,Piston,1,LandPlane,L1P,DAVIS,DA-2
+DA36,L,Electric,1,LandPlane,L1E,DIAMOND,DA-36 E-Star
+DA40,L,Piston,1,LandPlane,L1P,DIAMOND,DA-40 Club Star
+DA42,L,Piston,2,LandPlane,L2P,DIAMOND,DA-42 Guardian
+DA5,L,Piston,1,LandPlane,L1P,DAVIS,DA-5
+DA50,L,Piston,1,LandPlane,L1P,DIAMOND,DA-50 Magnum
+DA62,L,Piston,2,LandPlane,L2P,DIAMOND,DA-62
+DAHU,L,Piston,1,LandPlane,L1P,PENA,Dahu
+DAKH,L,Piston,1,LandPlane,L1P,FISHER,Dakota Hawk
+DAL1,L,Piston,1,LandPlane,L1P,SPEZIO,DAL-1 Tuholer
+DAL4,L,Piston,1,LandPlane,L1P,DALLACH,D-4 Fascination
+DAL5,L,Piston,1,LandPlane,L1P,DALLACH,D-5 Evolution
+DART,L,Piston,1,LandPlane,L1P,PARRISH,Dart
+DC10,H,Jet,3,LandPlane,L3J,BOEING,MD-10
+DC2,M,Piston,2,LandPlane,L2P,DOUGLAS,DC-2
+DC3,M,Piston,2,LandPlane,L2P,DOUGLAS,AC-47 Skytrain
+DC3S,M,Piston,2,LandPlane,L2P,DOUGLAS,C-117D
+DC3T,M,Turboprop/Turboshaft,2,LandPlane,L2T,BASLER,BT-67 Turbo 67
+DC4,M,Piston,4,LandPlane,L4P,DOUGLAS,C-54 Skymaster
+DC6,M,Piston,4,LandPlane,L4P,DOUGLAS,C-118 Liftmaster
+DC7,M,Piston,4,LandPlane,L4P,DOUGLAS,DC-7
+DC85,H,Jet,4,LandPlane,L4J,DOUGLAS,DC-8-50
+DC86,H,Jet,4,LandPlane,L4J,DOUGLAS,DC-8-60
+DC87,H,Jet,4,LandPlane,L4J,DOUGLAS,DC-8-70
+DC91,M,Jet,2,LandPlane,L2J,DOUGLAS,DC-9-10
+DC92,M,Jet,2,LandPlane,L2J,DOUGLAS,DC-9-20
+DC93,M,Jet,2,LandPlane,L2J,DOUGLAS,DC-9-30
+DC94,M,Jet,2,LandPlane,L2J,DOUGLAS,DC-9-40
+DC95,M,Jet,2,LandPlane,L2J,DOUGLAS,DC-9-50
+DEAG,L,Piston,1,Gyrocopter,G1P,AMAX,Double Eagle
+DEFI,L,Piston,2,LandPlane,L2P,RUTAN,40 Defiant
+DELF,L,Piston,1,LandPlane,L1P,LYAVIN,Delfin
+DFL6,L,Piston,1,LandPlane,L1P,DAMOURE-FABRE,DFL-6 Saphir
+DFLY,L,Piston,1,LandPlane,L1P,SLIPSTREAM,Dragonfly
+DG15,L,Piston,1,LandPlane,L1P,HOWARD (1),DGA-15
+DG1T,L,Piston,1,LandPlane,L1P,DG FLUGZEUGBAU,DG-1000T
+DG40,L,Piston,1,LandPlane,L1P,GLASER-DIRKS,DG-400
+DG50,L,Piston,1,LandPlane,L1P,GLASER-DIRKS,DG-500M
+DG60,L,Piston,1,LandPlane,L1P,GLASER-DIRKS,DG-600M
+DG80,L,Piston,1,LandPlane,L1P,DG FLUGZEUGBAU,DG-800
+DH2T,L,Turboprop/Turboshaft,1,LandPlane,L1T,DE HAVILLAND CANADA,DHC-2 Mk3 Turbo Beaver
+DH3T,L,Turboprop/Turboshaft,1,LandPlane,L1T,DE HAVILLAND CANADA,DHC-3 Turbo Otter
+DH60,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-60 Moth
+DH80,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-80 Puss Moth
+DH82,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-82 Queen Bee
+DH83,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-83 Fox Moth
+DH85,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-85 Leopard Moth
+DH87,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-87 Hornet Moth
+DH88,L,Piston,2,LandPlane,L2P,DE HAVILLAND,Comet Replica
+DH89,L,Piston,2,LandPlane,L2P,DE HAVILLAND,DH-89 Dragon Rapide
+DH8A,M,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,CC-142 Dash 8
+DH8B,M,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,Dash 8 (200)
+DH8C,M,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,Dash 8 (300)
+DH8D,M,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,Dash 8 (400)
+DH90,L,Piston,2,LandPlane,L2P,DE HAVILLAND,DH-90 Dragonfly
+DH94,L,Piston,1,LandPlane,L1P,DE HAVILLAND,DH-94 Moth Minor
+DHA3,L,Piston,3,LandPlane,L3P,DE HAVILLAND AUSTRALIA,DHA-3 Drover
+DHC1,L,Piston,1,LandPlane,L1P,DE HAVILLAND,Chipmunk
+DHC2,L,Piston,1,LandPlane,L1P,AIRTECH (1),Beaver
+DHC3,L,Piston,1,LandPlane,L1P,AIRTECH (1),DHC-3-1000 Otter
+DHC4,M,Piston,2,LandPlane,L2P,DE HAVILLAND CANADA,C-7 Caribou
+DHC5,M,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,Buffalo
+DHC6,L,Turboprop/Turboshaft,2,LandPlane,L2T,DE HAVILLAND CANADA,CC-138 Twin Otter
+DHC7,M,Turboprop/Turboshaft,4,LandPlane,L4T,DE HAVILLAND CANADA,Dash 7
+DIES,L,Piston,1,LandPlane,L1P,PENNEC-LUCAS,Dieselis
+DIJ3,L,Piston,1,LandPlane,L1P,DIJKMAN-DULKES,Dijkhastar 3
+DIJ4,L,Piston,1,Amphibian,A1P,DIJKMAN-DULKES,Dijkhastar 4
+DIMO,L,Piston,1,LandPlane,L1P,DIAMOND,Eco Dimona
+DINO,L,Piston,1,LandPlane,L1P,GANZAVIA,Dinó
+DIPR,L,Piston,1,Amphibian,A1P,COLLINS,Dipper
+DISC,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Discus 2T
+DJET,L,Jet,1,LandPlane,L1J,DIAMOND,DJ-1 D-Jet
+DJIN,L,Turboprop/Turboshaft,1,Helicopter,H1T,SUD,Djinn
+DLH2,L,Electric,1,LandPlane,L1E,LANGE,E-1 Antares DLR-H2
+DLTA,L,Piston,1,LandPlane,L1P,VERHEES,Delta
+DNGO,L,Turboprop/Turboshaft,1,Amphibian,A1T,AERORIC,Dingo
+DO27,L,Piston,1,LandPlane,L1P,CASA,C-127
+DO28,L,Piston,2,LandPlane,L2P,DORNIER,Agur
+DOCX,L,Piston,1,LandPlane,L1P,KOVACH-ELMENDORF,Doc's RX
+DON,L,Piston,1,LandPlane,L1P,UNIKOMTRANSO,Don
+DOVE,L,Piston,2,LandPlane,L2P,DE HAVILLAND,Devon
+DR1,L,Piston,1,LandPlane,L1P,FOKKER,Dr-1 Replica
+DR10,L,Piston,1,LandPlane,L1P,CENTRE EST,Ambassadeur
+DR22,L,Piston,1,LandPlane,L1P,CENTRE EST,2+2
+DR30,L,Piston,1,LandPlane,L1P,CENTRE EST,Chevalier
+DR40,L,Piston,1,LandPlane,L1P,ROBIN,2+2 (DR-400)
+DRAG,L,Piston,1,Helicopter,H1P,CRAE,Dragon Fly
+DRIF,L,Piston,1,LandPlane,L1P,AUSTFLIGHT,Drifter
+DRTG,L,Piston,1,LandPlane,L1P,APPLEGATE & WEYANT,Dart GC
+DSA1,L,Piston,1,LandPlane,L1P,SMITH (1),DSA-1 Miniplane
+DSK,L,Piston,1,LandPlane,L1P,KILLINGSWORTH,DSK-1 Hawk
+DSLK,L,Piston,1,LandPlane,L1P,DRIGGS,Skylark
+DT45,L,Turboprop/Turboshaft,1,LandPlane,L1T,DIAMOND,Dart-450
+DUB2,L,Piston,1,LandPlane,L1P,DUBNA,2 Osa
+DUCE,L,Piston,1,LandPlane,L1P,BAKENG,Duce
+DUOD,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Duo Discus XT
+DUR5,L,Piston,1,LandPlane,L1P,DURAND,Mk5
+DV1,L,Piston,1,LandPlane,L1P,DOVA,DV-1 Skylark
+DV2,L,Piston,1,LandPlane,L1P,DOVA,DV-2 Infinity
+DV20,L,Piston,1,LandPlane,L1P,DIAMOND,DA-20 Eclipse
+DW1,L,Piston,1,LandPlane,L1P,BELLANCA,DW-1 Eagle
+DWD2,L,Piston,1,LandPlane,L1P,DEWOITINE,D-26
+DYH2,L,Piston,1,Helicopter,H1P,DYNALI,H-2
+E110,L,Turboprop/Turboshaft,2,LandPlane,L2T,EMBRAER,Bandeirante
+E120,M,Turboprop/Turboshaft,2,LandPlane,L2T,EMBRAER,Brasilia
+E121,L,Turboprop/Turboshaft,2,LandPlane,L2T,EMBRAER,EC-9 Xingu
+E135,M,Jet,2,LandPlane,L2J,EMBRAER,ERJ-135
+E145,M,Jet,2,LandPlane,L2J,EMBRAER,C-99
+E170,M,Jet,2,LandPlane,L2J,EMBRAER,170
+E190,M,Jet,2,LandPlane,L2J,EMBRAER,190
+E195,M,Jet,2,LandPlane,L2J,EMBRAER,195
+E2,M,Turboprop/Turboshaft,2,LandPlane,L2T,GRUMMAN,Daya
+E200,L,Piston,1,LandPlane,L1P,EXTRA,EA-200
+E230,L,Piston,1,LandPlane,L1P,EXTRA,EA-230
+E29E,L,Electric,1,LandPlane,L1E,BINDER (2),EB-29DE
+E2CB,L,Piston,1,LandPlane,L1P,TAYLOR (1),Cub (E-2)
+E300,L,Piston,1,LandPlane,L1P,EXTRA,EA-300
+E314,L,Turboprop/Turboshaft,1,LandPlane,L1T,EMBRAER,A-29
+E350,L,Turboprop/Turboshaft,1,LandPlane,L1T,CESSNA,E350
+E35L,M,Jet,2,LandPlane,L2J,EMBRAER,EMB-135BJ Legacy 600
+E3CF,H,Jet,4,LandPlane,L4J,BOEING,E-3A (CFM56) Sentry
+E3TF,H,Jet,4,LandPlane,L4J,BOEING,JE-3 Sentry
+E400,L,Piston,1,LandPlane,L1P,EXTRA,EA-400
+E45X,M,Jet,2,LandPlane,L2J,EMBRAER,ERJ-145XR
+E500,L,Turboprop/Turboshaft,1,LandPlane,L1T,EXTRA,EA-500
+E50P,L,Jet,2,LandPlane,L2J,EMBRAER,Phenom 100
+E530,M,Jet,2,LandPlane,L2J,CESSNA,E530 Scorpion
+E545,M,Jet,2,LandPlane,L2J,EMBRAER,EMB-545 Legacy 450
+E550,M,Jet,2,LandPlane,L2J,EMBRAER,EMB-550 Legacy 500
+E55P,M,Jet,2,LandPlane,L2J,EMBRAER,EMB-505 Phenom 300
+E6,H,Jet,4,LandPlane,L4J,BOEING,E-6 Mercury
+E737,M,Jet,2,LandPlane,L2J,BOEING,737-700 Wedgetail
+E75L,M,Jet,2,LandPlane,L2J,EMBRAER,175 (long wing)
+E75S,M,Jet,2,LandPlane,L2J,EMBRAER,175 (short wing)
+E767,H,Jet,2,LandPlane,L2J,BOEING,E-767
+E7BH,L,Piston,1,LandPlane,L1P,E-7 GROUP,E-7 Bush Hog
+EA40,L,Jet,1,LandPlane,L1J,ECLIPSE,Eclipse 400
+EA50,L,Jet,2,LandPlane,L2J,ECLIPSE,Eclipse 500
+EAEA,L,Piston,1,LandPlane,L1P,GROSSO,Easy Eagle
+EAGL,L,Piston,1,LandPlane,L1P,AVIAT,Eagle
+EAGT,L,Piston,1,LandPlane,L1P,AMEAGLE,American Eaglet
+EAGX,L,Piston,1,LandPlane,L1P,CTRM,Eagle 150
+EB29,L,Piston,1,LandPlane,L1P,BINDER (2),EB-29
+EBOY,L,Piston,1,LandPlane,L1P,FMA,20 El Boyero
+EC20,L,Turboprop/Turboshaft,1,Helicopter,H1T,AIRBUS HELICOPTERS,H-120 Colibri
+EC25,M,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS,H-225 Cougar Mk2+
+EC30,L,Turboprop/Turboshaft,1,Helicopter,H1T,AIRBUS HELICOPTERS,H-130
+EC35,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS,EC-135 Bluecopter
+EC45,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS-KAWASAKI,H-145
+EC55,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS,H-155
+EC6,L,Piston,1,LandPlane,L1P,CROSES,Criquet
+EC75,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS-HARBIN,EC-175
+ECHO,L,Piston,1,LandPlane,L1P,TECNAM,Echo
+EDGE,L,Piston,1,LandPlane,L1P,ZIVKO,Edge 540
+EDGT,L,Piston,1,LandPlane,L1P,ZIVKO,Edge 540 T
+EFAN,L,Electric,2,LandPlane,L2E,AIRBUS,E-Fan
+EFOX,L,Piston,1,LandPlane,L1P,AEROPRO,Eurofox
+EGL3,L,Turboprop/Turboshaft,1,Helicopter,H1T,ROTORWAY,Eagle 300T
+EGRT,L,Turboprop/Turboshaft,1,LandPlane,L1T,GROB,D-500 Egrett 2
+EH10,M,Turboprop/Turboshaft,3,Helicopter,H3T,AGUSTAWESTLAND,EH-101 Merlin
+EL20,L,Piston,1,LandPlane,L1P,ELITAR,IE-202
+ELA7,L,Piston,1,Gyrocopter,G1P,ELA AVIACION,ELA-07
+ELF,L,Piston,1,LandPlane,L1P,PARNALL,Elf
+ELIT,L,Jet,2,LandPlane,L2J,AIR,Epic Elite
+ELPS,L,Piston,1,LandPlane,L1P,EXPLORER (1),Ellipse
+ELST,L,Piston,1,LandPlane,L1P,PUTZER,Elster
+ELTO,L,Piston,1,Helicopter,H1P,CONTINENTAL COPTERS,El Tomcat
+ELTR,L,Piston,1,LandPlane,L1P,ELITAR,Elitar
+EM10,L,Jet,1,LandPlane,L1J,MARGANSKI,Bielik
+EM11,L,Piston,2,LandPlane,L2P,MARGANSKI,EM-11 Orka
+EN28,L,Piston,1,Helicopter,H1P,ENSTROM,280 Shark
+EN48,L,Turboprop/Turboshaft,1,Helicopter,H1T,ENSTROM,480
+EP9,L,Piston,1,LandPlane,L1P,EDGAR PERCIVAL,EP-9
+EPER,L,Piston,1,LandPlane,L1P,EPERVIER (1),Epervier
+EPIC,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIR,Epic Dynasty
+EPX1,L,Piston,1,LandPlane,L1P,EPERVIER (2),X-1
+ERAC,L,Piston,1,LandPlane,L1P,DICKEY,E-Racer
+ERCO,L,Piston,1,LandPlane,L1P,AIR PRODUCTS,Aircoupe
+ES11,L,Turboprop/Turboshaft,1,Helicopter,H1T,ALPI,AH-130 Syton
+ES13,L,Piston,1,LandPlane,L1P,CLIFFORD AEROWORKS,Spad 13 80%
+ESCA,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIR,Epic Escape
+ESCP,L,Piston,1,LandPlane,L1P,JUST,Escapade
+ESQL,L,Piston,1,LandPlane,L1P,MOURA,Esqualo
+ETA,L,Piston,1,LandPlane,L1P,BINDER (2),Eta
+ETAR,M,Jet,1,LandPlane,L1J,DASSAULT,Super Etendard
+EUFI,M,Jet,2,LandPlane,L2J,ALENIA,Eurofighter 2000
+EUPA,L,Piston,1,LandPlane,L1P,EUROPA,Europa
+EURT,L,Piston,1,LandPlane,L1P,FFT,Eurotrainer 2000
+EV55,L,Piston,2,LandPlane,L2P,EVEKTOR,Outback
+EV97,L,Piston,1,LandPlane,L1P,EVEKTOR,EV-97 EuroStar
+EVAN,L,Piston,2,LandPlane,L2P,EVANGEL,4500 Evangel
+EVIC,L,Jet,1,LandPlane,L1J,AIR,Epic Victory
+EVOP,L,Piston,1,LandPlane,L1P,LANCAIR,Evolution Piston
+EVOT,L,Turboprop/Turboshaft,1,LandPlane,L1T,LANCAIR,Evolution Turbine
+EVSS,L,Piston,1,LandPlane,L1P,EVEKTOR,SportStar
+EX5T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEA,Explorer 500T
+EXEC,L,Piston,1,Helicopter,H1P,HUZHOU TAIXIANG,Exec
+EXEJ,L,Turboprop/Turboshaft,1,Helicopter,H1T,ROTORWAY,JetExec
+EXPL,L,Turboprop/Turboshaft,2,Helicopter,H2T,BOEING,Explorer
+EXPR,L,Piston,1,LandPlane,L1P,EXPRESS,90
+EZFL,L,Piston,1,LandPlane,L1P,AEROCOMP,E-Z Flyer
+EZFT,L,Piston,2,LandPlane,L2P,BLUE YONDER,Twin E-Z Flyer
+EZHV,L,Piston,1,LandPlane,L1P,BLUE YONDER,E-Z Harvard
+EZIK,L,Piston,1,LandPlane,L1P,ISTRA,Ezhik
+EZKC,L,Piston,1,LandPlane,L1P,BLUE YONDER,E-Z King Cobra
+F1,M,Jet,2,LandPlane,L2J,MITSUBISHI,F-1
+F100,M,Jet,2,LandPlane,L2J,FOKKER,100
+F104,M,Jet,1,LandPlane,L1J,CANADAIR,CF-104 Starfighter
+F106,M,Jet,1,LandPlane,L1J,CONVAIR,Delta Dart
+F111,M,Jet,2,LandPlane,L2J,GENERAL DYNAMICS,Aardvark
+F117,M,Jet,2,LandPlane,L2J,LOCKHEED,F-117 Nighthawk
+F14,M,Jet,2,LandPlane,L2J,GRUMMAN,F-14 Tomcat
+F15,M,Jet,2,LandPlane,L2J,BOEING,Eagle
+F156,L,Piston,1,LandPlane,L1P,FIESELER,Fi-156 Storch
+F16,M,Jet,1,LandPlane,L1J,FOKKER,F-16 Fighting Falcon
+F16X,M,Jet,1,LandPlane,L1J,GENERAL DYNAMICS,F-16XL Fighting Falcon
+F18H,M,Jet,2,LandPlane,L2J,ASTA,Hornet
+F18S,M,Jet,2,LandPlane,L2J,BOEING,Growler
+F1FV,L,Piston,1,LandPlane,L1P,AVION,F-1 Favorit
+F2,M,Jet,1,LandPlane,L1J,MITSUBISHI,F-2
+F22,M,Jet,2,LandPlane,L2J,LOCKHEED MARTIN,F-22 Raptor
+F260,L,Piston,1,LandPlane,L1P,AERMACCHI,F-260E
+F26T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AERMACCHI,SF-260T
+F27,M,Turboprop/Turboshaft,2,LandPlane,L2T,CONAIR,F-27 Firefighter
+F28,M,Jet,2,LandPlane,L2J,FOKKER,F-28 Fellowship
+F2TH,M,Jet,2,LandPlane,L2J,DASSAULT,Falcon 2000
+F30,L,Piston,1,LandPlane,L1P,GOLDEN CAR,F-30 Brio
+F35,M,Jet,1,LandPlane,L1J,LOCKHEED MARTIN,F-35A Lightning II
+F3F,L,Piston,1,LandPlane,L1P,GRUMMAN,F3F Replica
+F4,M,Jet,2,LandPlane,L2J,IAI,F-4 Kurnass 2000
+F406,L,Turboprop/Turboshaft,2,LandPlane,L2T,CESSNA,Caravan 2
+F41E,L,Piston,2,LandPlane,L2P,AEROSAMARA,El'brus
+F5,M,Jet,2,LandPlane,L2J,AIDC,Chung-Cheng
+F50,M,Turboprop/Turboshaft,2,LandPlane,L2T,FOKKER,50
+F5SA,M,Jet,2,LandPlane,L2J,IRIAF,S-100 Saeghe
+F60,M,Turboprop/Turboshaft,2,LandPlane,L2T,FOKKER,60
+F600,L,Turboprop/Turboshaft,2,LandPlane,L2T,SIAI-MARCHETTI,Canguro
+F70,M,Jet,2,LandPlane,L2J,FOKKER,70
+F8,M,Jet,1,LandPlane,L1J,CHANCE VOUGHT,Crusader
+F86,M,Jet,1,LandPlane,L1J,CANADAIR,CL-13 Sabre
+F8L,L,Piston,1,LandPlane,L1P,AEROMERE,F-8L Falco
+F900,M,Jet,3,LandPlane,L3J,DASSAULT,Mystère 900
+F9F,L,Jet,1,LandPlane,L1J,GRUMMAN,F9F Panther
+FA01,L,Piston,1,LandPlane,L1P,FLÄMING AIR,FA-01 Saphir
+FA02,L,Piston,1,LandPlane,L1P,FLÄMING AIR,FA-02 Smaragd VLA
+FA03,L,Piston,1,LandPlane,L1P,FLÄMING AIR,FA-03 Smaragd TMG
+FA04,L,Piston,1,LandPlane,L1P,FLÄMING AIR,FA-04 Peregrine
+FA10,M,Jet,2,LandPlane,L2J,DASSAULT,Mystère 10
+FA11,L,Piston,1,LandPlane,L1P,FAIRCHILD (2),F-11 Husky
+FA20,M,Jet,2,LandPlane,L2J,DASSAULT,Mystère 20
+FA24,L,Piston,1,LandPlane,L1P,FAIRCHILD (1),Argus
+FA50,M,Jet,3,LandPlane,L3J,DASSAULT,Mystère 50
+FA5X,M,Jet,2,LandPlane,L2J,DASSAULT,Falcon 5X
+FA62,L,Piston,1,LandPlane,L1P,FAIRCHILD (1),Cornell
+FA7X,M,Jet,3,LandPlane,L3J,DASSAULT,Falcon 7X
+FA8X,M,Jet,3,LandPlane,L3J,DASSAULT,Falcon 8X
+FAET,L,Piston,1,LandPlane,L1P,ATEC,321 Faeta
+FALC,L,Piston,1,LandPlane,L1P,AMERICAN AIRCRAFT,Falcon XP
+FALM,L,Piston,1,LandPlane,L1P,MILES,Falcon Major
+FANL,L,Piston,1,LandPlane,L1P,RHEIN,Fanliner
+FANT,L,Piston,1,LandPlane,L1P,RHEIN,Fantrainer
+FB1A,L,Piston,1,LandPlane,L1P,BOWERS,Fly Baby 1A
+FB1B,L,Piston,1,LandPlane,L1P,BOWERS,Fly Baby 1B
+FB5,L,Piston,1,LandPlane,L1P,EURO-FLY,FB-5 Star Light
+FBA2,L,Piston,1,LandPlane,L1P,FOUND,Bush Hawk
+FBIR,L,Piston,1,LandPlane,L1P,FREEWING,Freebird Mk5
+FC1,M,Jet,1,LandPlane,L1J,CHENGDU,FC-1 Super 7
+FDCT,L,Piston,1,LandPlane,L1P,FLIGHT DESIGN,CT
+FDMC,L,Piston,1,LandPlane,L1P,FLIGHT DESIGN,MC
+FE51,L,Piston,1,LandPlane,L1P,FIGHTER ESCORT WINGS,P-51
+FEST,L,Piston,1,LandPlane,L1P,AEROSTAR (2),01 Festival
+FFLY,L,Piston,1,LandPlane,L1P,FAIREY,Firefly
+FG01,L,Piston,1,LandPlane,L1P,FARIGOUX,FG-01 Origan
+FGT,L,Piston,1,LandPlane,L1P,MIDWEST AEROSPORT,Formula GT
+FH11,L,Turboprop/Turboshaft,1,Helicopter,H1T,FAIRCHILD (1),FH-1100
+FIBO,L,Piston,1,LandPlane,L1P,STARFIRE,Firebolt Convertible
+FIKD,L,Piston,1,LandPlane,L1P,FIKE,D
+FIKE,L,Piston,1,LandPlane,L1P,FIKE,E
+FINC,L,Piston,1,LandPlane,L1P,FLEET,10
+FJ10,L,Jet,2,LandPlane,L2J,AEROSTAR (1),FJ-100
+FJR3,L,Piston,1,LandPlane,L1P,FAJR,F-3
+FK12,L,Piston,1,LandPlane,L1P,B & F TECHNIK,Comet
+FK14,L,Piston,1,LandPlane,L1P,B & F TECHNIK,FK-14 Polaris
+FK9,L,Piston,1,LandPlane,L1P,B & F TECHNIK,FK-9
+FL3,L,Piston,1,LandPlane,L1P,AVIA (1),Aviastarlet
+FL53,L,Piston,1,LandPlane,L1P,METEOR,FL-53
+FL54,L,Piston,1,LandPlane,L1P,METEOR,FL-54
+FL55,L,Piston,1,LandPlane,L1P,METEOR,FL-55
+FLAM,L,Piston,2,LandPlane,L2P,DASSAULT,Flamant
+FLE2,L,Piston,1,LandPlane,L1P,FLEET,2
+FLE7,L,Piston,1,LandPlane,L1P,FLEET,7
+FLIZ,L,Piston,1,LandPlane,L1P,FLITZER,Flitzer
+FLSH,L,Piston,1,LandPlane,L1P,EURO-FLY,Flash
+FLSS,L,Piston,1,LandPlane,L1P,FLYER,Flyer SS
+FM25,L,Piston,1,LandPlane,L1P,FLYING MACHINES,FM-250 Vampire
+FN33,L,Piston,1,Amphibian,A1P,NARDI,FN-333 Riviera
+FNKB,L,Piston,1,LandPlane,L1P,AKRON,Funk B
+FOOF,L,Piston,1,LandPlane,L1P,STEWART (2),Foo Fighter
+FORT,L,Piston,1,LandPlane,L1P,FLEET,60 Fort
+FOUG,L,Jet,2,LandPlane,L2J,AEROSPATIALE,CM-170R Magister
+FOX,L,Piston,1,LandPlane,L1P,DENNEY,Kitfox
+FOXT,L,Piston,1,LandPlane,L1P,TEAM TANGO,Foxtrot-4
+FREE,L,Piston,1,LandPlane,L1P,CABRINHA,Free Spirit
+FREL,M,Turboprop/Turboshaft,3,Helicopter,H3T,AEROSPATIALE,SA-321 Super Frelon
+FRNT,L,Piston,1,LandPlane,L1P,SKY RAIDER,Frontier
+FRON,L,Piston,1,LandPlane,L1P,FRONTIER,Frontier MD-2
+FS51,L,Piston,1,LandPlane,L1P,FALCONAR,Mustang
+FT30,L,Piston,1,LandPlane,L1P,NAI,FT-300
+FU24,L,Piston,1,LandPlane,L1P,AIR PARTS,Fletcher FU-24
+FURY,L,Piston,1,LandPlane,L1P,HAWKER,Fury
+FW19,L,Piston,1,LandPlane,L1P,FOUR WINDS,192
+FW21,L,Piston,1,LandPlane,L1P,FOUR WINDS,FX-210
+FW44,L,Piston,1,LandPlane,L1P,FMA,Fw-44 Stieglitz
+FW90,L,Piston,1,LandPlane,L1P,FLUG WERK,Fw-190 Replica
+G1,L,Piston,1,LandPlane,L1P,G1 AVIATION,G-1
+G103,L,Piston,1,LandPlane,L1P,GROB,G-103C Twin 3SL
+G109,L,Piston,1,LandPlane,L1P,GROB,G-109
+G115,L,Piston,1,LandPlane,L1P,GROB,Bavarian
+G120,L,Piston,1,LandPlane,L1P,GROB,G-120
+G12T,L,Turboprop/Turboshaft,1,LandPlane,L1T,GROB,G-120TP
+G140,L,Turboprop/Turboshaft,1,LandPlane,L1T,GROB,G-140TP
+G150,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G150
+G159,M,Turboprop/Turboshaft,2,LandPlane,L2T,GRUMMAN,Academe
+G15T,L,Piston,1,LandPlane,L1P,GROB,Acro
+G160,L,Turboprop/Turboshaft,1,LandPlane,L1T,GROB,G-160 Ranger
+G164,L,Piston,1,LandPlane,L1P,AERO MOD,G-164 Super Ag Max
+G180,L,Piston,1,LandPlane,L1P,GENERAL AIRCRAFT,G1-80 Skyfarer
+G200,L,Piston,1,LandPlane,L1P,AKROTECH,G-200
+G202,L,Piston,1,LandPlane,L1P,AKROTECH,G-202
+G21,L,Piston,2,Amphibian,A2P,GRUMMAN,G-21A Goose
+G21M,L,Piston,4,Amphibian,A4P,MCKINNON,G-21C Goose
+G21T,L,Turboprop/Turboshaft,2,Amphibian,A2T,MCKINNON,G-21E Turbo Goose
+G222,M,Turboprop/Turboshaft,2,LandPlane,L2T,AERITALIA,G-222
+G250,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G250
+G280,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G280
+G2CA,L,Piston,1,Helicopter,H1P,GUIMBAL,Cabri
+G2GL,L,Jet,1,LandPlane,L1J,SOKO,N-60 Galeb
+G2T1,L,Piston,1,LandPlane,L1P,GREAT LAKES,2T-1 Sport
+G3,L,Piston,1,LandPlane,L1P,REMOS,G-3 Mirage
+G300,L,Piston,1,LandPlane,L1P,AKROTECH,G-300
+G44,L,Piston,2,Amphibian,A2P,GANNET,G-44 Super Widgeon
+G46,L,Piston,1,LandPlane,L1P,FIAT,G-46
+G4SG,L,Jet,1,LandPlane,L1J,SOKO,N-62 Super Galeb
+G59,L,Piston,1,LandPlane,L1P,FIAT,G-59
+G64T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AG-CAT,G-164 Super Turbine
+G73,L,Piston,2,Amphibian,A2P,GRUMMAN,G-73 Mallard
+G73T,L,Turboprop/Turboshaft,2,Amphibian,A2T,FRAKES,G-73T Turbo Mallard
+G800,L,Piston,1,LandPlane,L1P,AERODIS,G-802 Orion
+G850,M,Piston,2,LandPlane,L2P,GROB,G-850 Strato 2C
+G96,M,Piston,2,LandPlane,L2P,GRUMMAN,C-1 Trader
+G97,L,Piston,1,LandPlane,L1P,SAI (2),G-97 Spotter
+GA10,L,Turboprop/Turboshaft,1,LandPlane,L1T,GIPPSAERO,GA-10
+GA20,L,Piston,1,LandPlane,L1P,GIPPSLAND,Fatman
+GA5C,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,G-7 Gulfstream G500
+GA6C,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,G-7 Gulfstream G600
+GA7,L,Piston,2,LandPlane,L2P,GRUMMAN AMERICAN,Cougar
+GA8,L,Piston,1,LandPlane,L1P,GIPPSAERO,GA-8 Airvan
+GALX,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G200
+GANT,M,Turboprop/Turboshaft,C,LandPlane,LCT,FAIREY,Gannet
+GAUN,L,Piston,1,LandPlane,L1P,GLOSTER,Gauntlet
+GAVI,L,Piston,1,LandPlane,L1P,AERO MERCANTIL,358 Gavilan
+GAZL,L,Turboprop/Turboshaft,1,Helicopter,H1T,ABHCO,Gazelle
+GBSP,L,Piston,1,LandPlane,L1P,BEETS,GB Special
+GC1,L,Piston,1,LandPlane,L1P,GLOBE,GC-1 Swift
+GDUK,L,Piston,2,Amphibian,A2P,ELLISON-MAHON,Gweduck
+GEMI,L,Piston,2,LandPlane,L2P,MILES,Gemini
+GENI,L,Electric,1,LandPlane,L1E,IFB,E-Genius
+GEPE,L,Piston,1,LandPlane,L1P,AERO SERVICES,Guêpe 
+GF20,L,Piston,1,LandPlane,L1P,GROB,GF-200
+GFLY,M,Jet,1,LandPlane,L1J,SCALED,311 Global Flyer
+GL5T,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-700 Global 5000
+GL7T,M,Jet,2,LandPlane,L2J,BOMBARDIER,BD-700 Global 7000
+GLAD,L,Piston,1,LandPlane,L1P,GLOSTER,Gladiator
+GLAS,L,Piston,1,LandPlane,L1P,GLASAIR,Glasair
+GLEX,M,Jet,2,LandPlane,L2J,BOMBARDIER,E-11
+GLF2,M,Jet,2,LandPlane,L2J,GRUMMAN,C-20J Gulfstream 2SP
+GLF3,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,C-20A Gulfstream 3
+GLF4,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,C-20F Gulfstream 4
+GLF5,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,C-37 Gulfstream 5
+GLF6,M,Jet,2,LandPlane,L2J,GULFSTREAM AEROSPACE,Gulfstream G650
+GLSP,L,Piston,1,LandPlane,L1P,NEW GLASTAR,Sportsman 2+2
+GLST,L,Piston,1,LandPlane,L1P,GLASAIR,GlaStar
+GLTU,L,Turboprop/Turboshaft,1,LandPlane,L1T,STODDARD-HAMILTON,Turbine Glasair
+GM01,L,Piston,1,LandPlane,L1P,YALO,GM-01 Gniady
+GM17,L,Turboprop/Turboshaft,1,LandPlane,L1T,INTRACOM,GM-17  Viper
+GMGC,L,Piston,1,LandPlane,L1P,IBIS (2),Grand Magic
+GNAT,L,Jet,1,LandPlane,L1J,FOLLAND,Fo-144 Gnat
+GOBU,L,Piston,1,Gyrocopter,G1P,BUTTERFLY,Golden Butterfly
+GOLF,L,Piston,1,LandPlane,L1P,TECNAM,Golf
+GOOS,L,Piston,1,Amphibian,A1P,QUIKKIT,Glass Goose
+GOTR,L,Piston,1,LandPlane,L1P,GOAIR,GT-1 Trainer
+GP1,L,Piston,1,LandPlane,L1P,JIHLAVAN,Skyleader GP One
+GP3,L,Piston,1,Amphibian,A1P,OSPREY,GP-3 Osprey 2
+GP4,L,Piston,1,LandPlane,L1P,OSPREY,GP-4
+GR51,L,Turboprop/Turboshaft,1,LandPlane,L1T,CAMERON,Grand 51
+GRAF,L,Piston,1,LandPlane,L1P,LUNDY,Graflite
+GRFN,L,Piston,1,LandPlane,L1P,GRIFFON AERO,Griffon
+GRIF,L,Piston,1,LandPlane,L1P,CANADA AIR RV,Griffin
+GRIZ,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEROTEK (3),Turbo Grizzly
+GSIS,L,Piston,1,LandPlane,L1P,INNOVATION,Genesis
+GSPN,L,Jet,2,LandPlane,L2J,GROB,G-180 SPn Utility Jet
+GUEP,L,Piston,1,LandPlane,L1P,AERO SERVICES,Guepard
+GURI,L,Piston,1,LandPlane,L1P,AEROMOT,AMT-600 Guri
+GX,L,Piston,1,LandPlane,L1P,REMOS,GX
+GY10,L,Piston,1,LandPlane,L1P,GARDAN,Bagheera
+GY20,L,Piston,1,LandPlane,L1P,CAB,GY-20 Minicab
+GY30,L,Piston,1,LandPlane,L1P,CAB,GY-30 Supercab
+GY80,L,Piston,1,LandPlane,L1P,GARDAN,GY-80 Horizon
+H111,M,Piston,2,LandPlane,L2P,CASA,2-111
+H12T,L,Turboprop/Turboshaft,1,Helicopter,H1T,HILLER,UH-12E3T
+H160,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS,H-160
+H2,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAMAN,K-20 Seaprite
+H202,L,Piston,1,LandPlane,L1P,HB-AIRCRAFT,Fledger
+H204,L,Piston,1,LandPlane,L1P,HB-FLUGTECHNIK,HB-204 Tornado
+H207,L,Piston,1,LandPlane,L1P,HB-FLUGTECHNIK,Alfa
+H21,L,Piston,1,Helicopter,H1P,VERTOL,42 Work Horse
+H25A,M,Jet,2,LandPlane,L2J,DE HAVILLAND,DH-125
+H25B,M,Jet,2,LandPlane,L2J,BRITISH AEROSPACE,BAe-125-700
+H25C,M,Jet,2,LandPlane,L2J,BRITISH AEROSPACE,BAe-125-1000
+H269,L,Piston,1,Helicopter,H1P,BREDANARDI,NH-300
+H40,L,Piston,1,LandPlane,L1P,HOFFMANN,H-40
+H43A,L,Piston,1,Helicopter,H1P,KAMAN,H-43A
+H43B,L,Turboprop/Turboshaft,1,Helicopter,H1T,KAMAN,HH-43B Huskie
+H46,M,Turboprop/Turboshaft,2,Helicopter,H2T,BOEING VERTOL,107
+H47,M,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTAWESTLAND,ICH-47 Chinook
+H500,L,Turboprop/Turboshaft,1,Helicopter,H1T,AGUSTA,NH-500
+H53,M,Turboprop/Turboshaft,2,Helicopter,H2T,SIKORSKY,MH-53H
+H53S,M,Turboprop/Turboshaft,3,Helicopter,H3T,SIKORSKY,CH-53K King Stallion
+H60,M,Turboprop/Turboshaft,2,Helicopter,H2T,ASTA,S-70 Seahawk
+H64,M,Turboprop/Turboshaft,2,Helicopter,H2T,BOEING,AH-64 Longbow Apache
+HA2,L,Piston,1,Gyrocopter,G1P,HOLLMANN,HA-2 Sportster
+HA31,L,Piston,1,LandPlane,L1P,HINDUSTAN,Basant
+HA4T,M,Jet,2,LandPlane,L2J,HAWKER BEECHCRAFT,4000 Hawker 4000
+HAHU,L,Piston,1,LandPlane,L1P,SINDLINGER,Hawker Hurricane
+HAR,M,Jet,1,LandPlane,L1J,ALENIA,AV-8 Harrier
+HAW3,L,Piston,1,Gyrocopter,G1P,GROEN,H2X Hawk 3
+HAWK,M,Jet,1,LandPlane,L1J,BAE SYSTEMS,CT-155  Hawk
+HB21,L,Piston,1,LandPlane,L1P,BRDITSCHKA,HB-21 Hobbylifter
+HB23,L,Piston,1,LandPlane,L1P,BRDITSCHKA,HB-23 Hobbyliner
+HB3,L,Piston,1,LandPlane,L1P,BRDITSCHKA,HB-3
+HCAT,L,Piston,1,LandPlane,L1P,GRUMMAN,F6F Hellcat
+HD34,M,Piston,2,LandPlane,L2P,HUREL-DUBOIS,HD-34
+HDJT,L,Jet,2,LandPlane,L2J,HONDA,HA-420 HondaJet
+HEAD,L,Piston,1,LandPlane,L1P,STEWART (2),Headwind
+HERN,L,Piston,4,LandPlane,L4P,DE HAVILLAND,DH-114 Heron
+HF20,M,Jet,2,LandPlane,L2J,HFB,Hansa
+HI27,L,Piston,1,LandPlane,L1P,HIRTH,Acrostar
+HIGH,L,Piston,1,LandPlane,L1P,JUST,Highlander
+HIND,L,Piston,1,LandPlane,L1P,HAWKER,Hind
+HL2,L,Piston,1,LandPlane,L1P,LAMBACH,HL-2 Replica
+HLD4,L,Piston,1,LandPlane,L1P,HALBERSTADT,D-4 Replica
+HM38,L,Piston,1,LandPlane,L1P,FALCONAR,HM-380 Ladybug
+HN70,L,Piston,1,LandPlane,L1P,NICOLLIER,HN-700 Menestrel 2
+HORN,L,Piston,1,LandPlane,L1P,WALLERKOWSKI,Hornisse
+HORZ,L,Piston,1,LandPlane,L1P,FISHER,Horizon
+HPTR,L,Piston,1,Amphibian,A1P,IDEA,Hydropteron
+HPZL,L,Piston,1,LandPlane,L1P,HISTORICAL AIRCRAFT,PZL P-11C
+HR10,L,Piston,1,LandPlane,L1P,ROBIN,HR-100 President
+HR20,L,Piston,1,LandPlane,L1P,ROBIN,Acrobin
+HRNT,L,Piston,1,LandPlane,L1P,AAK,Hornet
+HROC,L,Piston,1,LandPlane,L1P,HARMON (2),Rocket
+HRYA,L,Piston,1,LandPlane,L1P,HISTORICAL AIRCRAFT,Ryan Trainer
+HSMT,L,Piston,1,Helicopter,H1P,ROTORSMART,HeliSmart
+HT16,L,Jet,1,LandPlane,L1J,HINDUSTAN,HJT-16 Kiran
+HT2,L,Piston,1,LandPlane,L1P,HINDUSTAN,HT-2
+HT32,L,Piston,1,LandPlane,L1P,HINDUSTAN,Deepak
+HT34,L,Turboprop/Turboshaft,1,LandPlane,L1T,HINDUSTAN,HTT-34
+HT36,L,Jet,1,LandPlane,L1J,HINDUSTAN,HJT-36 Sitara
+HU1,L,Piston,1,LandPlane,L1P,SHENYANG SAILPLANE,HU-1 Seagull
+HU2,L,Piston,1,LandPlane,L1P,SHENYANG SAILPLANE,HU-2 Petrel
+HUCO,L,Turboprop/Turboshaft,1,Helicopter,H1T,BELL,209 HueyCobra
+HUML,L,Piston,1,LandPlane,L1P,HUMMEL,Hummel Bird
+HUMM,L,Piston,1,LandPlane,L1P,AEROTEK (2),Hummingbird
+HUNT,M,Jet,1,LandPlane,L1J,HAWKER,Hunter
+HURI,L,Piston,1,LandPlane,L1P,HAWKER,Hurricane
+HURK,L,Turboprop/Turboshaft,1,LandPlane,L1T,TAI,Hürkuş
+HUSK,L,Piston,1,LandPlane,L1P,AVIAT,A-1 Husky
+HW4P,L,Piston,1,Gyrocopter,G1P,GROEN,Hawk 4
+HW4T,L,Turboprop/Turboshaft,1,Gyrocopter,G1T,GROEN,Jet Hawk 4T
+HX2,L,Turboprop/Turboshaft,1,Helicopter,H1T,HELOWERKS,HX-2 Wasp
+HYPR,L,Piston,1,LandPlane,L1P,P&M AVIATION,HypR
+I103,L,Piston,1,LandPlane,L1P,ILYUSHIN,Il-103
+I114,M,Turboprop/Turboshaft,2,LandPlane,L2T,ILYUSHIN,Il-114
+I115,L,Piston,1,LandPlane,L1P,AISA,I-115
+I11B,L,Piston,1,LandPlane,L1P,AISA,I-11B Peque
+I153,L,Piston,1,LandPlane,L1P,POLIKARPOV,I-153
+I15B,L,Piston,1,LandPlane,L1P,POLIKARPOV,I-15bis
+I16,L,Piston,1,LandPlane,L1P,POLIKARPOV,I-16
+I22,M,Jet,1,LandPlane,L1J,INSTYTUT LOTNICTWA,I-22 Iryda
+I23,L,Piston,1,LandPlane,L1P,INSTYTUT LOTNICTWA,I-23 Manager
+I3,L,Piston,1,LandPlane,L1P,INTERAVIA,I-3
+I66,L,Piston,1,LandPlane,L1P,IANNOTTA,I-66 San Francisco
+I828,L,Turboprop/Turboshaft,1,LandPlane,L1T,ICA,IAR-828
+IA46,L,Piston,1,LandPlane,L1P,DINFIA,IA-46 Ranquel
+IA50,M,Turboprop/Turboshaft,2,LandPlane,L2T,DINFIA,Guarani 2
+IA51,L,Piston,1,LandPlane,L1P,DINFIA,IA-51 Tehuelche
+IA58,L,Turboprop/Turboshaft,2,LandPlane,L2T,FMA,IA-58 Pucará
+IA63,L,Jet,1,LandPlane,L1J,FMA,IA-63 Pampa
+IFUR,L,Piston,1,LandPlane,L1P,ISAACS,Fury
+IL14,M,Piston,2,LandPlane,L2P,AVIA (2),Av-14
+IL18,M,Turboprop/Turboshaft,4,LandPlane,L4T,ILYUSHIN,Bizon
+IL28,M,Jet,2,LandPlane,L2J,HARBIN,H-5
+IL38,M,Turboprop/Turboshaft,4,LandPlane,L4T,ILYUSHIN,Il-38
+IL62,H,Jet,4,LandPlane,L4J,ILYUSHIN,Il-62
+IL76,H,Jet,4,LandPlane,L4J,ILYUSHIN,Gajaraj
+IL86,H,Jet,4,LandPlane,L4J,ILYUSHIN,Il-86
+IL96,H,Jet,4,LandPlane,L4J,ILYUSHIN,Il-96
+IMPU,L,Piston,1,LandPlane,L1P,IMPULSE,Impulse
+INCQ,L,Piston,1,LandPlane,L1P,INPAER,Conquest
+INEC,L,Piston,1,LandPlane,L1P,INPAER,Excel
+INEX,L,Piston,1,LandPlane,L1P,INPAER,Explorer
+ION,L,Piston,1,LandPlane,L1P,ION,Ion
+IP06,L,Piston,1,LandPlane,L1P,IPE,Curucaca
+IP10,L,Piston,1,LandPlane,L1P,IPE,IPE-010
+IP26,L,Piston,1,LandPlane,L1P,IPAI,IPAI-26 Tuca
+IP6A,L,Piston,1,LandPlane,L1P,IPE,IPE-06A
+IPAN,L,Piston,1,LandPlane,L1P,EMBRAER,Ipanema
+IR21,L,Piston,1,LandPlane,L1P,ICA,IAR-821
+IR22,L,Piston,1,LandPlane,L1P,ICA,IAR-826
+IR23,L,Piston,1,LandPlane,L1P,ICA,IAR-823
+IR24,L,Piston,1,LandPlane,L1P,ICA,IAR-824
+IR25,L,Turboprop/Turboshaft,1,LandPlane,L1T,ICA,IAR-825TP Triumf
+IR27,L,Piston,1,LandPlane,L1P,BUCURESTI,Dacic
+IR28,L,Piston,1,LandPlane,L1P,ICA,IS-28MA
+IR31,L,Piston,1,LandPlane,L1P,ICA,IAR-831 Pelican
+IR46,L,Piston,1,LandPlane,L1P,IAR,IAR-46 Katty
+IR99,L,Jet,1,LandPlane,L1J,AVIOANE,IAR-99 Soim
+IS2,L,Piston,1,Helicopter,H1P,INSTYTUT LOTNICTWA,IS-2
+IS28,L,Piston,1,LandPlane,L1P,IAR,IS-28M2
+ISAT,L,Piston,1,LandPlane,L1P,AEROJAMES,01 Isatis
+ISPT,L,Piston,1,LandPlane,L1P,ISAACS,Spitfire
+J1,L,Piston,1,LandPlane,L1P,AUSTER,Aiglet
+J10,M,Jet,1,LandPlane,L1J,CHENGDU,F-10
+J177,L,Piston,1,LandPlane,L1P,AERODYNOS,Evolution
+J2,L,Piston,1,LandPlane,L1P,PIPER,Cub (J-2)
+J20,M,Jet,2,LandPlane,L2J,CHENGDU,J-20
+J3,L,Piston,1,LandPlane,L1P,AMERICAN LEGEND,AL-3C Legend Cub
+J300,L,Piston,1,LandPlane,L1P,ALMS,J-300 Joker
+J328,M,Jet,2,LandPlane,L2J,328 SUPPORT SERVICES,Dornier 328JET
+J4,L,Piston,1,LandPlane,L1P,PIPER,Cub Coupe
+J4B2,L,Piston,1,Gyrocopter,G1P,BARNETT,J4B2
+J5,L,Piston,1,LandPlane,L1P,PIPER,AE Cub Cruiser
+J728,M,Jet,2,LandPlane,L2J,FAIRCHILD DORNIER,728JET
+J8A,M,Jet,2,LandPlane,L2J,SHENYANG,JZ-8
+J8B,M,Jet,2,LandPlane,L2J,SHENYANG,JZ-8F
+JAB2,L,Piston,1,LandPlane,L1P,JABIRU,Jabiru J160
+JAB4,L,Piston,1,LandPlane,L1P,JABIRU,Jabiru J200
+JABI,L,Piston,1,LandPlane,L1P,JABIRU,Jabiru LSA
+JACE,L,Piston,1,LandPlane,L1P,ACE,Junior Ace
+JAG2,L,Turboprop/Turboshaft,1,Helicopter,H1T,JAG HELICOPTER,JAG
+JAGR,M,Jet,2,LandPlane,L2J,HINDUSTAN,Jaguar
+JAJ5,L,Piston,1,LandPlane,L1P,ALPHA,J-5 Marco
+JAJ6,L,Piston,1,LandPlane,L1P,J & AS,Fregata
+JANU,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Janus BM
+JARO,L,Piston,1,LandPlane,L1P,JACKAROO,Thruxton Jackaroo
+JAST,L,Jet,1,LandPlane,L1J,SOKO,Jastreb
+JB1,L,Piston,1,Amphibian,A1P,INDEPENDENT,SeaDragon
+JB15,L,Piston,1,LandPlane,L1P,OBERLERCHNER,JOB-15
+JC01,L,Piston,1,LandPlane,L1P,COUPE,JC-01
+JC02,L,Piston,1,LandPlane,L1P,COUPE,JC-02
+JCOM,M,Jet,2,LandPlane,L2J,AERO COMMANDER,1121 Jet Commander
+JCRU,L,Turboprop/Turboshaft,1,LandPlane,L1T,AASI,Jetcruzer
+JD2,L,Piston,1,LandPlane,L1P,DYKE,Delta
+JDOE,L,Piston,1,LandPlane,L1P,AMERICAN HOMEBUILTS,John Doe
+JE2,L,Piston,1,Gyrocopter,G1P,EICH,Gyroplane
+JFOX,L,Piston,1,LandPlane,L1P,AIRO,1
+JH7,M,Jet,2,LandPlane,L2J,XIAN,FBC-1 Flying Leopard
+JK05,L,Piston,1,LandPlane,L1P,EKOLOT,Beetle
+JL9,M,Jet,1,LandPlane,L1J,GUIZHOU,FTC-2000 Shanying
+JN76,L,Piston,1,LandPlane,L1P,CAUDRON,CR-760 Cyclone Replica
+JPM1,L,Piston,1,LandPlane,L1P,MARIE,JPM-01 Medoc
+JPRO,L,Jet,1,LandPlane,L1J,BAC,145 Jet Provost
+JRC1,L,Piston,1,LandPlane,L1P,CHALARD,JRC-01 Julcar
+JS1,L,Turboprop/Turboshaft,2,LandPlane,L2T,HANDLEY PAGE,HP-137 Jetstream 1
+JS20,L,Turboprop/Turboshaft,2,LandPlane,L2T,HANDLEY PAGE,HP-137 Jetstream 200
+JS3,L,Turboprop/Turboshaft,2,LandPlane,L2T,CENTURY,Jetstream 3
+JS31,L/M,Turboprop/Turboshaft,2,LandPlane,L2T,BRITISH AEROSPACE,BAe-3100 Jetstream 31
+JS32,M,Turboprop/Turboshaft,2,LandPlane,L2T,BRITISH AEROSPACE,BAe-3200 Jetstream Super 31
+JS41,M,Turboprop/Turboshaft,2,LandPlane,L2T,AI(R),BAe-4100 Jetstream 41
+JSQA,L,Jet,1,LandPlane,L1J,GENERAL AVIA,F-1300 Jet Squalus
+JT2,L,Piston,1,LandPlane,L1P,TAYLOR (4),JT-2 Titch
+JU52,M,Piston,3,LandPlane,L3P,CASA,352L
+JUN1,L,Piston,1,LandPlane,L1P,KAMINSKAS,Jungster 1
+JUN2,L,Piston,1,LandPlane,L1P,KAMINSKAS,Jungster 2
+JUNR,L,Piston,1,LandPlane,L1P,ANDREASSON,BA-7
+JUPI,L,Piston,1,LandPlane,L1P,LAMMER GEYER,Jupiter
+K126,L,Turboprop/Turboshaft,1,Helicopter,H1T,ICA,Ka-126
+K209,L,Turboprop/Turboshaft,1,Helicopter,H1T,FAMA,K-209 KISS
+K226,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Ka-226 Sergei
+K250,L,Piston,1,LandPlane,L1P,KESTREL (1),K-250
+K35E,H,Jet,4,LandPlane,L4J,BOEING,KC-135E Stratotanker
+K35R,H,Jet,4,LandPlane,L4J,BOEING,C-135FR Stratotanker
+K50,M,Jet,1,LandPlane,L1J,KOREA AEROSPACE,F/A-50 Golden Eagle
+K51,L,Piston,1,LandPlane,L1P,KOVACS,K-51 Peregrino
+K8,L,Jet,1,LandPlane,L1J,HONGDU,K-8 Karakorum
+KA25,M,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Ka-25
+KA26,L,Piston,2,Helicopter,H2P,KAMOV,Ka-26
+KA27,M,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Ka-27
+KA50,M,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Black Shark
+KA52,M,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Alligator
+KA62,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAMOV,Ka-60 Kasatka
+KAFI,L,Piston,1,LandPlane,L1P,KARI,Firefly
+KAK1,L,Piston,1,LandPlane,L1P,KIEGER,AK-1
+KAK3,L,Piston,1,LandPlane,L1P,JUNKERS PROFLY,Junka
+KAT3,L,Turboprop/Turboshaft,1,LandPlane,L1T,KHRUNICHEV,AT-3
+KATB,L,Piston,2,LandPlane,L2P,KARI,Twinbee
+KATR,L,Piston,1,LandPlane,L1P,AEROSAMARA,Katran
+KC2,H,Jet,2,LandPlane,L2J,KAWASAKI,XC-2
+KC39,M,Jet,2,LandPlane,L2J,EMBRAER,KC-390
+KE3,H,Jet,4,LandPlane,L4J,BOEING,KE-3
+KEHA,L,Piston,1,LandPlane,L1P,KESTREL (2),Float Hawk
+KELA,L,Piston,1,LandPlane,L1P,KELEHER,Lark
+KELD,L,Piston,1,LandPlane,L1P,KELLY,D
+KERO,L,Piston,1,LandPlane,L1P,REARWIN,2000 Ken-Royce
+KEST,L,Turboprop/Turboshaft,1,LandPlane,L1T,FARNBOROUGH,F-1 Kestrel
+KFAB,L,Piston,1,LandPlane,L1P,KITPLANES FOR AFRICA,Bushbaby
+KFAS,L,Piston,1,LandPlane,L1P,KITPLANES FOR AFRICA,Safari
+KFIR,M,Jet,1,LandPlane,L1J,IAI,Kfir
+KFIS,L,Piston,1,Amphibian,A1P,ANDERSON,EA-1 Kingfisher
+KH4,L,Piston,1,Helicopter,H1P,KAWASAKI,KH-4
+KIS2,L,Piston,1,LandPlane,L1P,PULSAR,Sport 150
+KIS4,L,Piston,1,LandPlane,L1P,PULSAR,Super Cruiser
+KITI,L,Piston,1,LandPlane,L1P,MITCHELL-PROCTER,Kittiwake
+KIWI,L,Piston,1,LandPlane,L1P,TWI,Kiwi
+KK60,L,Piston,1,LandPlane,L1P,KARI-KEEN,60 Coupe
+KL07,L,Piston,1,LandPlane,L1P,BOLKOW,F-207
+KL25,L,Piston,1,LandPlane,L1P,KLEMM,L-25
+KL35,L,Piston,1,LandPlane,L1P,KLEMM,Kl-35
+KLBR,L,Piston,1,LandPlane,L1P,KOLB,King Colbra
+KM2,L,Piston,1,LandPlane,L1P,FUJI,KM-2
+KMAX,L,Turboprop/Turboshaft,1,Helicopter,H1T,KAMAN,K-1200 K-Max
+KNTW,L,Piston,1,LandPlane,L1P,PAYNE,Knight Twister
+KODI,L,Turboprop/Turboshaft,1,LandPlane,L1T,QUEST,Kodiak
+KOLL,L,Piston,1,LandPlane,L1P,KOLB,Laser
+KP2,L,Piston,1,LandPlane,L1P,JIHLAVAN,KP-2 Rapid 200
+KP5,L,Piston,1,LandPlane,L1P,JIHLAVAN,KP-5 Rapid 500
+KR1,L,Piston,1,LandPlane,L1P,RAND,KR-1
+KR2,L,Piston,1,LandPlane,L1P,RAND,KR-2
+KR21,L,Piston,1,LandPlane,L1P,FAIRCHILD (1),KR-21
+KR30,L,Piston,1,LandPlane,L1P,EKOLOT,KR-030 Topaz
+KR31,L,Piston,1,LandPlane,L1P,FAIRCHILD (1),KR-31
+KR34,L,Piston,1,LandPlane,L1P,FAIRCHILD (1),KR-34
+KRAG,L,Piston,1,LandPlane,L1P,SOKO,Kraguj
+KRAH,L,Piston,1,LandPlane,L1P,ROCK,Krähe
+KRIC,L,Piston,1,LandPlane,L1P,FLSZ,Der Kricket
+KSTK,L,Piston,2,LandPlane,L2P,PHOENIX-AVIACOR,Kasatik
+KT1,L,Turboprop/Turboshaft,1,LandPlane,L1T,DAEWOO,KT-1 Woong-Bee
+KTOO,L,Piston,1,LandPlane,L1P,AMAX,J-6 Karatoo
+KZ2,L,Piston,1,LandPlane,L1P,SAI (1),Kupe
+KZ3,L,Piston,1,LandPlane,L1P,SAI (1),KZ-3
+KZ4,L,Piston,2,LandPlane,L2P,SAI (1),KZ-4
+KZ7,L,Piston,1,LandPlane,L1P,SAI (1),KZ-7 Laerke
+KZ8,L,Piston,1,LandPlane,L1P,SAI (1),KZ-8
+L10,L,Piston,2,LandPlane,L2P,LOCKHEED,Electra (L-10)
+L101,H,Jet,3,LandPlane,L3J,LOCKHEED,L-1011 TriStar
+L11,L,Piston,1,LandPlane,L1P,LUSCOMBE,11A Sedan
+L11E,L,Piston,1,LandPlane,L1P,LUSCOMBE,11E
+L12,L,Piston,2,LandPlane,L2P,LOCKHEED,C-40 Electra Junior
+L13,L,Piston,1,LandPlane,L1P,CONVAIR,L-13
+L13M,L,Piston,1,LandPlane,L1P,LET,Blanik (single-engine conversions)
+L13S,L,Piston,1,LandPlane,L1P,AEROTECHNIK,L-13S Super Vivat
+L14,M,Piston,2,LandPlane,L2P,LOCKHEED,Hudson
+L15,M,Jet,2,LandPlane,L2J,HONGDU,Lieying
+L159,M,Jet,1,LandPlane,L1J,AERO (2),Albatros 2
+L18,M,Piston,2,LandPlane,L2P,HOWARD (2),250
+L181,L,Piston,1,LandPlane,L1P,ASSOCIATED AIR,Liberty 181
+L188,M,Turboprop/Turboshaft,4,LandPlane,L4T,LOCKHEED,Electra (L-188)
+L200,L,Piston,2,LandPlane,L2P,LET,L-200 Morava
+L29,L,Jet,1,LandPlane,L1J,AERO (2),Delfin
+L29A,M,Jet,4,LandPlane,L4J,LOCKHEED,Jetstar 6
+L29B,M,Jet,4,LandPlane,L4J,LOCKHEED,Jetstar 2
+L37,M,Piston,2,LandPlane,L2P,HOWARD (2),500
+L380,L,Piston,1,LandPlane,L1P,LEDERLIN,380 Ladybug
+L39,L,Jet,1,LandPlane,L1J,AERO (2),Albatros
+L4,L,Piston,2,Amphibian,A2P,CHAIKA,L-4
+L40,L,Piston,1,LandPlane,L1P,ORLICAN,L-40 Meta Sokol
+L410,L,Turboprop/Turboshaft,2,LandPlane,L2T,AIRCRAFT INDUSTRIES,Turbolet
+L5,L,Piston,1,LandPlane,L1P,STINSON,L-5 Sentinel
+L59,L,Jet,1,LandPlane,L1J,AERO (2),L-59
+L6,L,Piston,2,Amphibian,A2P,AEROVOLGA,L-6
+L60,L,Piston,1,LandPlane,L1P,AERO (2),Brigadyr
+L610,M,Turboprop/Turboshaft,2,LandPlane,L2T,LET,L-610
+L70,L,Piston,1,LandPlane,L1P,VALMET,L-70 Miltrainer
+L8,L,Piston,1,LandPlane,L1P,LUSCOMBE,8
+L90,L,Turboprop/Turboshaft,1,LandPlane,L1T,AERMACCHI,M-290TP Redigo
+LA25,L,Piston,1,Amphibian,A1P,LAKE,LA-250 Renegade
+LA4,L,Piston,1,Amphibian,A1P,LAKE,Buccaneer
+LA60,L,Piston,1,LandPlane,L1P,AERMACCHI,AL-60
+LA6T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AERMACCHI,AL-60 Turbine Grizzly
+LA8,L,Piston,2,Amphibian,A2P,AEROVOLGA,LA-8 Flagman
+LACO,L,Piston,1,LandPlane,L1P,LAVEN,LACO-125
+LAE1,L,Electric,1,LandPlane,L1E,LANGE,E-1 Antares 20E
+LAKR,L,Piston,1,LandPlane,L1P,LASER,Akro Z
+LAKX,L,Piston,1,LandPlane,L1P,AEROPLASTIKA,LAK-X
+LAMA,L,Turboprop/Turboshaft,1,Helicopter,H1T,AEROSPATIALE,Lama
+LANC,M,Piston,4,LandPlane,L4P,AVRO,683 Lancaster
+LARK,L,Piston,1,LandPlane,L1P,NORTH AMERICAN ROCKWELL,100 Lark Commander
+LAST,L,Piston,1,LandPlane,L1P,UTVA,Lasta
+LBUG,L,Piston,1,LandPlane,L1P,LIGHTNING BUG,Lightning Bug
+LCA,M,Jet,1,LandPlane,L1J,ADA,LCA Tejas
+LCB,L,Piston,1,LandPlane,L1P,LAIRD,Commercial
+LCH,L,Turboprop/Turboshaft,2,Helicopter,H2T,HINDUSTAN,LCH
+LCR,L,Piston,1,LandPlane,L1P,LAIRD,LC-R Speedwing
+LEG2,L,Piston,1,LandPlane,L1P,LANCAIR,Legacy
+LEGD,L,Piston,1,LandPlane,L1P,PERFORMANCE,Legend
+LEOP,L,Jet,2,LandPlane,L2J,CHICHESTER-MILES,Leopard
+LESP,L,Piston,1,LandPlane,L1P,LANCAIR,Lancair ES-P
+LEVI,L,Piston,1,LandPlane,L1P,TAPANEE,Levitation 4
+LGEZ,L,Piston,1,LandPlane,L1P,RUTAN,61 Long-EZ
+LH10,L,Piston,1,LandPlane,L1P,LH AVIATION,Ellipse
+LIBE,L,Piston,1,LandPlane,L1P,LIBERTY (1),Bellaire
+LION,L,Piston,1,LandPlane,L1P,GRIFFON,Lionheart
+LJ23,L,Jet,2,LandPlane,L2J,LEAR JET,23
+LJ24,L,Jet,2,LandPlane,L2J,GATES LEARJET,24
+LJ25,L,Jet,2,LandPlane,L2J,GATES LEARJET,25
+LJ28,L,Jet,2,LandPlane,L2J,GATES LEARJET,28
+LJ31,M,Jet,2,LandPlane,L2J,GATES LEARJET,31
+LJ35,M,Jet,2,LandPlane,L2J,GATES LEARJET,35
+LJ40,M,Jet,2,LandPlane,L2J,LEARJET,40
+LJ45,M,Jet,2,LandPlane,L2J,LEARJET,45
+LJ55,M,Jet,2,LandPlane,L2J,GATES LEARJET,55
+LJ60,M,Jet,2,LandPlane,L2J,LEARJET,60
+LJ70,M,Jet,2,LandPlane,L2J,LEARJET,70
+LJ75,M,Jet,2,LandPlane,L2J,LEARJET,75
+LJ85,M,Jet,2,LandPlane,L2J,LEARJET,85
+LK17,L,Piston,1,LandPlane,L1P,LAK,LAK-17AT
+LK19,L,Piston,1,LandPlane,L1P,LAK,LAK-19T
+LK20,L,Piston,1,LandPlane,L1P,LAK,LAK-20M
+LM5,L,Piston,1,LandPlane,L1P,LOMBARDI,Aviastar
+LM5X,L,Piston,1,LandPlane,L1P,LIGHT MINIATURE,LM-5 Super Cub
+LM7,L,Piston,1,LandPlane,L1P,LOMBARDI,LM-7
+LMK1,L,Piston,1,LandPlane,L1P,CATA,LMK-1 Oryx
+LN27,L,Piston,1,LandPlane,L1P,FALCOMPOSITE,LN-27 Furio
+LN3,L,Piston,1,Amphibian,A1P,FLYGFABRIKEN,LN-3 Seagull
+LNC2,L,Piston,1,LandPlane,L1P,LANCAIR,Lancair 200
+LNC4,L,Piston,1,LandPlane,L1P,LANCAIR,Lancair 4
+LNCE,L,Piston,1,LandPlane,L1P,LANCAIR,Lancair ES
+LNP4,L,Turboprop/Turboshaft,1,LandPlane,L1T,LANCAIR,Lancair PropJet 4
+LNT4,L,Turboprop/Turboshaft,1,LandPlane,L1T,LANCAIR,Sentry 4T
+LOCA,L,Piston,1,LandPlane,L1P,AEROLAB,LoCamp
+LOVE,L,Piston,1,LandPlane,L1P,LOVING-WAYNE,Love
+LP1,L,Piston,1,LandPlane,L1P,LOPRESTI,Fury
+LR2T,L,Turboprop/Turboshaft,1,Helicopter,H1T,LOAD RANGER,2000
+LS10,L,Piston,1,LandPlane,L1P,DG FLUGZEUGBAU,LS-10ST
+LS2,L,Piston,1,LandPlane,L1P,HAT,LS-2
+LS8,L,Piston,1,LandPlane,L1P,DG FLUGZEUGBAU,LS-8ST
+LS9,L,Piston,1,LandPlane,L1P,ROLLADEN-SCHNEIDER,LS-9
+LSTR,L,Piston,1,LandPlane,L1P,CUSTOM FLIGHT,Lite Star
+LTNG,M,Jet,2,LandPlane,L2J,BAC,Lightning
+LUL5,L,Piston,1,LandPlane,L1P,LUCAS,L-5
+LUL6,L,Piston,1,LandPlane,L1P,LUCAS,L-6
+LUL7,L,Piston,1,LandPlane,L1P,LUCAS,L-7
+LUL8,L,Piston,1,LandPlane,L1P,LUCAS,L-8
+LV51,L,Piston,1,LandPlane,L1P,LAVIASA,LAV-51 Master
+LW20,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Australian LightWing Speed SP-2000
+LW40,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Australian LightWing Speed SP-4000
+LWIN,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Australian LightWing   GR-912
+LX32,L,Piston,1,LandPlane,L1P,LILIENTHAL,Bekas (X-32)
+LX34,L,Piston,1,LandPlane,L1P,LILIENTHAL,Bekas (X-34)
+LYNX,L,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTAWESTLAND,WG-13 Super Lynx
+LYSA,L,Piston,1,LandPlane,L1P,NATIONAL STEEL,Lysander
+M10,L,Piston,1,LandPlane,L1P,AEROSTAR (1),90
+M101,L,Turboprop/Turboshaft,1,LandPlane,L1T,MYASISHCHEV,Expedition
+M106,L,Piston,1,LandPlane,L1P,LAMBERT,M-106 Mission
+M108,L,Piston,1,LandPlane,L1P,LAMBERT,M-108 Mission
+M10F,L,Piston,1,LandPlane,L1P,MOONEY,M-10T
+M10R,L,Piston,1,LandPlane,L1P,MOONEY,M-10J
+M110,L,Piston,1,LandPlane,L1P,AVIAT,110 Specal
+M15,L,Jet,1,LandPlane,L1J,PZL-MIELEC,Belphegor
+M17,M,Jet,1,LandPlane,L1J,MYASISHCHEV,M-17 Stratosfera
+M18,L,Piston,1,LandPlane,L1P,AII,AVA-303
+M18T,L,Turboprop/Turboshaft,1,LandPlane,L1T,MELEX,T-45 Turbine Dromader
+M1SC,L,Piston,1,LandPlane,L1P,HPA (2),M-1 SpeedCruiser
+M2,L,Piston,1,LandPlane,L1P,KUBICEK,M-2 Scout
+M200,L,Piston,1,LandPlane,L1P,AERO COMMANDER,200 Commander 200
+M203,L,Piston,1,LandPlane,L1P,MYASISHCHEV,Barsuk
+M20P,L,Piston,1,LandPlane,L1P,AEROSTAR (1),200
+M20T,L,Piston,1,LandPlane,L1P,MOONEY,231
+M21,L,Piston,1,LandPlane,L1P,PZL-MIELEC,Dromader Mini
+M212,L,Piston,1,LandPlane,L1P,LAMBERT,M-212 Mission
+M22,L,Piston,1,LandPlane,L1P,MOONEY,M-22
+M24,L,Piston,1,LandPlane,L1P,PZL-MIELEC,Dromader Super
+M26,L,Piston,1,LandPlane,L1P,PZL-MIELEC,Air Wolf
+M28,L/M,Turboprop/Turboshaft,2,LandPlane,L2T,PZL-MIELEC,M-28 Skytruck
+M2HK,L,Piston,1,LandPlane,L1P,MILES,Hawk Major
+M308,L,Piston,1,LandPlane,L1P,GERMAN BIANCO,MB-308
+M326,L,Jet,1,LandPlane,L1J,AERMACCHI,MB-326
+M339,L,Jet,1,LandPlane,L1J,AERMACCHI,MB-339
+M346,M,Jet,2,LandPlane,L2J,AERMACCHI,M-346 Master
+M360,L,Piston,1,LandPlane,L1P,AIRCRAFT TECHNOLOGIES,Meyer-360
+M4,L,Piston,1,LandPlane,L1P,MAULE,Astro Rocket
+M404,M,Piston,2,LandPlane,L2P,MARTIN,404
+M5,L,Piston,1,LandPlane,L1P,MAULE,Lunar Rocket
+M55,M,Jet,2,LandPlane,L2J,MYASISHCHEV,Geophysica
+M6,L,Piston,1,LandPlane,L1P,MAULE,M-6 Super Rocket
+M600,L,Turboprop/Turboshaft,1,LandPlane,L1T,PIPER,PA-46-600TP M600
+M7,L,Piston,1,LandPlane,L1P,MAULE,Comet
+M74,L,Piston,1,Helicopter,H1P,TEXAS HELICOPTER,M-74 Wasp
+M7T,L,Turboprop/Turboshaft,1,LandPlane,L1T,MAULE,M-7-420
+M8,L,Piston,1,LandPlane,L1P,MAULE,M-8
+M9,L,Piston,1,LandPlane,L1P,MAULE,M-9
+MA1,L,Piston,1,LandPlane,L1P,EMAIR,MA-1 Paymaster
+MA5,L,Piston,1,LandPlane,L1P,MARQUART,Charger
+MA60,M,Turboprop/Turboshaft,2,LandPlane,L2T,XIAN,MA-60
+MA6H,M,Turboprop/Turboshaft,2,LandPlane,L2T,XIAN,MA-60H
+MAGC,L,Piston,1,LandPlane,L1P,EAGLE AVIATION,EA-100
+MAGI,L,Piston,1,LandPlane,L1P,MILES,M-14 Magister
+MAGN,L,Piston,1,LandPlane,L1P,AIRDALE,Magnum
+MAJR,L,Piston,1,LandPlane,L1P,FALCONAR,Cubmajor
+MAKO,L,Piston,1,LandPlane,L1P,LANCAIR,Mako
+MAMB,L,Piston,1,LandPlane,L1P,MELBOURNE,MA-2 Mamba
+MAME,L,Piston,1,LandPlane,L1P,AEROCOMP,Merlin
+MARS,M,Piston,4,SeaPlane,S4P,MARTIN,170 Mars
+MAVR,L,Piston,1,LandPlane,L1P,AEA,Maverick
+MC10,L,Piston,2,LandPlane,L2P,COLOMBAN,Cricri
+MC23,M,Jet,2,LandPlane,L2J,IRKUT,MC-21-300
+MC45,L,Piston,1,LandPlane,L1P,MEYERS,MAC-145
+MC90,L,Piston,1,LandPlane,L1P,MONOCOUPE,90
+MCOU,L,Piston,1,LandPlane,L1P,CHRIS TENA,Mini Coupe
+MCOY,L,Piston,1,LandPlane,L1P,MONTANA,Coyote
+MCR1,L,Piston,1,LandPlane,L1P,COLOMBAN,Ban-Bi
+MCR4,L,Piston,1,LandPlane,L1P,DYN'AERO,Lafayette 4 Revolution
+MCRR,L,Piston,1,LandPlane,L1P,DYN'AERO,MCR-R180
+MCUL,L,Piston,1,LandPlane,L1P,KIMBALL,McCullocoupe
+MD11,H,Jet,3,LandPlane,L3J,BOEING,MD-11
+MD3,L,Piston,1,LandPlane,L1P,DATWYLER,MD-3 Swiss Trainer
+MD3R,L,Piston,1,LandPlane,L1P,FLYITALIA,MD-3 Rider
+MD52,L,Turboprop/Turboshaft,1,Helicopter,H1T,BOEING,MD-520N
+MD60,L,Turboprop/Turboshaft,1,Helicopter,H1T,BOEING,MD-600N
+MD81,M,Jet,2,LandPlane,L2J,BOEING,MD-81
+MD82,M,Jet,2,LandPlane,L2J,BOEING,MD-82
+MD83,M,Jet,2,LandPlane,L2J,BOEING,MD-83
+MD87,M,Jet,2,LandPlane,L2J,BOEING,MD-87
+MD88,M,Jet,2,LandPlane,L2J,BOEING,MD-88
+MD90,M,Jet,2,LandPlane,L2J,BOEING,MD-90
+ME08,L,Piston,1,LandPlane,L1P,MESSERSCHMITT,Bf-108 Taifun
+ME09,L,Piston,1,LandPlane,L1P,HISPANO,Buchon
+ME62,L,Jet,2,LandPlane,L2J,LEGEND FLYERS,Me-262
+MEAD,L,Piston,1,LandPlane,L1P,MEAD,Adventure
+MEL2,L,Piston,1,LandPlane,L1P,GARRISON,Melmoth 2
+MERK,L,Piston,2,LandPlane,L2P,AVIATON,Merkury
+MESS,L,Piston,1,LandPlane,L1P,MILES,M-38 Messenger
+METR,M,Jet,2,LandPlane,L2J,ARMSTRONG WHITWORTH,Meteor
+MEXP,L,Piston,1,LandPlane,L1P,MERLIN,Explorer
+MF10,L,Piston,1,LandPlane,L1P,MALMO,MFI-10 Vipan
+MF17,L,Piston,1,LandPlane,L1P,PAKISTAN,Mushshak
+MG15,L,Jet,1,LandPlane,L1J,AERO (2),CS-102
+MG17,L,Jet,1,LandPlane,L1J,CHENGDU,FT-5
+MG19,M,Jet,2,LandPlane,L2J,GUIZHOU,F-6
+MG21,M,Jet,1,LandPlane,L1J,AEROSTAR (2),Lancer
+MG23,M,Jet,1,LandPlane,L1J,HINDUSTAN,Bahadur
+MG25,M,Jet,2,LandPlane,L2J,MIKOYAN,MiG-25
+MG29,M,Jet,2,LandPlane,L2J,MAPO,MiG-29
+MG31,M,Jet,2,LandPlane,L2J,MAPO,MiG-31
+MG44,M,Jet,2,LandPlane,L2J,MIKOYAN,MiG 1-44
+MGAT,L,Jet,1,LandPlane,L1J,MAPO,MiG-AT
+MGIC,L,Piston,1,LandPlane,L1P,KAISER,Magic
+MGNM,L,Piston,1,LandPlane,L1P,AVIATION ENTERPRISES,Magnum
+MH02,L,Jet,2,LandPlane,L2J,HONDA-MISSISSIPPI,MH-02
+MH20,L,Turboprop/Turboshaft,2,Helicopter,H2T,MITSUBISHI,MH-2000
+MH46,L,Piston,1,LandPlane,L1P,AEROSETTE,MH-46 Eclipse
+MI10,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-10
+MI14,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-14
+MI2,L,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-2
+MI24,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,AH-2 Sabre
+MI26,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-26
+MI28,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-28
+MI34,L,Piston,1,Helicopter,H1P,MIL,Mi-34
+MI38,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-38
+MI4,L,Piston,1,Helicopter,H1P,HARBIN,Xuanfeng
+MI6,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-6
+MI8,M,Turboprop/Turboshaft,2,Helicopter,H2T,MIL,Mi-8
+MICO,L,Jet,2,LandPlane,L2J,MARMANDE,Microjet 200
+MIDR,L,Piston,1,LandPlane,L1P,ACBA,ACBA-8 Midour 2
+MIMP,L,Piston,1,LandPlane,L1P,AEROCAR,Mini-Imp
+MIMU,L,Piston,1,LandPlane,L1P,BUSHBY,Midget Mustang
+MIR2,M,Jet,1,LandPlane,L1J,DASSAULT,Mirage 2000
+MIRA,M,Jet,1,LandPlane,L1J,ATLAS,Cheetah
+MITE,L,Piston,1,LandPlane,L1P,MOONEY,M-18 Mite
+MJ10,L,Piston,1,LandPlane,L1P,JURCA,MJ-10 Spit
+MJ12,L,Piston,1,LandPlane,L1P,JURCA,MJ-12 P-40
+MJ1H,L,Piston,1,LandPlane,L1P,JURCA,MJ-100 Spitfire Replica
+MJ2,L,Piston,1,LandPlane,L1P,JURCA,MJ-2 Tempête
+MJ3,L,Piston,1,LandPlane,L1P,JURCA,Dart
+MJ4,L,Piston,1,LandPlane,L1P,JURCA,MJ-4 Shadow
+MJ5,L,Piston,1,LandPlane,L1P,JURCA,MJ-5 Sirocco
+MJ53,L,Piston,1,LandPlane,L1P,JURCA,Autan
+MJ55,L,Piston,1,LandPlane,L1P,JURCA,Biso
+MJ7,L,Piston,1,LandPlane,L1P,BOEVE,P-51 Mustang
+MJ77,L,Piston,1,LandPlane,L1P,JURCA,Gnatsum (MJ-77)
+MJ8,L,Piston,1,LandPlane,L1P,JURCA,1-Nine-0
+MJ80,L,Piston,1,LandPlane,L1P,JURCA,Focke-Wulf Fw-190 Replica
+MJ9,L,Piston,1,LandPlane,L1P,JURCA,MJ-9
+MJ90,L,Piston,1,LandPlane,L1P,JURCA,Messerschmitt Bf-109 Replica
+MLER,L,Piston,1,LandPlane,L1P,ALANNE,Moottori-Lerche
+MM14,L,Piston,1,Gyrocopter,G1P,MAGNI,M-14 Scout
+MM16,L,Piston,1,Gyrocopter,G1P,MAGNI,M-16 Tandem Trainer
+MM19,L,Piston,1,Gyrocopter,G1P,MAGNI,M-19 Shark
+MM21,L,Piston,1,Gyrocopter,G1P,MAGNI,M-21
+MM22,L,Piston,1,Gyrocopter,G1P,MAGNI,M-22 Voyager
+MM24,L,Piston,1,Gyrocopter,G1P,MAGNI,Orion
+MMAC,L,Piston,1,LandPlane,L1P,MCCARLEY,Mini-Mac
+MMAX,L,Piston,1,Gyrocopter,G1P,MAD MAX AERO,Mad Max
+MMUT,L,Piston,1,LandPlane,L1P,MARA WING,1-L Malamut
+MNEX,L,Piston,1,LandPlane,L1P,NORMAN,Nordic 8 Mini Explorer
+MOCU,L,Piston,1,LandPlane,L1P,CULP,MonoCulp
+MOGO,L,Piston,1,LandPlane,L1P,KINETIC,Mountain Goat
+MOL1,L,Piston,1,LandPlane,L1P,MOLNIYA,1
+MONA,L,Piston,1,LandPlane,L1P,MILES,M-17 Monarch
+MONI,L,Piston,1,LandPlane,L1P,MONNETT,Moni
+MOR2,L,Piston,1,LandPlane,L1P,MORRISEY,2000 Nifty
+MOSP,L,Piston,1,LandPlane,L1P,MONG,Sport
+MOSQ,M,Piston,2,LandPlane,L2P,DE HAVILLAND,DH-98 Mosquito
+MOTO,L,Piston,1,LandPlane,L1P,HUMBERT,Moto Du Ciel
+MP02,L,Piston,1,LandPlane,L1P,AERO-KROS,MP-02 Czajka
+MP20,L,Piston,1,LandPlane,L1P,PLAN,Busard
+MR25,L,Piston,1,LandPlane,L1P,MURPHY,SR-2500 Super Rebel
+MR35,L,Piston,1,LandPlane,L1P,MURPHY,Moose
+MR3T,L,Turboprop/Turboshaft,1,LandPlane,L1T,MURPHY,SR-3500 T-Moose
+MRAI,L,Piston,1,LandPlane,L1P,MONNETT,Monerai P
+MRAM,L,Piston,1,LandPlane,L1P,HARMON (1),1-2 Mister America
+MRF1,M,Jet,1,LandPlane,L1J,DASSAULT,Mirage F1
+MRJ7,M,Jet,2,LandPlane,L2J,MITSUBISHI,MRJ-70
+MRJ9,M,Jet,2,LandPlane,L2J,MITSUBISHI,MRJ-90
+MRMD,L,Piston,1,Amphibian,A1P,CSA,Mermaid
+MRTN,L,Piston,1,LandPlane,L1P,MIRAGE,Marathon
+MS1,L,Piston,1,LandPlane,L1P,MYSKY,MS-1
+MS18,L,Piston,1,LandPlane,L1P,SOCATA,MS-200FG Morane
+MS23,L,Piston,1,LandPlane,L1P,MORANE-SAULNIER,MS-230
+MS25,L,Piston,1,LandPlane,L1P,SOCATA,MS-200RG Morane
+MS30,L,Piston,1,LandPlane,L1P,SOCATA,Epsilon 2
+MS31,L,Piston,1,LandPlane,L1P,MORANE-SAULNIER,MS-315
+MS73,L,Piston,1,LandPlane,L1P,MORANE-SAULNIER,Alcyon
+MS76,L,Jet,2,LandPlane,L2J,DINFIA,MS-760 Paris
+MSAI,L,Piston,1,LandPlane,L1P,MORANE-SAULNIER,AI
+MSQ2,L,Piston,1,LandPlane,L1P,BACKCOUNTRY,Mackey SQ-2
+MT,L,Piston,1,Gyrocopter,G1P,AUTOGYRO,MT-03
+MT2,M,Jet,2,LandPlane,L2J,MITSUBISHI,T-2
+MU2,L,Turboprop/Turboshaft,2,LandPlane,L2T,MITSUBISHI,LR-1
+MU23,L,Piston,1,LandPlane,L1P,AKAFLIEG MUNCHEN,Mü-23 Saurier
+MU30,M,Jet,2,LandPlane,L2J,MITSUBISHI,Diamond
+MUS2,L,Piston,1,LandPlane,L1P,BUSHBY,M-2 Mustang 2
+MVN1,L,Piston,1,LandPlane,L1P,MVEN,1 Fermer
+MVRK,L,Piston,1,LandPlane,L1P,PHOENIX (2),Maverick
+MX10,L,Piston,1,LandPlane,L1P,AEROTEC (2),Aventura
+MX1T,L,Piston,1,LandPlane,L1P,AEROANDINA,MXP-1000 Tayrona
+MX2,L,Piston,1,LandPlane,L1P,MXR,MX-2
+MX65,L,Piston,1,LandPlane,L1P,AEROTEC (2),Amigo
+MX80,L,Piston,1,LandPlane,L1P,AEROANDINA,Fantasy
+MXS,L,Piston,1,LandPlane,L1P,MXR,MXS
+MY12,L,Piston,1,LandPlane,L1P,MYLIUS,MY-102 Tornado
+MY13,L,Piston,1,LandPlane,L1P,MYLIUS,Mistral
+MYA4,H,Jet,4,LandPlane,L4J,MYASISHCHEV,3M
+MYS4,M,Jet,1,LandPlane,L1J,DASSAULT,Mystère 4A
+N110,L,Piston,1,LandPlane,L1P,NORD,1100 Noralpha
+N120,L,Piston,1,LandPlane,L1P,NORD,1200 Norecrin
+N250,M,Turboprop/Turboshaft,2,LandPlane,L2T,NUSANTARA,N-250
+N260,M,Turboprop/Turboshaft,2,LandPlane,L2T,MAX HOLSTE,MH-260 Super Broussard
+N262,M,Turboprop/Turboshaft,2,LandPlane,L2T,AEROSPATIALE,Frégate
+N3,L,Piston,1,LandPlane,L1P,NOSTALGAIR,Citabriette
+N320,L,Piston,1,LandPlane,L1P,NORD,3202
+N340,L,Piston,1,LandPlane,L1P,NORD,3400
+N3N,L,Piston,1,LandPlane,L1P,NAVAL AIRCRAFT FACTORY,N3N
+N5,L,Piston,1,LandPlane,L1P,HONGDU,N-5
+NA40,L,Turboprop/Turboshaft,2,Helicopter,H2T,UNIS,Bongo
+NAL2,L,Piston,1,LandPlane,L1P,NAL,Hansa
+NAVI,L,Piston,1,LandPlane,L1P,NORTH AMERICAN,L-17 Navion
+NC85,L,Piston,1,LandPlane,L1P,NORD,NC-854
+ND1T,L,Turboprop/Turboshaft,1,LandPlane,L1T,NDN,NDN-1T Turbo Firecracker
+NDAC,L,Piston,1,LandPlane,L1P,NORMAND DUBE,Aerocruiser
+NDAT,L,Piston,1,LandPlane,L1P,NORMAND DUBE,Aerocruiser Turbo 450
+NDIC,L,Piston,1,LandPlane,L1P,NORMAN,Nordic 2
+NG4,L,Piston,1,LandPlane,L1P,BRM AERO,NG-4
+NG5,L,Piston,1,LandPlane,L1P,BRM AERO,NG-5 Bristell
+NH90,M,Turboprop/Turboshaft,2,Helicopter,H2T,AUSTRALIAN AEROSPACE,MRH-90
+NHCO,L,Piston,1,LandPlane,L1P,NEW HORIZONS,01 Colibri
+NI28,L,Piston,1,LandPlane,L1P,NIEUPORT,28 Replica
+NIBB,L,Piston,1,LandPlane,L1P,AVIAMILANO,F-14 Nibbio
+NIMB,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Nimbus 4DLM
+NIPR,L,Piston,1,LandPlane,L1P,AVIONS FAIREY,Nipper
+NM5,L,Piston,1,LandPlane,L1P,NAL,NM-5
+NMCU,L,Piston,1,LandPlane,L1P,ENAER,ECH-02 Namcu
+NNJA,L,Piston,1,LandPlane,L1P,BEST OFF,Nynja
+NOMA,L,Turboprop/Turboshaft,2,LandPlane,L2T,GAF,Floatmaster
+NORA,M,Piston,2,LandPlane,L2P,NORD,2501 Noratlas
+NORS,L,Piston,1,LandPlane,L1P,CCF,Norseman
+NPOR,L,Piston,1,LandPlane,L1P,REDFERN,Nieuport 17
+NSTR,L,Piston,1,LandPlane,L1P,CUSTOM FLIGHT,North Star
+NT10,L,Piston,1,LandPlane,L1P,NUWACO,T-10
+NXT,L,Piston,1,LandPlane,L1P,NEMESIS,NXT
+O1,L,Piston,1,LandPlane,L1P,CESSNA,305 Bird Dog
+O3,L,Piston,1,LandPlane,L1P,LOCKHEED,YO-3
+OH1,L,Turboprop/Turboshaft,2,Helicopter,H2T,KAWASAKI,OH-1
+OKHO,L,Piston,1,Gyrocopter,G1P,AERO-ASTRA,Okhotnik
+OM1,L,Piston,1,LandPlane,L1P,MORRISEY,Bravo
+OMAG,L,Piston,1,LandPlane,L1P,O'NEILL,Magnum
+OMGA,L,Piston,1,LandPlane,L1P,ISAE,Omega 2
+OMLA,L,Turboprop/Turboshaft,1,LandPlane,L1T,OMAC,Laser 300
+ONE,L,Piston,1,LandPlane,L1P,C2P,One
+ONEX,L,Piston,1,LandPlane,L1P,SONEX,Onex
+OPCA,L,Piston,1,LandPlane,L1P,BROOKLANDS,OA-7 Optica Scout
+OR10,L,Piston,1,Amphibian,A1P,ORION,10
+OR12,L,Piston,2,Amphibian,A2P,ORION,SK-12
+OSCR,L,Piston,1,LandPlane,L1P,AFIC,Falcon
+OUDE,L,Piston,1,LandPlane,L1P,OLYMPIC ULTRALIGHTS,Desert Eagle 2
+OVOD,L,Piston,1,LandPlane,L1P,VITEK,Ovod
+OZZI,L,Piston,1,LandPlane,L1P,BUCHANAN,BAC-204 Ozzie Mozzie
+P06T,L,Piston,2,LandPlane,L2P,TECNAM,P-2006T
+P1,M,Jet,4,LandPlane,L4J,KAWASAKI,P-1
+P100,L,Piston,1,LandPlane,L1P,POTTIER,P-100
+P130,L,Piston,1,LandPlane,L1P,POTTIER,Bleu Citron
+P136,L,Piston,2,Amphibian,A2P,PIAGGIO,P-136
+P148,L,Piston,1,LandPlane,L1P,PIAGGIO,P-148
+P149,L,Piston,1,LandPlane,L1P,FOCKE-WULF,FWP-149
+P180,L,Turboprop/Turboshaft,2,LandPlane,L2T,PIAGGIO,Avanti
+P18T,L,Turboprop/Turboshaft,1,LandPlane,L1T,SMITH AVIATION,PA-18T Super Cub
+P19,L,Piston,1,LandPlane,L1P,AVIAMILANO,P-19 Scricciolo
+P1HH,L,Turboprop/Turboshaft,2,LandPlane,L2T,PIAGGIO,P-1HH Hammerhead
+P2,M,Piston,2,LandPlane,L2P,LOCKHEED,L-426 Neptune
+P208,L,Piston,1,LandPlane,L1P,TECNAM,P-2008
+P210,L,Piston,1,LandPlane,L1P,AVIONES COLOMBIA,P210
+P212,L,Piston,2,LandPlane,L2P,TECNAM,P-2012 Traveller
+P220,L,Piston,1,LandPlane,L1P,AERO (3),P-220-AT1
+P230,L,Piston,1,LandPlane,L1P,POTTIER,P-230 Panda
+P27,L,Piston,1,LandPlane,L1P,GRYF,P-27 Skyster
+P270,L,Piston,1,LandPlane,L1P,POTTIER,Amster
+P28A,L,Piston,1,LandPlane,L1P,AICSA,Archer 2
+P28B,L,Piston,1,LandPlane,L1P,AICSA,Cherokee (PA-28-235)
+P28R,L,Piston,1,LandPlane,L1P,AICSA,Cherokee Arrow
+P28S,L,Piston,1,LandPlane,L1P,AICSA,PA-28R-201T Turbo Cherokee Arrow 3
+P28T,L,Piston,1,LandPlane,L1P,CHINCUL,Arrow 4
+P28U,L,Piston,1,LandPlane,L1P,AICSA,PA-28RT-201T Turbo Arrow 4
+P3,M,Turboprop/Turboshaft,4,LandPlane,L4T,KAWASAKI,EP-3 Orion
+P32R,L,Piston,1,LandPlane,L1P,AICSA,Turbo Saratoga SP
+P32T,L,Piston,1,LandPlane,L1P,AICSA,PA-32RT Turbo Lance 2
+P337,L,Piston,2,LandPlane,L2P,CESSNA,P337 Pressurized Skymaster
+P38,M,Piston,2,LandPlane,L2P,LOCKHEED,F-5 Lightning
+P39,L,Piston,1,LandPlane,L1P,BELL,Airacobra
+P40,L,Piston,1,LandPlane,L1P,CURTISS,Kittyhawk
+P46T,L,Turboprop/Turboshaft,1,LandPlane,L1T,JETPROP,DLX
+P47,M,Piston,1,LandPlane,L1P,REPUBLIC,F-47 Thunderbolt
+P4Y,M,Piston,4,LandPlane,L4P,CONVAIR,P4Y Privateer
+P50,L,Piston,1,LandPlane,L1P,POTTIER,Bouvreuil
+P51,L,Piston,1,LandPlane,L1P,COMMONWEALTH (1),CA-18 Mustang
+P57,L,Piston,1,LandPlane,L1P,PARTENAVIA,Fachiro 2
+P60,L,Piston,1,LandPlane,L1P,POTTIER,Minacro
+P61,M,Piston,2,LandPlane,L2P,NORTHROP,Black Widow
+P63,L,Piston,1,LandPlane,L1P,BELL,Kingcobra
+P66P,L,Piston,2,LandPlane,L2P,PIAGGIO,Albatross
+P66T,L,Turboprop/Turboshaft,2,LandPlane,L2T,PIAGGIO,P-166DL3
+P68,L,Piston,2,LandPlane,L2P,PARTENAVIA,Observer
+P68T,L,Turboprop/Turboshaft,2,LandPlane,L2T,PARTENAVIA,AP-68TP-300 Spartacus
+P70,L,Piston,1,LandPlane,L1P,POTTIER,P-70
+P750,L,Turboprop/Turboshaft,1,LandPlane,L1T,PACIFIC AEROSPACE,750XL
+P8,M,Jet,2,LandPlane,L2J,BOEING,737-800 Poseidon
+P80,L,Piston,1,LandPlane,L1P,POTTIER,P-80
+P82,M,Piston,2,LandPlane,L2P,NORTH AMERICAN,F-82 Twin Mustang
+PA11,L,Piston,1,LandPlane,L1P,AMERICAN LEGEND,AL-11C Legend Cub Special
+PA12,L,Piston,1,LandPlane,L1P,BACKCOUNTRY,PA-12 Super Cruiser
+PA14,L,Piston,1,LandPlane,L1P,PIPER,Family Cruiser
+PA15,L,Piston,1,LandPlane,L1P,PIPER,PA-15 Vagabond
+PA16,L,Piston,1,LandPlane,L1P,PIPER,Clipper
+PA17,L,Piston,1,LandPlane,L1P,PIPER,PA-17 Vagabond
+PA18,L,Piston,1,LandPlane,L1P,AIRFRAMES-DAKOTA CUB,Super 18
+PA20,L,Piston,1,LandPlane,L1P,PIPER,PA-20 Pacer
+PA22,L,Piston,1,LandPlane,L1P,PIPER,Caribbean
+PA23,L,Piston,2,LandPlane,L2P,MILLER (1),Jet Profile
+PA24,L,Piston,1,LandPlane,L1P,PIPER,Comanche
+PA25,L,Piston,1,LandPlane,L1P,CHINCUL,PA-A-25 Pawnee
+PA27,L,Piston,2,LandPlane,L2P,CHINCUL,Aztec
+PA30,L,Piston,2,LandPlane,L2P,AICSA,Twin Comanche
+PA31,L,Piston,2,LandPlane,L2P,AICSA,Chieftain
+PA32,L,Piston,1,LandPlane,L1P,AICSA,Cherokee Six
+PA34,L,Piston,2,LandPlane,L2P,AICSA,Seneca
+PA36,L,Piston,1,LandPlane,L1P,AICSA,Pawnee Brave
+PA38,L,Piston,1,LandPlane,L1P,AICSA,Tomahawk
+PA44,L,Piston,2,LandPlane,L2P,AICSA,PA-44 Seminole
+PA46,L,Piston,1,LandPlane,L1P,PIPER,Malibu
+PA47,L,Jet,1,LandPlane,L1J,PIPER,PA-47 Piper Jet
+PACE,L,Piston,1,LandPlane,L1P,BELLANCA,CH-300 Pacemaker
+PAGO,L,Piston,1,LandPlane,L1P,ALMS,ADV-01 Papango
+PANT,L,Piston,1,LandPlane,L1P,ROTEC,Panther 2
+PAR1,L,Piston,1,LandPlane,L1P,PARADISE,P-1
+PAR4,L,Piston,1,LandPlane,L1P,PARADISE,P-4
+PARL,L,Piston,1,LandPlane,L1P,PIETENPOL,Aerial
+PAT2,L,Piston,1,LandPlane,L1P,ATAC,Patriot 2
+PAT4,L,Turboprop/Turboshaft,2,LandPlane,L2T,NEIVA,Caraja
+PAUL,L,Piston,1,LandPlane,L1P,NEIVA,56 Paulistinha
+PAV4,L,Piston,1,Gyrocopter,G1P,CARTER,PAV-4
+PAY1,L,Turboprop/Turboshaft,2,LandPlane,L2T,CHINCUL,Cheyenne 1
+PAY2,L,Turboprop/Turboshaft,2,LandPlane,L2T,AICSA,Cheyenne 2
+PAY3,L,Turboprop/Turboshaft,2,LandPlane,L2T,AICSA,Cheyenne 3
+PAY4,L,Turboprop/Turboshaft,2,LandPlane,L2T,PIPER,Cheyenne 400
+PC12,L,Turboprop/Turboshaft,1,LandPlane,L1T,PILATUS,Eagle
+PC21,L,Turboprop/Turboshaft,1,LandPlane,L1T,PILATUS,PC-21
+PC24,M,Jet,2,LandPlane,L2J,PILATUS,PC-24
+PC6P,L,Piston,1,LandPlane,L1P,PILATUS,PC-6 Porter
+PC6T,L,Turboprop/Turboshaft,1,LandPlane,L1T,FAIRCHILD (1),Heli-Porter
+PC7,L,Turboprop/Turboshaft,1,LandPlane,L1T,ATLAS,Astra
+PC9,L,Turboprop/Turboshaft,1,LandPlane,L1T,HAWKER DE HAVILLAND,PC-9
+PCA2,L,Piston,1,Gyrocopter,G1P,PITCAIRN-CIERVA,PCA-2
+PDIG,L,Piston,2,LandPlane,L2P,VSTOL,Pairadigm
+PECR,L,Piston,1,LandPlane,L1P,PRO-COMPOSITES,Personal Cruiser
+PEGA,L,Piston,2,LandPlane,L2P,GENERAL AVIA,F-20 Pegaso
+PEGZ,L,Piston,1,LandPlane,L1P,PEGASE AERO,Pegazair
+PELI,L,Piston,1,LandPlane,L1P,FLYER,Pelican
+PEMB,L,Piston,2,LandPlane,L2P,HUNTING,P-66 Pembroke
+PETL,L,Piston,1,LandPlane,L1P,AERO ITBA,Petrel
+PETR,L,Piston,1,Amphibian,A1P,AAC,SeaStar
+PGEE,L,Piston,1,LandPlane,L1P,HOLCOMB,Perigee
+PGK1,L,Piston,1,LandPlane,L1P,WESTERN,Hirondelle
+PHIL,L,Piston,1,Helicopter,H1P,VTOL AIRCRAFT,Phillicopter
+PHIX,L,Piston,1,Gyrocopter,G1P,PHENIX,Phenix
+PHNX,L,Piston,1,LandPlane,L1P,FREEDOM,Phoenix
+PIAE,L,Electric,1,LandPlane,L1E,PIPISTREL,WattsUp
+PIAT,L,Piston,1,LandPlane,L1P,PIPISTREL,Alpha Trainer
+PICO,L,Piston,1,LandPlane,L1P,EUROSPACE,Excalibur
+PILL,L,Piston,1,LandPlane,L1P,CASA,Pillán
+PINO,L,Piston,1,LandPlane,L1P,GENERAL AVIA,F-22 Pinguino
+PIPA,L,Piston,1,LandPlane,L1P,PIPISTREL,Panthera
+PISI,L,Piston,1,LandPlane,L1P,PIPISTREL,Sinus
+PIT4,L,Electric,1,LandPlane,L1E,PIPISTREL,Taurus Electro G4
+PITA,L,Piston,1,LandPlane,L1P,PIPISTREL,Taurus 503
+PITE,L,Electric,1,LandPlane,L1E,PIPISTREL,Taurus Electro G2
+PIVI,L,Piston,1,LandPlane,L1P,PIPISTREL,Surveyor
+PK11,L,Piston,1,LandPlane,L1P,PIK,PIK-11 Tumppu
+PK15,L,Piston,1,LandPlane,L1P,PIK,Hinu
+PK18,L,Piston,1,LandPlane,L1P,PIK,PIK-18 Sytky
+PK19,L,Piston,1,LandPlane,L1P,PIK,Muhinu
+PK20,L,Piston,1,LandPlane,L1P,EIRI,PIK-20E
+PK21,L,Piston,1,LandPlane,L1P,PIK,PIK-21 Super Sytky
+PK23,L,Piston,1,LandPlane,L1P,PIK,PIK-23 Suhinu
+PK25,L,Piston,1,LandPlane,L1P,PIK,PIK-25 Varttimarkka
+PKAN,L,Piston,1,LandPlane,L1P,UETZ,Pelikan
+PL1,L,Piston,1,LandPlane,L1P,PAZMANY,Laminar
+PL12,L,Piston,1,LandPlane,L1P,FLIGHT ENGINEERS,Airtruk
+PL2,L,Piston,1,LandPlane,L1P,PAZMANY,PL-2
+PL4,L,Piston,1,LandPlane,L1P,PAZMANY,PL-4
+PL9,L,Piston,1,LandPlane,L1P,PAZMANY,PL-9 Stork
+PLUS,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (2),Auster 1
+PNR2,L,Piston,1,LandPlane,L1P,ALPI,Pioneer 230
+PNR3,L,Piston,1,LandPlane,L1P,ALPI,Pioneer 300
+PNR4,L,Piston,1,LandPlane,L1P,ALPI,Pioneer 400
+PO2,L,Piston,1,LandPlane,L1P,CSS,CSS-13
+PO60,L,Piston,1,LandPlane,L1P,POTEZ,60 Sauterelle
+POLI,L,Piston,1,LandPlane,L1P,ALVAREZ,Polliwagen
+PONY,L,Piston,1,Amphibian,A1P,REDA,Pony
+PP2,L,Piston,1,LandPlane,L1P,PILATUS,P-2
+PP3,L,Piston,1,LandPlane,L1P,PILATUS,P-3
+PPRO,L,Piston,1,LandPlane,L1P,HUNTING,P-56 Provost
+PRBP,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Pocket Rocket PR-Bipe
+PRBR,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Pocket Rocket PR-Breeze
+PRCE,L,Piston,2,LandPlane,L2P,PERCIVAL,P-57 Sea Prince
+PREN,L,Piston,1,LandPlane,L1P,PERCIVAL,P-40 Prentice
+PRET,L,Piston,1,LandPlane,L1P,GM&T,GM&T Pretty Flight
+PREX,L,Piston,1,LandPlane,L1P,PRIVATE EXPLORER,Private Explorer
+PRM1,L,Jet,2,LandPlane,L2J,HAWKER BEECHCRAFT,390 Premier 1
+PROC,L,Piston,1,LandPlane,L1P,PERCIVAL,P-28 Proctor
+PROT,L,Piston,1,LandPlane,L1P,CSA,Parrot
+PROW,L,Piston,1,LandPlane,L1P,MORSE,364 Prowler
+PRPR,L,Piston,1,LandPlane,L1P,HOWARD HUGHES,Pocket Rocket PR-582
+PRTS,L,Jet,2,LandPlane,L2J,RUTAN,281 Proteus
+PRXT,L,Turboprop/Turboshaft,1,LandPlane,L1T,PRIVATE EXPLORER,T-Explorer
+PSTM,L,Piston,1,LandPlane,L1P,PODESVA,Stearman
+PSW4,L,Turboprop/Turboshaft,1,Helicopter,H1T,PZL-SWIDNIK,Maluch
+PT21,L,Piston,1,LandPlane,L1P,POTTIER,Coati
+PT22,L,Piston,1,LandPlane,L1P,RYAN,PT-22 Recruit
+PT70,L,Piston,1,LandPlane,L1P,POTTIER,P-170
+PT80,L,Piston,1,LandPlane,L1P,POTTIER,P-180
+PTMS,L,Piston,1,LandPlane,L1P,KIMBALL,Macho Stinker
+PTRL,L,Piston,1,LandPlane,L1P,NASH,Petrel
+PTS1,L,Piston,1,LandPlane,L1P,AEROTEK (1),Pitts S-1 Special
+PTS2,L,Piston,1,LandPlane,L1P,AEROTEK (1),Pitts S-2 Special
+PTSS,L,Piston,1,LandPlane,L1P,AVIAT,S-1-11 Super Stinker
+PUL6,L,Piston,1,LandPlane,L1P,PULSAR,Super Pulsar 600
+PULR,L,Piston,1,LandPlane,L1P,P&M AVIATION,PulsR
+PULS,L,Piston,1,LandPlane,L1P,AERO DESIGNS,Pulsar
+PUMA,L,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,CH-33 Puma
+PUP,L,Piston,1,LandPlane,L1P,BEAGLE,B-121 Pup
+PURS,L,Piston,1,LandPlane,L1P,RANS,Pursuit
+PUSH,L,Piston,1,LandPlane,L1P,PRESCOTT,Pusher
+PW4,L,Piston,1,LandPlane,L1P,POLITECHNIKA WARSZAWSKA,PW-4
+PZ01,L,Piston,1,LandPlane,L1P,LIPNUR,Gawron
+PZ02,L,Piston,1,LandPlane,L1P,PZL-OKECIE,Kos
+PZ04,L,Piston,1,LandPlane,L1P,LIPNUR,Gelatik
+PZ05,L,Piston,1,LandPlane,L1P,PZL-OKECIE,PZL-105 Flaming
+PZ06,L,Piston,1,LandPlane,L1P,PZL-OKECIE,PZL-106A Kruk
+PZ12,L,Piston,1,LandPlane,L1P,PZL-OKECIE,PZL-112 Junior
+PZ26,L,Piston,1,LandPlane,L1P,AGROLOT,Mrówka
+PZ3T,L,Turboprop/Turboshaft,1,LandPlane,L1T,PZL-OKECIE,PZL-130 Orlik
+PZ4M,L,Piston,1,LandPlane,L1P,PZL-OKECIE,PZL-104M Wilga 2000
+PZ6T,L,Turboprop/Turboshaft,1,LandPlane,L1T,PZL-OKECIE,PZL-106AT Turbo Javelin
+Q01,L,Piston,1,LandPlane,L1P,REINER STEMME,Q-01
+Q1,L,Piston,1,LandPlane,L1P,GENERAL ATOMICS,MQ-1 Predator
+Q4,M,Jet,1,LandPlane,L1J,NORTHROP GRUMMAN,RQ-4 Global Hawk
+Q5,M,Jet,2,LandPlane,L2J,HONGDU,A-5
+Q9,L,Turboprop/Turboshaft,1,LandPlane,L1T,GENERAL ATOMICS,MQ-9 Reaper
+QAIL,L,Piston,1,LandPlane,L1P,AEROSPORT,Quail
+QALT,L,Piston,1,LandPlane,L1P,FMP,Qualt
+QEST,L,Piston,1,LandPlane,L1P,OMNI-WELD,Questor
+QIC2,L,Piston,1,LandPlane,L1P,QUICKIE,Quickie Q2
+QR01,L,Piston,1,LandPlane,L1P,QUERCY,CQR-01
+QUAS,L,Piston,1,LandPlane,L1P,AEROALCOOL,Quasar Lite
+QUIC,L,Piston,1,LandPlane,L1P,QUICKIE,Quickie
+R100,L,Piston,1,LandPlane,L1P,ROBIN,Aiglon
+R109,L,Piston,1,LandPlane,L1P,AIRCRAFT SPRUCE,DR-109 Rhino
+R11,L,Piston,1,LandPlane,L1P,RUPERT,R-11
+R135,H,Jet,4,LandPlane,L4J,BOEING,TC-135
+R185,L,Piston,1,LandPlane,L1P,JOHNSON,Rocket 185
+R2,L,Piston,1,SeaPlane,S1P,SAU,R-02 Robert
+R200,L,Piston,1,LandPlane,L1P,ALPHA AVIATION,Alpha 160
+R22,L,Piston,1,Helicopter,H1P,AERO ELI,Yo-Yo
+R300,L,Piston,1,LandPlane,L1P,ROBIN,R-300
+R4,L,Piston,1,Helicopter,H1P,SIKORSKY,R-4 Hoverfly
+R44,L,Piston,1,Helicopter,H1P,ROBINSON,Astro
+R66,L,Turboprop/Turboshaft,1,Helicopter,H1T,ROBINSON,R-66
+R721,M,Jet,3,LandPlane,L3J,BOEING,727-100RE Super 27
+R722,M,Jet,3,LandPlane,L3J,BOEING,727-200RE Super 27
+R90F,L,Piston,1,LandPlane,L1P,RUSCHMEYER,R-90-230FG
+R90R,L,Piston,1,LandPlane,L1P,RUSCHMEYER,MF-85
+R90T,L,Turboprop/Turboshaft,1,LandPlane,L1T,RUSCHMEYER,R-90-420AT
+RA14,L,Piston,1,LandPlane,L1P,ADAM (1),Loisirs
+RA17,L,Piston,1,LandPlane,L1P,ADAM (1),RA-17
+RAF2,L,Piston,1,Gyrocopter,G1P,ROTARY AIR FORCE,RAF-2000
+RAID,L,Piston,1,LandPlane,L1P,SKY RAIDER,Super Sky Raider
+RAIL,L,Piston,1,LandPlane,L1P,AEROSPORT,Rail
+RALL,L,Piston,1,LandPlane,L1P,MORANE-SAULNIER,MS-880 Rallye Club
+RANG,L,Piston,1,LandPlane,L1P,NAVION,Rangemaster
+RARO,L,Piston,1,LandPlane,L1P,NEW CENTURY,Radial Rocket
+RAV3,L,Piston,1,LandPlane,L1P,RAVIN,Ravin 300
+RAV5,L,Piston,1,LandPlane,L1P,RAVIN,Ravin 500
+RAZM,L,Piston,1,LandPlane,L1P,SAINT GERMAIN,Raz-Mut
+RBEL,L,Piston,1,LandPlane,L1P,MURPHY,Rebel
+RC3,L,Piston,1,Amphibian,A1P,REPUBLIC,RC-3 Seabee
+RC70,L,Piston,2,LandPlane,L2P,FUJI,FA-300
+RD03,L,Piston,1,LandPlane,L1P,DURUBLE,Edelweiss
+RD20,L,Piston,1,LandPlane,L1P,DENIZE,Raid Driver
+RDH2,L,Piston,1,LandPlane,L1P,REDFERN,DH-2
+RELI,L,Piston,1,LandPlane,L1P,STINSON,AT-19 Reliant
+RENE,L,Piston,1,LandPlane,L1P,MURPHY,Renegade
+REV6,L,Turboprop/Turboshaft,1,Gyrocopter,G1T,GROEN,Revcon 6G
+RF10,L,Piston,1,LandPlane,L1P,AEROMOT,AMT-100 Ximango
+RF3,L,Piston,1,LandPlane,L1P,ALPAVIA,RF-3
+RF4,L,Piston,1,LandPlane,L1P,ALPAVIA,RF-4
+RF47,L,Piston,1,LandPlane,L1P,ARC ATLANTIQUE,RF-47
+RF5,L,Piston,1,LandPlane,L1P,AERO JAEN,RF-5 Serrania
+RF6,L,Piston,1,LandPlane,L1P,FOURNIER,RF-6
+RF9,L,Piston,1,LandPlane,L1P,ABS,RF-9
+RFAL,M,Jet,2,LandPlane,L2J,DASSAULT,Rafale
+RGNT,L,Piston,1,LandPlane,L1P,NEIVA,C-42 Regente
+RJ03,L,Piston,1,LandPlane,L1P,JUNQUA,Ibis
+RJ1H,M,Jet,4,LandPlane,L4J,AI(R),Avroliner (RJ-100)
+RJ70,M,Jet,4,LandPlane,L4J,AI(R),Avroliner (RJ-70)
+RJ85,M,Jet,4,LandPlane,L4J,AI(R),Avroliner (RJ-85)
+RK5,L,Piston,1,LandPlane,L1P,KALINAUSKAS,RK-5
+RLU1,L,Piston,1,LandPlane,L1P,RLU,Breezy
+RMOU,L,Turboprop/Turboshaft,1,Helicopter,H1T,HILLBERG,EH1-01 Rotormouse
+RNGR,L,Piston,1,LandPlane,L1P,DAC,RangeR
+ROAR,L,Rocket,1,LandPlane,L1R,VELOCITY,Rocket Racer
+RODS,L,Piston,1,LandPlane,L1P,AIRCRAFT SPRUCE,DR-107 One Design
+ROND,L,Piston,1,LandPlane,L1P,AMBROSINI,F-4 Rondone
+ROSE,L,Piston,1,LandPlane,L1P,MAUPIN,Windrose
+RP1,L,Turboprop/Turboshaft,2,Helicopter,H2T,MITSUBISHI,RP-1
+RPUP,L,Piston,1,Gyrocopter,G1P,LITTLE WING,LW-4 Roto-Pup
+RS12,L,Piston,1,LandPlane,L1P,RANS,Airaile
+RS18,L,Piston,1,LandPlane,L1P,SPORTAVIA-PUTZER,RS-180 Sportsman
+RS20,L,Piston,1,LandPlane,L1P,RANS,S-20 Raven
+RTA4,L,Piston,1,LandPlane,L1P,RTAF,Chandra
+RUBI,L,Piston,1,LandPlane,L1P,SCINTEX,ML-250 Rubis
+RV10,L,Piston,1,LandPlane,L1P,VAN'S,RV-10
+RV12,L,Piston,1,LandPlane,L1P,VAN'S,RV-12
+RV14,L,Piston,1,LandPlane,L1P,VAN'S,RV-14
+RV3,L,Piston,1,LandPlane,L1P,VAN'S,RV-3
+RV4,L,Piston,1,LandPlane,L1P,VAN'S,RV-4
+RV4T,L,Turboprop/Turboshaft,1,LandPlane,L1T,VAN'S,RV-4T
+RV6,L,Piston,1,LandPlane,L1P,AIEP,Air Beetle
+RV7,L,Piston,1,LandPlane,L1P,VAN'S,RV-7
+RV8,L,Piston,1,LandPlane,L1P,VAN'S,RV-8
+RV9,L,Piston,1,LandPlane,L1P,VAN'S,RV-9
+RVAL,M,Turboprop/Turboshaft,2,Helicopter,H2T,ATLAS,CSH-2 Rooivalk
+RW19,L,Piston,1,LandPlane,L1P,RAGWING,RW-19 Stork
+RW20,L,Piston,1,LandPlane,L1P,RAGWING,RW-20 Stork
+RW22,L,Piston,1,LandPlane,L1P,RAGWING,RW-22 Tiger Moth
+RW26,L,Piston,1,LandPlane,L1P,RAGWING,RW-26 Special 2
+RW3,L,Piston,1,LandPlane,L1P,RHEIN,Multoplane
+RYSA,L,Turboprop/Turboshaft,2,LandPlane,L2T,PROGRESS,Rysachok
+RYST,L,Piston,1,LandPlane,L1P,RYAN,PT-20
+S05F,L,Piston,1,LandPlane,L1P,SIAI-MARCHETTI,S-205-18F
+S05R,L,Piston,1,LandPlane,L1P,SIAI-MARCHETTI,S-205-18R
+S1,L,Piston,1,LandPlane,L1P,ARCTIC,Arctic Tern
+S10,L,Piston,1,LandPlane,L1P,STINSON,10 Voyager
+S107,L,Piston,1,SeaPlane,S1P,SPRATT,107
+S108,L,Piston,1,LandPlane,L1P,PIPER,108 Station Wagon
+S10S,L,Piston,1,LandPlane,L1P,STEMME,Chrysalis
+S11,L,Piston,1,LandPlane,L1P,FOKKER,Instructor
+S12,L,Piston,1,Amphibian,A1P,SPENCER,Air Car
+S122,L,Piston,2,LandPlane,L2P,SKYLINE,SL-122  Pchelka
+S12S,L,Piston,1,LandPlane,L1P,STEMME,S-12 Twin Voyager
+S15S,L,Piston,1,LandPlane,L1P,STEMME,S-15
+S15U,L,Piston,1,LandPlane,L1P,SAFRAN,S-15 Patroller
+S200,L,Jet,1,LandPlane,L1J,SIPA,Minijet
+S202,L,Piston,2,Amphibian,A2P,SGAU,S-202
+S208,L,Piston,1,LandPlane,L1P,SIAI-MARCHETTI,S-208
+S21,L,Piston,1,LandPlane,L1P,MACDONALD,S-21
+S210,M,Jet,2,LandPlane,L2J,AEROSPATIALE,Caravelle
+S211,L,Jet,1,LandPlane,L1J,PADC,S-211
+S223,L,Piston,1,LandPlane,L1P,CASA,223 Flamingo
+S22T,L,Piston,1,LandPlane,L1P,CIRRUS,SR-22T
+S274,L,Turboprop/Turboshaft,1,Helicopter,H1T,IRGC,Shahed 274
+S278,L,Turboprop/Turboshaft,1,Helicopter,H1T,HESA,Shahed 278
+S285,L,Turboprop/Turboshaft,1,Helicopter,H1T,HESA,Shahed 285
+S2P,M,Piston,2,LandPlane,L2P,CONAIR,Firecat
+S2T,M,Turboprop/Turboshaft,2,LandPlane,L2T,CONAIR,Turbo Firecat
+S3,M,Jet,2,LandPlane,L2J,LOCKHEED,ES-3 Viking
+S32E,L,Electric,1,LandPlane,L1E,SCHLEICHER,ASG-32EL
+S32M,L,Piston,1,LandPlane,L1P,SCHLEICHER,ASG-32Mi
+S330,L,Turboprop/Turboshaft,1,Helicopter,H1T,SCHWEIZER,269D 330
+S360,L,Turboprop/Turboshaft,1,Helicopter,H1T,AEROSPATIALE,Dauphin
+S37,M,Jet,2,LandPlane,L2J,SUKHOI,Berkut
+S38,L,Piston,2,Amphibian,A2P,SIKORSKY,S-38 Replica
+S39,L,Piston,1,Amphibian,A1P,SIKORSKY,S-39
+S4,L,Piston,1,LandPlane,L1P,ARCTIC,Privateer
+S400,L,Piston,2,SeaPlane,S2P,SGAU,Kapitan
+S434,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,S-434
+S45,L,Piston,1,LandPlane,L1P,PARTENAIR,Mystere
+S450,L,Piston,1,LandPlane,L1P,AERO-EAST-EUROPE,SILA-450
+S51,L,Piston,1,Helicopter,H1P,SIKORSKY,R-5
+S51D,L,Piston,1,LandPlane,L1P,STEWART (1),S-51D
+S52,L,Piston,1,Helicopter,H1P,SIKORSKY,S-52
+S55P,L,Piston,1,Helicopter,H1P,SIKORSKY,S-55
+S55T,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,S-55T
+S58P,L,Piston,1,Helicopter,H1P,SIKORSKY,S-58
+S58T,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,S-58DT
+S6,L,Piston,1,LandPlane,L1P,STEMME,S-6
+S601,L,Jet,2,LandPlane,L2J,AEROSPATIALE,Corvette
+S61,M,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AS-61A
+S61R,M,Turboprop/Turboshaft,2,Helicopter,H2T,AGUSTA,AS-61R
+S62,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,HH-52 Seaguard
+S64,M,Turboprop/Turboshaft,2,Helicopter,H2T,SIKORSKY,CH-54 Tarhe
+S65C,L,Turboprop/Turboshaft,2,Helicopter,H2T,AEROSPATIALE,Dauphin 2 (SA-365C)
+S76,L,Turboprop/Turboshaft,2,Helicopter,H2T,KEYSTONE,S-76
+S900,L,Piston,1,LandPlane,L1P,SIPA,S-901
+S92,M,Turboprop/Turboshaft,2,Helicopter,H2T,SIKORSKY,CH-148 Cyclone
+S97,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,S-97 Raider
+SA02,L,Piston,1,LandPlane,L1P,K & S,Cavalier (SA-102.5)
+SA03,L,Piston,1,LandPlane,L1P,K & S,Cavalier (SA-103)
+SA04,L,Piston,1,LandPlane,L1P,K & S,Cavalier (SA-104)
+SA05,L,Piston,1,LandPlane,L1P,K & S,SA-105 Super Cavalier
+SA10,L,Piston,1,LandPlane,L1P,STOLP,SA-100 Starduster
+SA11,L,Piston,1,LandPlane,L1P,STITS,Playmate
+SA2,L,Piston,1,LandPlane,L1P,ICP,SA-2 Vimana
+SA20,L,Piston,1,Amphibian,A1P,BERIEV,SA-20
+SA3,L,Piston,1,LandPlane,L1P,STITS,Playboy
+SA30,L,Piston,1,LandPlane,L1P,STOLP,SA-300 Starduster Too
+SA37,L,Piston,1,LandPlane,L1P,SCHWEIZER,Condor
+SA38,L,Piston,2,LandPlane,L2P,SCHWEIZER,RU-38A Twin Condor
+SA50,L,Piston,1,LandPlane,L1P,STOLP,SA-500 Starlet
+SA6,L,Piston,1,LandPlane,L1P,STITS,Flut-R-Bug
+SA6E,L,Turboprop/Turboshaft,1,LandPlane,L1T,SREYA,Envoy
+SA7,L,Piston,1,LandPlane,L1P,STITS,SA-7 Sky-Coupe
+SA70,L,Piston,1,LandPlane,L1P,STOLP,Acroduster
+SA75,L,Piston,1,LandPlane,L1P,STOLP,Acroduster Too
+SA8T,L,Turboprop/Turboshaft,2,LandPlane,L2T,SCHWEIZER,Twin Condor (turbine)
+SAB2,L,Piston,1,LandPlane,L1P,ARNET PEREYRA,Sabre 2
+SABA,L,Piston,1,LandPlane,L1P,PARAVAR PARS,Saba
+SACE,L,Piston,1,LandPlane,L1P,ACE,Super Ace
+SACR,L,Piston,1,LandPlane,L1P,SMITH (3),Acro Advanced
+SAFF,L,Piston,1,LandPlane,L1P,HALSTED,Saffire
+SAH1,L,Piston,1,LandPlane,L1P,FLS,Sprint
+SAKO,L,Piston,1,LandPlane,L1P,RANS,S-10 Sakota
+SALB,L,Piston,1,LandPlane,L1P,SKYGEAR,Albatross
+SAM,L,Piston,1,LandPlane,L1P,SAM AIRCRAFT,Sam
+SAND,M,Piston,4,SeaPlane,S4P,SHORT,S-25 Sandringham
+SAPH,L,Piston,1,LandPlane,L1P,PIEL,CP-1320 Saphir
+SASH,L,Piston,2,LandPlane,L2P,SHARK AIRCRAFT,Shark
+SASP,L,Piston,1,LandPlane,L1P,SUPERMARINE AIRCRAFT,Spitfire Mk25
+SASY,L,Piston,1,LandPlane,L1P,PROTECH,ProStar
+SATA,L,Jet,2,LandPlane,L2J,CASA,Super Saeta
+SAVA,L,Piston,1,LandPlane,L1P,SADLER,Vampire
+SAVG,L,Piston,1,LandPlane,L1P,ALMS,Callao
+SB05,L,Jet,2,LandPlane,L2J,SAAB,105
+SB20,M,Turboprop/Turboshaft,2,LandPlane,L2T,SAAB,2000
+SB29,M,Jet,1,LandPlane,L1J,SAAB,29
+SB32,M,Jet,1,LandPlane,L1J,SAAB,32 Lansen
+SB35,M,Jet,1,LandPlane,L1J,SAAB,35 Draken
+SB37,M,Jet,1,LandPlane,L1J,SAAB,37 Viggen
+SB39,M,Jet,1,LandPlane,L1J,SAAB,39 Gripen
+SB7,L,Piston,1,LandPlane,L1P,SEABIRD,SB-7 Seeker
+SB91,L,Piston,1,LandPlane,L1P,DE SCHELDE,91 Safir
+SBD,L,Piston,1,LandPlane,L1P,DOUGLAS,A-24 Dauntless
+SBLS,L,Piston,2,LandPlane,L2P,SLIPSTREAM,SkyBlaster
+SBM3,L,Piston,1,LandPlane,L1P,E & K,Kos
+SBOY,L,Piston,1,LandPlane,L1P,INTERPLANE,Skyboy
+SBR1,M,Jet,2,LandPlane,L2J,NORTH AMERICAN,CT-39 Sabreliner
+SBR2,M,Jet,2,LandPlane,L2J,NORTH AMERICAN ROCKWELL,NA-265 Sabre 75
+SC01,L,Piston,1,LandPlane,L1P,FFT,SC-01 Speed Canard
+SC7,L,Turboprop/Turboshaft,2,LandPlane,L2T,SHORT,SC-7 Skyliner
+SCAM,L,Piston,1,LandPlane,L1P,AEROSPORT,Scamp
+SCEP,L,Piston,1,LandPlane,L1P,SLIPSTREAM,Scepter
+SCII,L,Piston,1,Gyrocopter,G1P,SPORT COPTER,SportCopter 2
+SCOM,L,Piston,1,LandPlane,L1P,AIRDALE,Comet
+SCOR,L,Piston,1,Helicopter,H1P,ROTORWAY,Scorpion
+SCOU,L,Turboprop/Turboshaft,1,Helicopter,H1T,WESTLAND,Scout
+SCRO,L,Piston,1,LandPlane,L1P,AKAFLIEG MUNCHEN,Mü-30 Schlacro
+SCTR,L,Piston,1,LandPlane,L1P,FLAGLOR,Scooter
+SCUB,L,Piston,1,LandPlane,L1P,AERO KUHLMANN,Scub
+SCW1,L,Piston,1,LandPlane,L1P,SCWAL,101
+SD26,L,Piston,1,LandPlane,L1P,SKYDANCER,SD-260
+SD4,L,Piston,1,LandPlane,L1P,TOMARK,SD-4 Viper
+SDUS,L,Piston,1,LandPlane,L1P,STOLP,Super Starduster
+SE5A,L,Piston,1,LandPlane,L1P,RAF,SE-5A
+SE5R,L,Piston,1,LandPlane,L1P,REPLICA PLANS,SE-5A Replica
+SEAT,L,Turboprop/Turboshaft,1,Amphibian,A1T,SEAWIND,Turbine Seawind
+SEAW,L,Piston,1,Amphibian,A1P,SEAWIND,Seawind
+SERA,L,Piston,1,LandPlane,L1P,SERVOPLANT,Aerocraft
+SEST,L,Turboprop/Turboshaft,1,Amphibian,A1T,SEASTAR,SeaStar
+SF2,L,Piston,1,LandPlane,L1P,HAPI,Cygnet
+SF23,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-23 Sperling
+SF24,L,Piston,1,LandPlane,L1P,SCHEIBE,Motorspatz
+SF25,L,Piston,1,LandPlane,L1P,LORAVIA,Falke
+SF27,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-27M
+SF28,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-28 Tandem Falke
+SF31,L,Piston,1,LandPlane,L1P,SPORTAVIA-PUTZER,Milan
+SF32,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-32
+SF34,M,Turboprop/Turboshaft,2,LandPlane,L2T,SAAB,340
+SF35,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-35
+SF36,L,Piston,1,LandPlane,L1P,SCHEIBE,SF-36
+SF50,L,Jet,1,LandPlane,L1J,CIRRUS,SJ-X Vision
+SG37,L,Piston,1,LandPlane,L1P,SCHWEIZER,SGM-2-37
+SG70,L,Piston,1,LandPlane,L1P,GLASS,SG-70 STOLGlass
+SG92,L,Turboprop/Turboshaft,1,LandPlane,L1T,TECHNOAVIA,SM-92T Turbo Finist
+SGRA,L,Piston,1,LandPlane,L1P,PRESTIGE,Storm Rally
+SGUP,M,Turboprop/Turboshaft,4,LandPlane,L4T,AERO SPACELINES,377SGT Super Guppy
+SH33,M,Turboprop/Turboshaft,2,LandPlane,L2T,SHORT,330
+SH36,M,Turboprop/Turboshaft,2,LandPlane,L2T,SHORT,360
+SH4,L,Piston,1,Helicopter,H1P,SILVERCRAFT,SH-4
+SH5,M,Turboprop/Turboshaft,4,SeaPlane,S4T,HARBIN,PS-5
+SHAC,M,Piston,4,LandPlane,L4P,AVRO,696 Shackleton
+SHAK,L,Piston,1,Amphibian,A1P,FREEDOM MASTER,Air Shark
+SHAW,M,Jet,1,LandPlane,L1J,ARMSTRONG WHITWORTH,Sea Hawk
+SHEA,L,Piston,1,Amphibian,A1P,SEAFLIGHT,Shearwater
+SHEK,L,Piston,1,LandPlane,L1P,RANS,S-16 Shekari
+SHER,L,Piston,1,LandPlane,L1P,SHERPA,Sherpa
+SHOE,L,Piston,1,LandPlane,L1P,MERCURY,Shoestring
+SHOP,L,Piston,1,LandPlane,L1P,SALVAY-STARK,Skyhopper
+SHOR,L,Piston,1,LandPlane,L1P,HIGHER CLASS,Super Hornet
+SHRK,L,Piston,1,LandPlane,L1P,SHARK AERO,Shark
+SHRT,L,Turboprop/Turboshaft,1,LandPlane,L1T,SHERPA,Sherpa K-650T
+SIDE,L,Piston,1,LandPlane,L1P,SMYTH,S Sidewinder
+SIGM,L,Piston,1,LandPlane,L1P,ELITAR,Sigma
+SILH,L,Piston,1,LandPlane,L1P,LUNDS TEKNISKE,SA-60 Silhouette
+SIR2,L,Piston,1,LandPlane,L1P,RHEIN,Sirius 2
+SIRA,L,Piston,1,LandPlane,L1P,TECNAM,P-2002 Sierra
+SJ30,L,Jet,2,LandPlane,L2J,EMIVEST,SJ-30
+SJET,L,Jet,1,LandPlane,L1J,EXCEL-JET,Sport-Jet 2
+SK10,L,Piston,1,LandPlane,L1P,SKYETON,K-10 Swift
+SK70,L,Piston,2,LandPlane,L2P,STARKRAFT,SK-700
+SKAR,L,Piston,1,LandPlane,L1P,III,Sky Arrow
+SKIF,L,Piston,1,Amphibian,A1P,AEROLITES,AeroSkiff
+SKIM,L,Piston,1,Amphibian,A1P,COLONIAL,C-1 Skimmer
+SKRA,L,Piston,1,LandPlane,L1P,BEST OFF,Sky Ranger
+SKYC,L,Piston,2,LandPlane,L2P,OMA SUD,Skycar
+SKYO,L,Piston,1,LandPlane,L1P,SKYOTE AEROMARINE,Skyote
+SKYR,L,Piston,1,LandPlane,L1P,COMMONWEALTH (2),185 Skyranger
+SL1,L,Piston,1,LandPlane,L1P,STAR-LITE,SL-1 Star-Lite
+SL39,L,Piston,1,LandPlane,L1P,MAPO,SL-39
+SL90,L,Piston,1,LandPlane,L1P,AVIOTECHNICA,Leshii
+SLG2,L,Piston,1,LandPlane,L1P,AIRPLANE FACTORY,Sling 2
+SLG4,L,Piston,1,LandPlane,L1P,AIRPLANE FACTORY,Sling 4
+SLK3,L,Piston,1,LandPlane,L1P,SLICK,360
+SLK5,L,Piston,1,LandPlane,L1P,SLICK,540
+SM01,L,Piston,1,LandPlane,L1P,STERN-MALLICK,SM-01 Vega
+SM19,L,Turboprop/Turboshaft,1,LandPlane,L1T,SIAI-MARCHETTI,SM-1019
+SM20,L,Turboprop/Turboshaft,1,LandPlane,L1T,TECHNOAVIA,SM-2000
+SM60,L,Piston,3,LandPlane,L3P,STINSON,SM-6000 Tri-Motor
+SM92,L,Piston,1,LandPlane,L1P,MORAVAN,Rhino
+SMAX,L,Piston,1,Amphibian,A1P,AIRMAX,SeaMax
+SMB2,M,Jet,1,LandPlane,L1J,DASSAULT,Super Mystère B2
+SNAD,L,Piston,1,Gyrocopter,G1P,CALUMET,636 Snobird Adventurer
+SNAP,L,Piston,1,LandPlane,L1P,DALLAIR,FR-01 Snap
+SNGY,L,Piston,1,LandPlane,L1P,CIAC,Synergy
+SNOS,L,Piston,1,LandPlane,L1P,VSR,Snoshoo
+SNS2,L,Piston,1,LandPlane,L1P,SORRELL,Guppy
+SNS7,L,Piston,1,LandPlane,L1P,SORRELL,Hiperbipe
+SNS9,L,Piston,1,LandPlane,L1P,SORRELL,EXP-2
+SNTA,L,Piston,1,LandPlane,L1P,AIRSPORT,Sonata
+SOK2,L,Piston,1,LandPlane,L1P,SOKO,2
+SOKL,L,Piston,1,LandPlane,L1P,MRAZ,M-1 Sokol
+SOL1,L,Electric,4,LandPlane,L4E,SOLAR IMPULSE,1
+SOL2,L,Electric,4,LandPlane,L4E,SOLAR IMPULSE,2
+SOLI,L,Piston,1,LandPlane,L1P,RUTAN,77 Solitaire
+SONX,L,Piston,1,LandPlane,L1P,SONEX,Sonex
+SORA,L,Piston,1,LandPlane,L1P,ACS,ACS-100 Sora
+SP20,L,Piston,1,LandPlane,L1P,LANSHE,SP-26
+SP33,L,Jet,2,LandPlane,L2J,SPECTRUM,Independence
+SP55,L,Piston,1,LandPlane,L1P,TECHNOAVIA,SP-55
+SP6E,L,Piston,1,LandPlane,L1P,SAUSER,P-6E Replica
+SP7,L,Piston,1,LandPlane,L1P,SPARTAN,7 Executive
+SP91,L,Piston,1,LandPlane,L1P,TECHNOAVIA,Slava
+SP95,L,Piston,1,LandPlane,L1P,TECHNOAVIA,SP-95
+SPA2,L,Piston,1,LandPlane,L1P,STARK-TREFETHEN,Sport-Aire 2
+SPAR,L,Piston,1,LandPlane,L1P,III,Speed Arrow
+SPC2,L,Piston,1,LandPlane,L1P,SPECTER,Specter 2
+SPDR,L,Piston,1,LandPlane,L1P,REARWIN,6000 Speedster
+SPEL,L,Piston,1,LandPlane,L1P,LOEHLE,Spitfire Elite
+SPGY,L,Piston,1,Gyrocopter,G1P,AIRCRAFT DESIGNS,Sportster Gyro
+SPHA,L,Piston,1,Gyrocopter,G1P,AMERICAN AUTOGYRO,SparrowHawk
+SPIR,L,Piston,1,LandPlane,L1P,QUESTAIR,Spirit
+SPIT,L,Piston,1,LandPlane,L1P,SUPERMARINE,Seafire
+SPOR,L,Piston,1,LandPlane,L1P,AMAX,Sport 1700
+SPR2,L,Piston,1,LandPlane,L1P,CARLSON,Sparrow 2
+SPRT,L,Piston,1,LandPlane,L1P,PRACTAVIA,Sprite
+SPST,L,Piston,1,LandPlane,L1P,GÖTAVERKEN,GV-38
+SPUP,L,Piston,1,LandPlane,L1P,AIRDROME AEROPLANES,Sopwith Pup Replica
+SQ2T,L,Piston,1,LandPlane,L1P,GLASSIC,SQ-2000
+SQES,L,Piston,2,LandPlane,L2P,INNOVATION,SkyQuest
+SR01,L,Piston,1,LandPlane,L1P,EURODISPLAY,SR-01 Magic
+SR20,L,Piston,1,LandPlane,L1P,CIRRUS,SR-20
+SR22,L,Piston,1,LandPlane,L1P,CIRRUS,SR-22
+SR71,M,Jet,2,LandPlane,L2J,LOCKHEED,Blackbird
+SRAC,L,Piston,1,LandPlane,L1P,SPORT RACER,Sport Racer
+SRAI,L,Piston,1,LandPlane,L1P,GREAT PLAINS,Sonerai
+SRAS,L,Piston,1,LandPlane,L1P,D'APUZZO,D-260 Senior Aero Sport
+SRAY,L,Piston,1,Amphibian,A1P,DORNIER,Do-S S-Ray
+SREY,L,Piston,1,Amphibian,A1P,PROGRESSIVE AERODYNE,SeaRey
+SS2,M,Rocket,1,LandPlane,L1R,RUTAN,339 Space Ship Two
+SS2P,L,Piston,1,LandPlane,L1P,AERO COMMANDER,Ag Commander (S-2)
+SS2T,L,Turboprop/Turboshaft,1,LandPlane,L1T,AYRES,S-2R-G Turbo Thrush
+SSAB,M,Jet,1,LandPlane,L1J,NORTH AMERICAN,F-100 Super Sabre
+SSC,L,Piston,1,Gyrocopter,G1P,BUTTERFLY,Super Sky Cycle
+SSTM,L,Piston,1,Amphibian,A1P,SG AVIATION,Sea Storm
+ST1,L,Piston,2,LandPlane,L2P,PHILLIPS,Speedtwin
+ST10,L,Piston,1,LandPlane,L1P,SOCATA,Diplomate
+ST30,L,Piston,1,LandPlane,L1P,PANZL,S-330
+ST50,L,Turboprop/Turboshaft,1,LandPlane,L1T,ISRAVIATION,ST-50
+ST60,L,Piston,1,LandPlane,L1P,STAUDACHER,S-600
+ST75,L,Piston,1,LandPlane,L1P,BOEING,75 Kaydet
+ST87,L,Piston,1,LandPlane,L1P,STERN,Europlane
+STAL,L,Piston,1,LandPlane,L1P,AIRCRAFT DESIGNS,Stallion
+STAR,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,2000 Starship
+STAT,L,Turboprop/Turboshaft,1,LandPlane,L1T,AIRCRAFT DESIGNS,Turbine Stallion
+STCH,L,Piston,1,LandPlane,L1P,FLY SYNTHESIS,Storch
+STFF,L,Piston,1,LandPlane,L1P,STATLER,Firefly
+STIL,L,Piston,1,LandPlane,L1P,TERZI,Stiletto
+STLN,L,Turboprop/Turboshaft,1,LandPlane,L1T,HELIO,AU-24 Stallion
+STOR,L,Piston,1,LandPlane,L1P,SLEPCEV,SS-4 Storch
+STR2,L,Piston,1,LandPlane,L1P,STROJNIK,S-2
+STRA,L,Piston,1,LandPlane,L1P,STRIPLIN,Lone Ranger
+STRE,L,Piston,1,LandPlane,L1P,TL ULTRALIGHT,Stream
+STRI,L,Piston,1,LandPlane,L1P,SOPWITH,Triplane Replica
+STRK,L,Jet,1,LandPlane,L1J,BAC,Strikemaster
+STRM,L,Piston,1,LandPlane,L1P,SG AVIATION,Storm
+STST,L,Piston,1,LandPlane,L1P,CFM,SA-2 Star Streak
+SU15,M,Jet,2,LandPlane,L2J,SUKHOI,Su-15
+SU17,M,Jet,1,LandPlane,L1J,SUKHOI,Su-17
+SU24,M,Jet,2,LandPlane,L2J,SUKHOI,Su-24
+SU25,M,Jet,2,LandPlane,L2J,SUKHOI,Scorpion
+SU26,L,Piston,1,LandPlane,L1P,SUKHOI,Su-26
+SU27,M,Jet,2,LandPlane,L2J,HINDUSTAN,Su-30
+SU29,L,Piston,1,LandPlane,L1P,SUKHOI,Su-29
+SU31,L,Piston,1,LandPlane,L1P,SUKHOI,Su-31
+SU38,L,Piston,1,LandPlane,L1P,SUKHOI,Su-38
+SU7,M,Jet,1,LandPlane,L1J,SUKHOI,Su-7
+SU80,M,Turboprop/Turboshaft,2,LandPlane,L2T,SUKHOI,Su-80
+SU95,M,Jet,2,LandPlane,L2J,SUKHOI,Superjet 100-95
+SUBA,L,Piston,1,LandPlane,L1P,FUJI,Aero Subaru
+SUCO,M,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,209 SuperCobra
+SUNB,L,Piston,1,LandPlane,L1P,VERILITE,100 Sunbird
+SUNV,L,Piston,1,LandPlane,L1P,FOKKER,Super Universal
+SURN,M,Turboprop/Turboshaft,2,Helicopter,H2T,KOREA AEROSPACE,Surion
+SURU,L,Piston,1,LandPlane,L1P,IPT,IPT-16 Surubim
+SUSO,L,Piston,1,LandPlane,L1P,VSTOL,SS-2000 Super Solution
+SV4,L,Piston,1,LandPlane,L1P,AIAA,SV-4
+SVNH,L,Piston,1,LandPlane,L1P,AEROTEC (2),MXP-740 Savannah
+SW18,L,Piston,1,LandPlane,L1P,SKYWOOD,SW-18 Teddy
+SW2,L,Turboprop/Turboshaft,2,LandPlane,L2T,SWEARINGEN,Merlin 2
+SW3,L,Turboprop/Turboshaft,2,LandPlane,L2T,FAIRCHILD (1),Fairchild 300
+SW4,L/M,Turboprop/Turboshaft,2,LandPlane,L2T,FAIRCHILD (1),C-26 Metro
+SWAK,L,Piston,1,LandPlane,L1P,ANGLIN,Space Walker 1
+SWAT,L,Piston,1,LandPlane,L1P,BHARAT,LT-1 Swati
+SWIF,M,Jet,1,LandPlane,L1J,SUPERMARINE,Swift
+SWIN,L,Piston,1,LandPlane,L1P,S-WING,S-Wing
+SWOR,L,Piston,1,LandPlane,L1P,BLACKBURN,Swordfish
+SX30,L,Piston,1,LandPlane,L1P,SWEARINGEN,SX-300
+SYCA,L,Piston,1,Helicopter,H1P,BRISTOL,171 Sycamore
+SYMP,L,Piston,1,LandPlane,L1P,OMF,OMF-100 Symphony
+SYNC,L,Piston,1,LandPlane,L1P,FLY SYNTHESIS,Syncro
+SZ45,L,Piston,1,LandPlane,L1P,SZD,Ogar
+SZ9M,L,Piston,1,LandPlane,L1P,SZD,Bocian M-2000
+T1,L,Jet,1,LandPlane,L1J,FUJI,T-1
+T10,L,Piston,1,LandPlane,L1P,TMM-AVIA,Avia-Tor
+T101,L,Turboprop/Turboshaft,1,LandPlane,L1T,AEROPROGRESS,Grach
+T134,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-134
+T144,H,Jet,4,LandPlane,L4J,TUPOLEV,Tu-144
+T154,M,Jet,3,LandPlane,L3J,TUPOLEV,Tu-154
+T160,H,Jet,4,LandPlane,L4J,TUPOLEV,Tu-160
+T18,L,Piston,1,LandPlane,L1P,CLASSIC SPORT,S-18
+T19,L,Piston,1,LandPlane,L1P,THK,T-19 Speedfire
+T2,L,Jet,2,LandPlane,L2J,NORTH AMERICAN,Buckeye
+T204,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-204
+T206,L,Piston,1,LandPlane,L1P,CESSNA,TP206 Turbo Super Skylane
+T210,L,Piston,1,LandPlane,L1P,CESSNA,T210 Turbo Centurion
+T211,L,Piston,1,LandPlane,L1P,AD AEROSPACE,T-211
+T22M,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-22M
+T250,L,Piston,1,LandPlane,L1P,ANDERSON-GREENWOOD,Aries
+T28,L,Piston,1,LandPlane,L1P,HAMILTON,Nomair
+T30,L,Piston,1,LandPlane,L1P,TERZI,Katana
+T33,M,Jet,1,LandPlane,L1J,CANADAIR,CL-30 Silver Star
+T334,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-334
+T34P,L,Piston,1,LandPlane,L1P,BEECH,45 Mentor
+T34T,L,Turboprop/Turboshaft,1,LandPlane,L1T,BEECH,T-34C Turbo Mentor
+T35,L,Piston,1,LandPlane,L1P,TEMCO,Buckaroo
+T37,L,Jet,2,LandPlane,L2J,CESSNA,318A
+T38,L,Jet,2,LandPlane,L2J,NORTHROP,AT-38 Talon
+T4,M,Jet,2,LandPlane,L2J,KAWASAKI,T-4
+T40,L,Piston,1,LandPlane,L1P,TURNER,T-40
+T411,L,Piston,1,LandPlane,L1P,AEROPROGRESS,Aist-2
+T415,L,Piston,1,LandPlane,L1P,KHRUNICHEV,Snegir
+T419,L,Piston,1,LandPlane,L1P,KHRUNICHEV,AT-419 Strekoza
+T5,L,Turboprop/Turboshaft,1,LandPlane,L1T,FUJI,KM-2D
+T50,L,Piston,2,LandPlane,L2P,CESSNA,AT-8 Bobcat
+T50S,M,Jet,2,LandPlane,L2J,SUKHOI,T-50
+T51,L,Piston,1,LandPlane,L1P,TITAN,Mustang
+T6,L,Piston,1,LandPlane,L1P,CCF,Harvard
+T7,L,Turboprop/Turboshaft,1,LandPlane,L1T,FUJI,T-7
+TA15,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),15 Foursome
+TA16,L,Piston,1,Amphibian,A1P,THURSTON,Seafire
+TA20,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),20 Ranchwagon
+TAA1,L,Piston,1,LandPlane,L1P,SCALED,TAA-1
+TAGO,L,Piston,1,LandPlane,L1P,TEAM TANGO,Tango-2
+TAIL,L,Piston,1,LandPlane,L1P,AIRCRAFT SPRUCE,Tailwind
+TAMP,L,Piston,1,LandPlane,L1P,SOCATA,Tampico
+TARO,L,Piston,1,LandPlane,L1P,ANAHUAC,Tauro
+TARR,L,Piston,1,LandPlane,L1P,PELEGRIN,Tarragon
+TAYA,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),A
+TAYB,L,Piston,1,LandPlane,L1P,SWICK,Swick-T
+TAYD,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),DC
+TB05,L,Piston,1,LandPlane,L1P,AMC,Texas Bullet 205
+TB20,L,Piston,1,LandPlane,L1P,SHIJIAZHUANG,LE-500 Little Eagle
+TB21,L,Piston,1,LandPlane,L1P,SOCATA,TB-21 Trinidad TC
+TB30,L,Piston,1,LandPlane,L1P,AEROSPATIALE,Epsilon
+TB31,L,Turboprop/Turboshaft,1,LandPlane,L1T,SOCATA,Omega
+TBEE,L,Piston,2,Amphibian,A2P,UNITED CONSULTANT,Twin Bee
+TBM,M,Piston,1,LandPlane,L1P,GENERAL MOTORS,Avenger
+TBM7,L,Turboprop/Turboshaft,1,LandPlane,L1T,SOCATA,TBM-700
+TBM8,L,Turboprop/Turboshaft,1,LandPlane,L1T,SOCATA,TBM-850
+TBM9,L,Turboprop/Turboshaft,1,LandPlane,L1T,SOCATA,TBM-900
+TBR3,L,Piston,1,LandPlane,L1P,GOLDEN CIRCLE,T-Bird 2 Cargo
+TC2,L,Piston,1,LandPlane,L1P,AERO MIRAGE,TC-2
+TCAT,M,Piston,2,LandPlane,L2P,GRUMMAN,F7F Tigercat
+TCOU,L,Piston,2,LandPlane,L2P,HELIO,H-500 Twin Courier
+TD1,L,Piston,1,LandPlane,L1P,TAIWAN DANCER,TD-1
+TD2,L,Turboprop/Turboshaft,1,LandPlane,L1T,TURBINE DESIGN,TD-2 Tempest
+TD3,L,Piston,1,LandPlane,L1P,TAIWAN DANCER,TD-3 Alluvion Legend
+TEAL,L,Piston,1,Amphibian,A1P,SCHWEIZER,Teal
+TERM,L,Piston,1,LandPlane,L1P,SMITH (2),Termite
+TERR,L,Piston,1,LandPlane,L1P,FOXCON,Terrier
+TEX2,L,Turboprop/Turboshaft,1,LandPlane,L1T,BEECHCRAFT,T-6 Texan 2
+TEXA,L,Piston,1,LandPlane,L1P,FLY SYNTHESIS,Texan
+TF19,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),19 Sportsman
+TF21,L,Piston,1,LandPlane,L1P,TAYLOR KITS,T-Kraft
+TF22,L,Piston,1,LandPlane,L1P,TAYLORCRAFT (1),Classic
+TFK2,L,Piston,1,LandPlane,L1P,AMS-FLIGHT,Carat
+TFOC,L,Piston,1,LandPlane,L1P,THUNDER WINGS,Focke-Wulf Fw-190
+TFUN,L,Piston,1,LandPlane,L1P,TWI,Taifun
+TGRS,L,Piston,1,LandPlane,L1P,LANCAIR,Tigress
+TIGR,L,Turboprop/Turboshaft,2,Helicopter,H2T,AIRBUS HELICOPTERS,EC-665 Tiger
+TIJU,L,Piston,1,LandPlane,L1P,AVIONS FAIREY,Tipsy Junior
+TIPB,L,Piston,1,LandPlane,L1P,AVIONS FAIREY,Tipsy B
+TJET,L,Jet,2,LandPlane,L2J,MAVERICK,Leader
+TL20,L,Piston,1,LandPlane,L1P,TL ULTRALIGHT,Sting
+TL30,L,Piston,1,LandPlane,L1P,TL ULTRALIGHT,TL-3000 Sirius
+TLEG,L,Turboprop/Turboshaft,1,LandPlane,L1T,LEGEND,Turbine Legend
+TM5,L,Piston,1,LandPlane,L1P,TM AIRCRAFT,TM-5
+TMOT,L,Piston,1,LandPlane,L1P,FISHER,R-80 Tiger Moth
+TMUS,L,Piston,1,LandPlane,L1P,PAPA 51,Thunder Mustang
+TNAV,L,Piston,2,LandPlane,L2P,CAMAIR,480 Twin Navion
+TNDR,L,Piston,1,LandPlane,L1P,DREAM,Tundra
+TOBA,L,Piston,1,LandPlane,L1P,SOCATA,TB-10 Tobago
+TOOT,L,Piston,1,LandPlane,L1P,MEYER,Little Toot
+TOR,M,Jet,2,LandPlane,L2J,AERITALIA,Tornado
+TOUR,L,Piston,1,LandPlane,L1P,AESL,Airtourer
+TOXO,L,Piston,1,LandPlane,L1P,CAG,Toxo
+TP40,L,Piston,1,LandPlane,L1P,THUNDER WINGS,Curtiss P-40
+TPIL,L,Turboprop/Turboshaft,1,LandPlane,L1T,ENAER,Aucán
+TPIN,L,Piston,2,LandPlane,L2P,SCOTTISH AVIATION,Twin Pioneer
+TR1,L,Piston,1,Amphibian,A1P,TRIDENT,TR-1 Trigull
+TR20,L,Piston,1,LandPlane,L1P,FEUGRAY,TR-200
+TR26,L,Piston,1,LandPlane,L1P,FEUGRAY,Sirius
+TR55,L,Piston,1,LandPlane,L1P,3XTRIM,550 Trener
+TRAL,L,Piston,1,LandPlane,L1P,GROPPO,Trial
+TRAP,L,Piston,1,LandPlane,L1P,CAPELLA,T-Raptor
+TRBA,L,Piston,1,LandPlane,L1P,PODESVA,Trener Baby
+TRDO,L,Piston,1,LandPlane,L1P,TITAN,Tornado SS
+TRF1,L,Piston,1,LandPlane,L1P,TEAM ROCKET,F-1
+TRIM,L,Piston,3,LandPlane,L3P,FORD,4-AT Tri-Motor
+TRIS,L,Piston,3,LandPlane,L3P,ANGLO NORMANDY,BN-2A Mk3 Trislander
+TRMA,L,Piston,3,LandPlane,L3P,STINSON,A Tri-Motor
+TRWN,L,Piston,2,LandPlane,L2P,PACIFIC AIRMOTIVE,Tradewind
+TS11,L,Jet,1,LandPlane,L1J,PZL-MIELEC,Iskra
+TS14,L,Piston,1,LandPlane,L1P,TEST,TST-14 Bonus
+TS1J,L,Jet,1,LandPlane,L1J,JONKER,JS-1TJ Revelation
+TS8,L,Piston,1,LandPlane,L1P,PZL-MIELEC,Bies
+TSPT,L,Piston,1,LandPlane,L1P,THUNDER WINGS,Supermarine Spitfire
+TSTN,L,Piston,1,LandPlane,L1P,TERRAFUGIA,Transition
+TSTR,L,Piston,1,Gyrocopter,G1P,AIR & SPACE,Twinstar
+TT62,L,Piston,2,LandPlane,L2P,HPA (1),TT-62 Alekto
+TTRS,L,Piston,1,LandPlane,L1P,HUMBERT,Tetras
+TTWO,L,Piston,1,LandPlane,L1P,PARKER,Teenie Two
+TU16,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-16
+TU22,M,Jet,2,LandPlane,L2J,TUPOLEV,Tu-22
+TU4,M,Turboprop/Turboshaft,4,LandPlane,L4T,TUPOLEV,Tu-4
+TU95,H,Turboprop/Turboshaft,4,LandPlane,L4T,TUPOLEV,Tu-20
+TUCA,L,Turboprop/Turboshaft,1,LandPlane,L1T,AOI,EMB-312 Tucano
+TUL3,L,Piston,1,LandPlane,L1P,PODESVA,TUL-03 Amigo
+TUTR,L,Piston,1,LandPlane,L1P,AVRO,621 Tutor
+TVL4,L,Piston,1,LandPlane,L1P,TRAVEL AIR,4
+TVLB,L,Piston,1,LandPlane,L1P,BEL-AIRE,2000
+TWEN,L,Piston,1,LandPlane,L1P,TECNAM,P-2010 Twenty-Ten
+TWIR,L,Piston,2,LandPlane,L2P,DYN'AERO,Twin-R
+TWSP,L,Piston,1,LandPlane,L1P,TIME WARP,Spitfire
+TWST,L,Piston,1,LandPlane,L1P,SILENCE,Twister
+TZRV,L,Jet,1,LandPlane,L1J,IRIAF,JT-2-2 Tazarve
+U15,L,Piston,1,LandPlane,L1P,PHOENIX AIR,U-15 Phoenix
+U16,M,Piston,2,Amphibian,A2P,GRUMMAN,Albatross
+U2,M,Jet,1,LandPlane,L1J,LOCKHEED,ER-2
+U21,L,Turboprop/Turboshaft,2,LandPlane,L2T,BEECH,90 (A90-1) Ute
+U22,L,Piston,1,LandPlane,L1P,BEECH,1074
+UBAT,L,Piston,1,LandPlane,L1P,AUSTRALITE,Ultrabat
+UF10,L,Piston,1,LandPlane,L1P,AIRO,5
+UF13,L,Piston,1,LandPlane,L1P,DISTAR,UFM-13 Lambada
+UFHT,L,Piston,1,Gyrocopter,G1P,UFO,HeliThruster
+UH1,L,Turboprop/Turboshaft,1,Helicopter,H1T,AGUSTA,AB-204
+UH12,L,Piston,1,Helicopter,H1P,FAIRCHILD HILLER,E4
+UH1Y,M,Turboprop/Turboshaft,2,Helicopter,H2T,BELL,UH-1Y
+UL10,L,Piston,1,LandPlane,L1P,STREAMLINE WELDING,10 Ultimate Competitor
+UL20,L,Piston,1,LandPlane,L1P,STREAMLINE WELDING,20 Ultimate Companion
+UL2F,L,Piston,1,LandPlane,L1P,AEROS,Flamingo
+UL45,L,Piston,1,LandPlane,L1P,3XTRIM,450 Ultra
+ULPA,L,Piston,1,LandPlane,L1P,ULLMANN,Panther
+ULTS,L,Piston,1,Helicopter,H1P,AMERICAN SPORTSCOPTER,Ultrasport 496
+UM18,L,Piston,1,Gyrocopter,G1P,AIR & SPACE,18
+UNIV,L,Piston,1,LandPlane,L1P,NEIVA,N-621 Universal
+URRA,L,Piston,1,LandPlane,L1P,IBIS (2),Urraco
+US1,M,Turboprop/Turboshaft,4,Amphibian,A4T,SHIN MEIWA,SS-2A
+US2,M,Turboprop/Turboshaft,4,Amphibian,A4T,SHINMAYWA,US-2
+UT60,L,Piston,1,LandPlane,L1P,UTVA,60
+UT65,L,Piston,1,LandPlane,L1P,UTVA,65 Privrednik
+UT66,L,Piston,1,LandPlane,L1P,UTVA,66
+UT75,L,Piston,1,LandPlane,L1P,SAFAT,03
+UU12,L,Piston,1,LandPlane,L1P,UDET,Flamingo Replica
+V1,M,Turboprop/Turboshaft,2,LandPlane,L2T,GRUMMAN,AO-1 Mohawk
+V10,L,Turboprop/Turboshaft,2,LandPlane,L2T,NORTH AMERICAN,Bronco
+V22,M,Turboprop/Turboshaft,2,Tilt-wing,T2T,BELL-BOEING,901 Osprey
+V252,L,Piston,1,LandPlane,L1P,MSW,Votec 252
+V322,L,Piston,1,LandPlane,L1P,MSW,Votec 322
+V351,L,Piston,1,LandPlane,L1P,MSW,Votec 351
+V452,L,Turboprop/Turboshaft,1,LandPlane,L1T,MSW,Votec 452
+V500,L,Piston,1,Helicopter,H1P,REVOLUTION,Voyager-500
+V8SP,L,Piston,1,LandPlane,L1P,BEACHNER,Special
+VALI,L,Piston,1,LandPlane,L1P,CONVAIR,BT-13 Valiant
+VAMP,L,Jet,1,LandPlane,L1J,DE HAVILLAND,DH-100 Vampire
+VANT,L,Jet,1,LandPlane,L1J,VISIONAIRE,VA-10 Vantage
+VAUT,M,Jet,2,LandPlane,L2J,SUD,SO-4050 Vautour
+VELO,L,Piston,1,LandPlane,L1P,VELOCITY,Velocity
+VENT,L,Piston,1,LandPlane,L1P,SCHEMPP-HIRTH,Ventus 2CXM
+VEZE,L,Piston,1,LandPlane,L1P,RUTAN,33 VariEze
+VF14,M,Jet,2,LandPlane,L2J,VFW,VFW-614
+VF2,L,Piston,1,LandPlane,L1P,FRY,Esprit
+VF35,M,Jet,1,LandPlane,L1J,LOCKHEED MARTIN,F-35B Lightning II
+VF60,L,Turboprop/Turboshaft,1,LandPlane,L1T,VULCANAIR,Mission
+VG3T,L,Piston,1,LandPlane,L1P,AVIAKIT,Vega 3000
+VGUL,L,Piston,1,LandPlane,L1P,PERCIVAL,K-1 Vega Gull
+VIMA,L,Piston,1,LandPlane,L1P,VALTION,Viima
+VIMY,L,Piston,2,LandPlane,L2P,VICKERS,FB-27 Vimy Replica
+VIPJ,L,Jet,1,LandPlane,L1J,VIPER,ViperJet
+VIPR,L,Piston,1,LandPlane,L1P,PAXMAN'S,Viper
+VISI,L,Piston,1,LandPlane,L1P,PRO-COMPOSITES,Vision
+VIVA,L,Piston,1,LandPlane,L1P,COMPOSIT AIRPLANES,Viva
+VIX,L,Piston,1,LandPlane,L1P,SKYSTAR,Kitfox Vixen
+VIXN,L,Piston,1,LandPlane,L1P,AMAX,Vixen
+VJ22,L,Piston,1,Amphibian,A1P,VOLMER,Sportsman
+VK3P,L,Piston,1,LandPlane,L1P,CIRRUS,Cirrus
+VL3,L,Piston,1,LandPlane,L1P,AVEKO,VL-3 Flamingo
+VM1,L,Piston,1,LandPlane,L1P,VOL MEDITERRANI,Esqual
+VMT,H,Jet,4,LandPlane,L4J,MYASISHCHEV,Atlant
+VNOM,M,Jet,1,LandPlane,L1J,DE HAVILLAND,DH-112 Venom
+VO10,L,Piston,1,LandPlane,L1P,AERO COMMANDER,100 Commander 100
+VOL2,L,Piston,1,LandPlane,L1P,VOLANTE,Volante Two
+VP2,L,Piston,1,LandPlane,L1P,EVANS,Volksplane
+VR20,L,Piston,1,LandPlane,L1P,EGVOYAGER,VR-202
+VSON,L,Piston,1,LandPlane,L1P,AMERICAN AFFORDABLE,Vision
+VTOR,L,Turboprop/Turboshaft,2,LandPlane,L2T,PARTENAVIA,AP-68TP-600 Viator
+VTRA,L,Piston,1,LandPlane,L1P,RANS,S-19 Venterra
+VTUR,L,Piston,1,LandPlane,L1P,NUVENTURE,Venture
+VULC,M,Jet,4,LandPlane,L4J,AVRO,698 Vulcan
+VUT1,L,Piston,1,LandPlane,L1P,EVEKTOR,Cobra
+VVIG,L,Piston,1,LandPlane,L1P,RUTAN,VariViggen
+VW10,L,Piston,1,LandPlane,L1P,AIRCONCEPT,Airbuggy
+VWIT,L,Piston,1,LandPlane,L1P,AIRCRAFT SPRUCE,V-Witt
+W11,L,Piston,1,LandPlane,L1P,WOLF,Boredom Fighter
+W201,L,Piston,1,LandPlane,L1P,WEATHERLY,201
+W3,L,Turboprop/Turboshaft,2,Helicopter,H2T,PZL-SWIDNIK,Anakonda
+W62T,L,Turboprop/Turboshaft,1,LandPlane,L1T,WEATHERLY,620BTG
+WA40,L,Piston,1,LandPlane,L1P,WASSMER,Super 4
+WA41,L,Piston,1,LandPlane,L1P,WASSMER,Baladou
+WA42,L,Piston,1,LandPlane,L1P,WASSMER,Prestige
+WA50,L,Piston,1,LandPlane,L1P,WASSMER,Atlantic
+WA80,L,Piston,1,LandPlane,L1P,WASSMER,Piranha
+WAC9,L,Piston,1,LandPlane,L1P,WACO,9
+WACA,L,Piston,1,LandPlane,L1P,WACO,IBA
+WACC,L,Piston,1,LandPlane,L1P,WACO,AGC
+WACD,L,Piston,1,LandPlane,L1P,WACO,D
+WACE,L,Piston,1,LandPlane,L1P,WACO,ARE Aristocrat
+WACF,L,Piston,1,LandPlane,L1P,CLASSIC,Waco Classic
+WACG,L,Piston,1,LandPlane,L1P,WACO,CRG
+WACM,L,Piston,1,LandPlane,L1P,WACO,JWM
+WACN,L,Piston,1,LandPlane,L1P,WACO,AVN
+WACO,L,Piston,1,LandPlane,L1P,WACO,10
+WACT,L,Piston,1,LandPlane,L1P,WACO,RPT
+WAIX,L,Piston,1,LandPlane,L1P,SONEX,Waiex
+WASP,L,Turboprop/Turboshaft,1,Helicopter,H1T,WESTLAND,Wasp
+WB57,M,Jet,2,LandPlane,L2J,MARTIN,272
+WBOO,L,Piston,1,LandPlane,L1P,DEAN-WILSON,Whitney Boomerang
+WCAT,L,Piston,1,LandPlane,L1P,GENERAL MOTORS,FM Wildcat
+WDEX,L,Piston,1,LandPlane,L1P,RADAB,Windex
+WESX,L,Turboprop/Turboshaft,2,Helicopter,H2T,WESTLAND,Wessex
+WF4U,L,Piston,1,LandPlane,L1P,WAR,Vought F4U Corsair
+WFOC,L,Piston,1,LandPlane,L1P,WAR,Focke-Wulf 190
+WFUR,L,Piston,1,LandPlane,L1P,WAR,Hawker Sea Fury
+WG30,L,Turboprop/Turboshaft,2,Helicopter,H2T,WESTLAND,30
+WH1,L,Piston,1,LandPlane,L1P,WENDT,Traveler
+WHAT,L,Piston,1,LandPlane,L1P,WHATLEY,Special
+WHIL,L,Piston,1,LandPlane,L1P,REFLEX,White Lightning
+WHIS,L,Piston,1,LandPlane,L1P,GROVE,GR-2 Whisper
+WHIT,L,Piston,1,LandPlane,L1P,MILES,M-11 Whitney Straight
+WHK2,M,Jet,4,LandPlane,L4J,RUTAN,348 White Knight Two
+WHKN,M,Jet,2,LandPlane,L2J,RUTAN,318 White Knight
+WICH,L,Piston,1,LandPlane,L1P,JAVELIN,Wichawk
+WILT,L,Piston,1,LandPlane,L1P,AEROSTAR (2),Wild Thing
+WIND,L,Piston,1,LandPlane,L1P,WATSON,GW-1 Windwagon
+WINE,L,Piston,1,LandPlane,L1P,WINDECKER,Eagle
+WIRR,L,Piston,1,LandPlane,L1P,COMMONWEALTH (1),CA-16 Wirraway
+WISP,L,Piston,1,LandPlane,L1P,WHISPER,Whisper
+WM2,L,Piston,1,LandPlane,L1P,MILLER (2),WM-2
+WOPU,L,Piston,1,LandPlane,L1P,AEROSPORT,Woody Pusher
+WP40,L,Piston,1,LandPlane,L1P,WAR,Curtiss P-40 Kittyhawk
+WP47,L,Piston,1,LandPlane,L1P,WAR,Republic P-47 Thunderbolt
+WS22,L,Piston,1,LandPlane,L1P,SPRING,Sprint
+WSP,L,Piston,1,LandPlane,L1P,AAK,Wasp
+WT9,L,Piston,1,LandPlane,L1P,AEROSPOOL,Dynamic
+WUSH,L,Piston,1,Amphibian,A1P,WÜST,Seahawk
+WW1,L,Piston,1,LandPlane,L1P,WHITE,Der Jäger D-9
+WW23,M,Jet,2,LandPlane,L2J,IAI,1123 Westwind
+WW24,M,Jet,2,LandPlane,L2J,IAI,1124 Sea Scan
+WZ10,L,Turboprop/Turboshaft,2,Helicopter,H2T,CHANGHE,WZ-10
+WZER,L,Piston,1,LandPlane,L1P,WAR,Mitsubishi Zero
+X2,L,Turboprop/Turboshaft,1,Helicopter,H1T,SIKORSKY,X-2
+X29,M,Jet,1,LandPlane,L1J,GRUMMAN,712
+X3,L,Turboprop/Turboshaft,2,Helicopter,H2T,EUROCOPTER,X-3
+X32,M,Jet,1,LandPlane,L1J,BOEING,X-32
+X4,L,Piston,1,LandPlane,L1P,ROBIN,X-4
+X47B,M,Jet,1,LandPlane,L1J,NORTHROP GRUMMAN,X-47B
+X49,M,Turboprop/Turboshaft,2,Helicopter,H2T,PIASECKI,X-49 SpeedHawk
+X55,M,Jet,2,LandPlane,L2J,FAIRCHILD DORNIER,X-55
+XA41,L,Piston,1,LandPlane,L1P,XTREMEAIR,Sbach 300
+XA42,L,Piston,1,LandPlane,L1P,REINSDORF,325
+XA85,L,Piston,1,LandPlane,L1P,RAJ HAMSA,X-Air LS
+XAIR,L,Piston,1,LandPlane,L1P,RAJ HAMSA,X-AIR S
+XL2,L,Piston,1,LandPlane,L1P,LIBERTY (2),XL-2
+XNON,L,Piston,1,Gyrocopter,G1P,ABS AEROLIGHT,Xenon
+XNOS,L,Piston,1,LandPlane,L1P,SONEX,Xenos
+XV15,L,Turboprop/Turboshaft,2,Tilt-wing,T2T,BELL,301
+Y11,L,Piston,2,LandPlane,L2P,HARBIN,Y-11
+Y112,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-112
+Y12,L,Turboprop/Turboshaft,2,LandPlane,L2T,HARBIN,Harbinger
+Y12F,M,Turboprop/Turboshaft,2,LandPlane,L2T,HARBIN,Aircar
+Y130,M,Jet,2,LandPlane,L2J,YAKOVLEV,Yak-130
+Y141,M,Jet,3,LandPlane,L3J,YAKOVLEV,Yak-141
+Y18T,L,Piston,1,LandPlane,L1P,TECHNOAVIA,SM-94
+YAK3,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-3
+YAK9,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-9
+YALE,L,Piston,1,LandPlane,L1P,NORTH AMERICAN,BT-9 Yale
+YARR,L,Piston,1,LandPlane,L1P,ARROW (2),Yarrow Arrow
+YAST,L,Piston,1,LandPlane,L1P,SGAU,Yastreb
+YC12,L,Piston,1,LandPlane,L1P,CHASLE,Tourbillon
+YK11,L,Piston,1,LandPlane,L1P,LET,C-11
+YK12,L,Piston,1,LandPlane,L1P,PZL-OKECIE,Yak-12
+YK18,L,Piston,1,LandPlane,L1P,NANCHANG,CJ-5
+YK28,M,Jet,2,LandPlane,L2J,YAKOVLEV,Yak-28
+YK30,L,Jet,1,LandPlane,L1J,YAKOVLEV,Yak-30
+YK38,M,Jet,3,LandPlane,L3J,YAKOVLEV,Yak-38
+YK40,M,Jet,3,LandPlane,L3J,YAKOVLEV,Yak-40
+YK42,M,Jet,3,LandPlane,L3J,YAKOVLEV,Yak-42
+YK50,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-50
+YK52,L,Piston,1,LandPlane,L1P,AEROSTAR (2),Iak-52
+YK53,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-53
+YK54,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-54
+YK55,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-55
+YK58,L,Piston,1,LandPlane,L1P,YAKOVLEV,Yak-58
+YNHL,L,Piston,2,Helicopter,H2P,AVIAIMPEX,KT-112 Yanhol
+YS11,M,Turboprop/Turboshaft,2,LandPlane,L2T,MITSUBISHI,YS-11
+YUNO,L,Piston,1,LandPlane,L1P,SHUYA,Yunona
+YURO,M,Jet,2,LandPlane,L2J,SOKO-CNIAR,Orao
+Z22,L,Piston,1,LandPlane,L1P,MORAVAN,Zlin Z-22 Junak
+Z26,L,Piston,1,LandPlane,L1P,MORAVAN,Akrobat
+Z37P,L,Piston,1,LandPlane,L1P,LET,Cmelák
+Z37T,L,Turboprop/Turboshaft,1,LandPlane,L1T,MORAVAN,Agro Turbo
+Z42,L,Piston,1,LandPlane,L1P,MORAVAN,Firnas 142
+Z43,L,Piston,1,LandPlane,L1P,MORAVAN,Safir 43
+Z50,L,Piston,1,LandPlane,L1P,MORAVAN,Zlin Z-50
+ZA6,L,Piston,1,Helicopter,H1P,AEROKOPTER,AK-1
+ZEP2,L,Piston,1,LandPlane,L1P,AERO ADVENTURE,Toucan
+ZEPH,L,Piston,1,LandPlane,L1P,ATEC,122 Zephyr
+ZERO,L,Piston,1,LandPlane,L1P,MITSUBISHI,A6M Zero
+ZIA,L,Piston,1,LandPlane,L1P,APPLEBAY,Zia
+ZIU,L,Piston,1,LandPlane,L1P,TAI,ZIU
+ZULU,L,Piston,1,LandPlane,L1P,BUL,Zùlù

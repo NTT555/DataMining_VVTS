@@ -1,0 +1,40 @@
+[
+  {
+    "icaoId": "VVTS",
+    "iataId": "SGN",
+    "faaId": null,
+    "name": "HO CHI MINH CITY/NHAT INTERNATIONAL AIRPORT",
+    "state": "23",
+    "country": "VN",
+    "source": "Intl",
+    "type": "ARP",
+    "lat": 10.817,
+    "lon": 106.6525,
+    "elev": 10,
+    "magdec": "1W",
+    "owner": "P",
+    "rwyNum": "2",
+    "rwyLength": "L",
+    "rwyType": "H",
+    "services": "S",
+    "tower": "T",
+    "beacon": "B",
+    "passengers": "34280",
+    "freqs": "ATIS,128.0;TWR,118.7",
+    "priority": "1",
+    "runways": [
+      {
+        "id": "07R/25L",
+        "dimension": "12467x148",
+        "surface": "H",
+        "alignment": 70
+      },
+      {
+        "id": "07L/25R",
+        "dimension": "10000x148",
+        "surface": "H",
+        "alignment": 70
+      }
+    ]
+  }
+]

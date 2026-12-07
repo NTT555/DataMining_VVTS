@@ -1,0 +1,71 @@
+1. TÊN ĐỀ TÀI ĐỀ XUẤT
+----------------------
+Nghiên cứu mô hình học sâu đồ thị không gian - thời gian (ST-GNN) nhằm
+dự báo sớm áp lực quá tải vùng tiếp cận và đầu đường băng sân bay,
+định hướng ứng dụng tại Cảng HKQT Tân Sơn Nhất (VVTS).
+
+2. LÝ DO ĐIỀU CHỈNH PHẠM VI (TỪ DỮ LIỆU THỰC TẾ)
+------------------------------------------------
+- Qua kiểm chứng thực tế trên nguồn ADS-B công khai (adsb.lol) tại
+  Tân Sơn Nhất, tín hiệu tàu bay ở trên không từ 600 ft đến 40 NM thu
+  được đầy đủ và liên tục; tuy nhiên tín hiệu mặt đất (alt_baro="ground",
+  dưới 600 ft) bị khuất sóng do hạn chế tầm nhìn thẳng của trạm cộng đồng.
+- Thay vì cố gắn dữ liệu vào đồ thị đường lăn mặt đất (sẽ bị trống dữ
+  liệu đầu vào và thiếu nhãn Ground Truth), việc điều chỉnh phạm vi lên
+  "vùng tiếp cận - đầu đường băng (Terminal Airspace & Runway Pressure)"
+  giúp mô hình khớp 100% với dữ liệu thu thập tự chủ, miễn phí và có
+  tính khoa học chặt chẽ.
+
+3. DỮ LIỆU ĐANG THU THẬP (GIỮ NGUYÊN PIPELINE HIỆN TẠI)
+-------------------------------------------------------
+Tiếp tục chạy `python fetch_tsn_aircraft.py` trong 21 - 30 ngày:
+- data/tsn_all_aircraft_YYYY-MM-DD.csv : Quỹ đạo tàu bay bán kính 40 NM
+  (tọa độ lat/lon, khoảng cách dst, phương vị dir, độ cao alt_baro,
+   tốc độ gs, hướng di chuyển track, tốc độ lên/xuống baro_rate).
+- data/tsn_weather_metar.csv           : Thời tiết thực tế tại VVTS
+  (gió wdir/wspd, tầm nhìn visib, áp suất QNH altim, mưa/giông wxString).
+- data/tsn_weather_taf.csv             : Dự báo thời tiết sân bay VVTS
+  (cảnh báo mưa rào SHRA, giông TSRA trong các khung giờ tới).
+- tsn_graph_nodes.csv & tsn_graph_edges.csv:
+  Dùng tọa độ 2 đường băng 07L/25R và 07R/25L để căn chỉnh hướng hạ/cất cánh.
+
+4. THIẾT KẾ ĐỒ THỊ ST-GNN G = (V, E)
+------------------------------------
+- Các nút không gian (Sector Nodes, ~16 - 32 nút):
+  + Chia không phận 40 NM quanh VVTS theo các vành đai khoảng cách:
+    * Vùng lõi đầu đường băng: 0 - 5 NM
+    * Vùng tiếp cận gần (TMA trong): 5 - 15 NM
+    * Vùng tiếp cận trung: 15 - 30 NM
+    * Vùng cửa ngõ tiếp cận: 30 - 40 NM
+  + Chia mỗi vành đai theo các cung phương vị (dir) gắn với hành lang
+    hạ cánh/cất cánh 2 đầu đường băng (hướng 07 và hướng 25, Bắc, Nam...).
+- Các cạnh nối (Edges):
+  + Nối giữa các vùng không phận liền kề theo luồng bay vật lý
+    (30-40 NM -> 15-30 NM -> 5-15 NM -> 0-5 NM -> đầu đường băng) và
+    các vùng cùng vành đai lân cận.
+
+5. ĐẶC TRƯNG ĐẦU VÀO (X) VÀ NHÃN DỰ BÁO (Y) THEO BƯỚC THỜI GIAN dt = 5 PHÚT
+---------------------------------------------------------------------------
+- Đặc trưng tại mỗi nút i ở khung thời gian t (X_t):
+  + Số lượng tàu bay hướng vào sân bay (Arrival count) và rời sân bay
+    (Departure count) dựa trên track, dir và baro_rate.
+  + Tốc độ mặt đất trung bình (gs), tốc độ hạ/lên độ cao (baro_rate),
+    độ cao trung bình (alt_baro).
+  + Dấu hiệu bay vòng chờ (Holding pattern): tàu bay tồn tại nhiều chu kỳ
+    liên tiếp trong vùng 10-30 NM mà dst không giảm hoặc đổi hướng liên tục.
+  + Đặc trưng ngoại sinh từ METAR & TAF: hướng gió, tốc độ gió, tầm nhìn,
+    cờ thời tiết xấu (mưa -RA/RA, giông TSRA), chỉ báo giờ cao điểm.
+- Biến mục tiêu dự báo cho 15 - 30 phút tới (Y_{t+k}):
+  + Mức độ tập trung/quá tải tại vùng lõi đầu đường băng (0 - 10 NM)
+    và số tàu bay bị giữ chậm / bay vòng chờ trên vùng tiếp cận.
+
+6. LỘ TRÌNH THỰC HIỆN TIẾP THEO
+-------------------------------
+Bước 1: Treo thu thập dữ liệu liên tục 21 - 30 ngày (khuyến nghị đăng ký
+        Free API Key adsb.lol để tăng nhịp ban ngày lên 75s/lần).
+Bước 2: Tiền xử lý làm sạch dữ liệu, gán nhãn pha bay (Arrival/Departure/
+        Overfly) và rời rạc hóa theo bước thời gian 5 phút.
+Bước 3: Xây dựng ma trận kề A và Tensor X(T, N, F) cho đồ thị vùng tiếp cận.
+Bước 4: Huấn luyện & so sánh các mô hình ST-GNN (STGCN, Graph WaveNet,
+        DCRNN...) với các baseline truyền thống (LSTM, GRU, XGBoost).
+========================================================================
