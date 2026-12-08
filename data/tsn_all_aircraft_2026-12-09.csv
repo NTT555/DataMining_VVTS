@@ -1,0 +1,3 @@
+﻿recorded_at,source,hex,flight,r,t,lat,lon,alt_baro,alt_geom,gs,ias,tas,track,mag_heading,true_heading,baro_rate,geom_rate,squawk,category,nav_qnh,nav_altitude_mcp,seen_pos,seen,rssi,dst,dir
+2026-12-09 00:01:26,adsb.lol,896621,UAE393,A6-EXD,A359,10.828171,106.407276,7100,7450,296.1,,,311.44,,,2368,,5642,,1009.6,14016,55.449,39.8,-29.9,14.405,272.3
+2026-12-09 00:01:26,adsb.lol,8880b5,HVN1187,VN-A606,A321,10.943128,106.907622,2600,2700,274.9,244.0,260.0,235.67,232.91,232.24,-576,-576.0,4655,A3,1010.4,2016,0.173,0.2,-12.7,16.798,63.6
