@@ -1,0 +1,2 @@
+﻿recorded_at,source,hex,flight,r,t,lat,lon,alt_baro,alt_geom,gs,ias,tas,track,mag_heading,true_heading,baro_rate,geom_rate,squawk,category,nav_qnh,nav_altitude_mcp,seen_pos,seen,rssi,dst,dir
+2026-12-13 00:01:20,adsb.lol,782375,CDG4645,B-228D,B38M,10.895691,106.856247,3250,3400,202.5,185,200,256.58,259.63,258.97,-768,-736,7013,A3,1010.4,2016,2.521,2.5,-25.0,12.88,69.0
