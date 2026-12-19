@@ -11221,3 +11221,13 @@ WSJC SIGMET A06 VALID 190800/191100 WSSS-
 WSJC SINGAPORE FIR EMBD TS
 OBS N OF LINE N0329 E10351 - N0248 E10511 AND S OF LINE N0613 E10258
 - N0436 E11133 TOP FL530 MOV WNW 15KT NC="
+2026-12-19 15:55:46,WSSS,WSJC,WIIF JAKARTA,B02,TS,EMBD,,52000,1797658800,1797670800,"[{""lon"": 104.283, ""lat"": 0.933}, {""lon"": 104.7, ""lat"": -0.017}, {""lon"": 104.2, ""lat"": -0.35}, {""lon"": 103, ""lat"": -0.167}, {""lon"": 102.25, ""lat"": 0.883}, {""lon"": 102.4, ""lat"": 1.567}, {""lon"": 104.283, ""lat"": 0.933}]","WSSR20 WSSS 190539
+WSJC SIGMET B02 VALID 190540/190900 WSSS-
+WIIF JAKARTA FIR EMBD TS
+OBS WI N0056 E10417 - S0001 E10442 - S0021 E10412 - S0010 E10300 -
+N0053 E10215 - N0134 E10224 - N0056 E10417 TOP FL520 MOV WNW 15KT NC="
+2026-12-19 15:55:46,WSSS,WSJC,WSJC SINGAPORE,A06,TS,EMBD,,53000,1797667200,1797678000,"[{""lon"": 111.546, ""lat"": 4.599}, {""lon"": 111.548, ""lat"": 4.6}, {""lon"": 102.967, ""lat"": 6.217}, {""lon"": 102.992, ""lat"": 6.139}, {""lon"": 103.19, ""lat"": 5.8}, {""lon"": 103.72, ""lat"": 4.83}, {""lon"": 103.677, ""lat"": 4.018}, {""lon"": 103.842, ""lat"": 3.508}, {""lon"": 103.884, ""lat"": 3.466}, {""lon"": 105.183, ""lat"": 2.8}, {""lon"": 105.184, ""lat"": 2.8}, {""lon"": 105.44, ""lat"": 3.25}, {""lon"": 105.83, ""lat"": 3.5}, {""lon"": 107.3, ""lat"": 4.22}, {""lon"": 107.56, ""lat"": 4.64}, {""lon"": 107.67, ""lat"": 4.8}, {""lon"": 107.93, ""lat"": 4.98}, {""lon"": 108.03, ""lat"": 5}, {""lon"": 108.14, ""lat"": 4.94}, {""lon"": 108.764, ""lat"": 3.812}, {""lon"": 111.546, ""lat"": 4.599}]","WSSR20 WSSS 190752
+WSJC SIGMET A06 VALID 190800/191100 WSSS-
+WSJC SINGAPORE FIR EMBD TS
+OBS N OF LINE N0329 E10351 - N0248 E10511 AND S OF LINE N0613 E10258
+- N0436 E11133 TOP FL530 MOV WNW 15KT NC="
